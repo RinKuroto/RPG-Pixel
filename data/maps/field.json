@@ -1,0 +1,188 @@
+{
+ "name": "Đồng Cỏ Xanh",
+ "tile_size": 32,
+ "safe": false,
+ "recommended_level": 1,
+ "bgm": "audio/bgm_field.ogg",
+ "tiles": {
+  ".": {
+   "name": "grass",
+   "color": "#4f8a3c",
+   "solid": false
+  },
+  ",": {
+   "name": "dirt",
+   "color": "#b89a6a",
+   "solid": false
+  },
+  "T": {
+   "name": "tree",
+   "color": "#2f6a2c",
+   "solid": true
+  },
+  "~": {
+   "name": "water",
+   "color": "#3a6fb0",
+   "solid": true
+  },
+  "f": {
+   "name": "flowers",
+   "color": "#6aaa4c",
+   "solid": false
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "T.f...............TTT.................f....T",
+  "T.f..............TTTTT....T.......f........T",
+  "T.......f..f.....TTTTT.........f..f.f.T....T",
+  "T.....T..........TTTTT.......~~~........f..T",
+  "T........T........TTT.......~~~~~........f.T",
+  "T.T..............f.........~~~~~~~...f.....T",
+  "T........f..........T......~~~~~...........T",
+  "T.T......T.................~~~~~...........T",
+  "T........T...........f.....~~~~~...........T",
+  "T.....T..T...................~~~...........T",
+  "T...f....T............TTT.f................T",
+  "T.........TTT....f.....T...................T",
+  "TT..........f..............................T",
+  ",,..........TTT.......f.....T.............,,",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  ",,.......f.fTTT...........T...............,,",
+  "T..........TTTTT....................T.....TT",
+  "T.TTT.....TTTTTTT...................TTTTTTTT",
+  "TTTTTT....TT.........T....f.........TTTTTTTT",
+  "TTTTTT..f.TT........f................TTTTT.T",
+  "TTTTTT.....T..........................TTT..T",
+  "T.TTTTT.............................f......T",
+  "T..TTTTTT...........TTT....................T",
+  "T..TTTTT...........TTTTTf...TTT............T",
+  "T..TTTTT........f.TTTTTTT...TTT............T",
+  "T...TTT...f..f....TTTTTTT~.................T",
+  "T.................TTTTTTT~.................T",
+  "T..T...............TTTTT~~.....T......fT...T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   4,
+   15
+  ],
+  "from_village": [
+   4,
+   15
+  ],
+  "from_forest": [
+   39,
+   15
+  ]
+ },
+ "portals": [
+  {
+   "rect": [
+    0,
+    14,
+    2,
+    3
+   ],
+   "to": "village",
+   "spawn": "from_field",
+   "label": "Làng"
+  },
+  {
+   "rect": [
+    42,
+    14,
+    2,
+    3
+   ],
+   "to": "forest",
+   "spawn": "from_field",
+   "label": "Rừng sâu"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "teleport_stone",
+   "pos": [
+    6,
+    14
+   ]
+  }
+ ],
+ "spawners": [
+  {
+   "monster": "slime",
+   "pos": [
+    12,
+    9
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "slime",
+   "pos": [
+    14,
+    21
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "slime",
+   "pos": [
+    24,
+    8
+   ],
+   "radius": 4,
+   "max": 3
+  },
+  {
+   "monster": "wolf",
+   "pos": [
+    30,
+    21
+   ],
+   "radius": 4,
+   "max": 3
+  },
+  {
+   "monster": "wolf",
+   "pos": [
+    34,
+    9
+   ],
+   "radius": 4,
+   "max": 3
+  },
+  {
+   "monster": "slime_king",
+   "pos": [
+    39,
+    5
+   ],
+   "radius": 0,
+   "max": 1
+  }
+ ],
+ "env": {
+  "preset": "day_night",
+  "weather": {
+   "type": "random",
+   "random": [
+    {
+     "type": "none",
+     "weight": 6
+    },
+    {
+     "type": "rain",
+     "weight": 2,
+     "intensity": 0.65,
+     "wind": 0.15
+    }
+   ],
+   "period_minutes": 10
+  }
+ }
+}

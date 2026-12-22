@@ -1,0 +1,826 @@
+{
+  "fire_sword": {
+	"name": "Hỏa kiếm",
+	"desc": "Chém mục tiêu bằng lưỡi kiếm bốc lửa.",
+	"icon": "icons/skill_fire_sword",
+	"kind": "target_hit",
+	"unlock_level": 1,
+	"mp": 6,
+	"cooldown": 1.5,
+	"range": 56,
+	"damage_mult": 1.5,
+	"color": "#ff7a30",
+	"special": {
+	  "lifesteal": 0.03,
+	  "desc": "Biến 3% sát thương gây ra thành hồi HP."
+	}
+  },
+  "iai": {
+	"name": "Kiếm kỹ - Iai",
+	"desc": "Lướt xuyên qua mục tiêu, để lại một nhát chém sau lưng.",
+	"icon": "icons/skill_iai",
+	"kind": "dash",
+	"parent": "fire_sword",
+	"unlock_level": 5,
+	"mp": 12,
+	"cooldown": 5.0,
+	"range": 170,
+	"overshoot": 60,
+	"width": 36,
+	"dash_time": 0.16,
+	"damage_mult": 2.6,
+	"color": "#e8ecff",
+	"special": {
+	  "force_crit": true,
+	  "desc": "Đòn này chắc chắn chí mạng."
+	}
+  },
+  "fire_storm": {
+	"name": "Hỏa thuật - Bão lửa",
+	"desc": "Tạo cơn mưa lửa oanh tạc khu vực quanh mục tiêu.",
+	"icon": "icons/skill_fire_storm",
+	"kind": "area",
+	"parent": "fire_sword",
+	"unlock_level": 15,
+	"mp": 28,
+	"cooldown": 12.0,
+	"center": "target",
+	"range": 200,
+	"radius": 100,
+	"ticks": 6,
+	"interval": 0.35,
+	"fx": "meteor",
+	"damage_mult": 0.8,
+	"color": "#ff5a1e",
+	"special": {
+	  "burn_chance": 0.2,
+	  "burn_hp_pct": 0.1,
+	  "burn_dur": 6.0,
+	  "weaken_pct": 0.5,
+	  "weaken_dur": 6.0,
+	  "desc": "Mỗi kẻ địch trúng đòn có 20% bị thiêu đốt: mất HP bằng 10% HP tối đa của người tung mỗi giây và giảm 50% sát thương gây ra trong 6 giây."
+	}
+  },
+  "chain_slash": {
+	"name": "Kiếm kỹ - Liên trảm",
+	"desc": "Lướt xuyên qua từng kẻ địch trong bán kính rộng, chém mỗi tên một nhát.",
+	"icon": "icons/skill_chain_slash",
+	"kind": "chain_dash",
+	"parent": "iai",
+	"unlock_level": 30,
+	"mp": 40,
+	"cooldown": 16.0,
+	"radius": 220,
+	"max_targets": 8,
+	"dash_time": 0.12,
+	"damage_mult": 2.4,
+	"color": "#cfe8ff",
+	"special": {
+	  "lifesteal": 0.02,
+	  "desc": "Biến 2% sát thương trên mỗi mục tiêu thành hồi HP."
+	}
+  },
+  "black_flame": {
+	"name": "Hỏa thuật - Hắc hỏa kiếm khí",
+	"desc": "Chém ra những vết lửa đen vào toàn bộ kẻ địch trong bán kính rộng.",
+	"icon": "icons/skill_black_flame",
+	"kind": "area",
+	"parent": "fire_storm",
+	"unlock_level": 50,
+	"mp": 60,
+	"cooldown": 20.0,
+	"center": "self",
+	"radius": 240,
+	"ticks": 3,
+	"interval": 0.25,
+	"fx": "slash_all",
+	"damage_mult": 2.4,
+	"color": "#c0285a",
+	"special": {
+	  "dot_chance": 0.2,
+	  "dot_pct": 1.5,
+	  "dot_dur": 6.0,
+	  "desc": "Mỗi kẻ địch trúng đòn có 20% bị thiêu đốt: mất 1.5% HP tối đa mỗi giây trong 6 giây."
+	}
+  },
+  "ice_bolt": {
+	"name": "Băng công",
+	"desc": "Bắn một khối băng vào kẻ địch.",
+	"icon": "icons/skill_ice_bolt",
+	"kind": "projectile",
+	"unlock_level": 1,
+	"mp": 6,
+	"cooldown": 1.2,
+	"range": 190,
+	"speed": 300,
+	"count": 1,
+	"spread_deg": 0,
+	"pierce": 0,
+	"damage_mult": 1.6,
+	"color": "#8fd8ff",
+	"special": {
+	  "manaleech": 0.03,
+	  "desc": "Biến 3% sát thương gây ra thành hồi MP."
+	}
+  },
+  "ice_boulder": {
+	"name": "Băng thuật - Băng tảng",
+	"desc": "Gọi một tảng băng khổng lồ rơi xuống đầu kẻ địch.",
+	"icon": "icons/skill_ice_boulder",
+	"kind": "aoe_target",
+	"parent": "ice_bolt",
+	"unlock_level": 5,
+	"mp": 14,
+	"cooldown": 6.0,
+	"range": 200,
+	"radius": 75,
+	"delay": 0.45,
+	"damage_mult": 3.2,
+	"color": "#bfe6ff",
+	"special": {
+	  "force_crit": true,
+	  "desc": "Đòn này chắc chắn chí mạng."
+	}
+  },
+  "frost_cannon": {
+	"name": "Băng thuật - Khí công pháo",
+	"desc": "Liên tục bắn tia băng giá vào các mục tiêu trong bán kính rộng.",
+	"icon": "icons/skill_frost_cannon",
+	"kind": "area",
+	"parent": "ice_boulder",
+	"unlock_level": 15,
+	"mp": 30,
+	"cooldown": 12.0,
+	"center": "self",
+	"radius": 210,
+	"ticks": 8,
+	"interval": 0.25,
+	"max_targets": 6,
+	"fx": "beam",
+	"damage_mult": 0.6,
+	"color": "#7fd0ff",
+	"special": {
+	  "freeze_chance": 0.1,
+	  "freeze_dur": 1.5,
+	  "desc": "Mỗi kẻ địch trúng đòn có 10% bị đóng băng 1.5 giây."
+	}
+  },
+  "hail_rain": {
+	"name": "Băng thuật - Mưa đá",
+	"desc": "Tạo cơn mưa băng tảng oanh tạc toàn bộ kẻ địch xung quanh.",
+	"icon": "icons/skill_hail_rain",
+	"kind": "area",
+	"parent": "ice_boulder",
+	"unlock_level": 30,
+	"mp": 46,
+	"cooldown": 16.0,
+	"center": "self",
+	"radius": 230,
+	"ticks": 6,
+	"interval": 0.4,
+	"fx": "hail",
+	"damage_mult": 1.0,
+	"color": "#a8e4ff",
+	"special": {
+	  "manaleech": 0.02,
+	  "desc": "Biến 2% sát thương trên mỗi mục tiêu thành hồi MP."
+	}
+  },
+  "blizzard": {
+	"name": "Băng thuật - Bão tuyết",
+	"desc": "Tạo nhiều vòng tròn phép nả liên tục các tia băng kèm mưa đá lên toàn thể kẻ địch.",
+	"icon": "icons/skill_blizzard",
+	"kind": "area",
+	"parent": "hail_rain",
+	"unlock_level": 50,
+	"mp": 75,
+	"cooldown": 24.0,
+	"center": "self",
+	"radius": 250,
+	"ticks": 12,
+	"interval": 0.3,
+	"fx": "circles",
+	"damage_mult": 0.9,
+	"color": "#d8f4ff",
+	"special": {
+	  "freeze_chance": 0.1,
+	  "freeze_dur": 1.5,
+	  "chill_mp_pct": 1.0,
+	  "chill_dur": 5.0,
+	  "desc": "Mỗi kẻ địch trúng đòn có 10% bị đóng băng 1.5 giây kèm bỏng lạnh: mất HP bằng 100% MP tối đa của người tung mỗi giây trong 5 giây."
+	}
+  },
+  "silver_arrow": {
+	"name": "Tên bạc",
+	"desc": "Bắn một mũi tên bạc vào kẻ địch.",
+	"icon": "icons/skill_silver_arrow",
+	"kind": "projectile",
+	"unlock_level": 1,
+	"mp": 5,
+	"cooldown": 1.0,
+	"range": 210,
+	"speed": 380,
+	"count": 1,
+	"spread_deg": 0,
+	"pierce": 0,
+	"damage_mult": 1.5,
+	"color": "#e6e9f2",
+	"special": {
+	  "crit_add": 0.5,
+	  "desc": "Đòn này được cộng thêm 50% tỉ lệ chí mạng."
+	}
+  },
+  "piercing_shot": {
+	"name": "Xạ kích - Xuyên tâm",
+	"desc": "Bắn một tia sáng xuyên qua mọi kẻ địch trên đường đi.",
+	"icon": "icons/skill_piercing_shot",
+	"kind": "beam",
+	"parent": "silver_arrow",
+	"unlock_level": 5,
+	"mp": 12,
+	"cooldown": 5.0,
+	"length": 280,
+	"width": 28,
+	"damage_mult": 2.8,
+	"color": "#fff2a0",
+	"special": {
+	  "force_crit": true,
+	  "desc": "Đòn này chắc chắn chí mạng."
+	}
+  },
+  "arrow_rain": {
+	"name": "Xạ kích - Mưa tên",
+	"desc": "Tạo mưa tên trút xuống toàn bộ kẻ địch quanh mục tiêu.",
+	"icon": "icons/skill_arrow_rain",
+	"kind": "area",
+	"parent": "piercing_shot",
+	"unlock_level": 15,
+	"mp": 26,
+	"cooldown": 12.0,
+	"center": "target",
+	"range": 220,
+	"radius": 110,
+	"ticks": 6,
+	"interval": 0.3,
+	"fx": "arrows",
+	"damage_mult": 0.8,
+	"color": "#c8d86a",
+	"special": {
+	  "crit_dmg_add": 0.5,
+	  "desc": "Đòn này được cộng thêm 50% sát thương chí mạng."
+	}
+  },
+  "thorn_vine": {
+	"name": "Thần thụ - Tử đằng",
+	"desc": "Bắn từng mũi tên găm vào từng kẻ địch trong bán kính rộng.",
+	"icon": "icons/skill_thorn_vine",
+	"kind": "volley",
+	"parent": "piercing_shot",
+	"unlock_level": 30,
+	"mp": 38,
+	"cooldown": 15.0,
+	"radius": 240,
+	"max_targets": 8,
+	"interval": 0.1,
+	"damage_mult": 2.0,
+	"color": "#6fcf5a",
+	"special": {
+	  "mark_delay": 2.0,
+	  "mark_mult": 3.5,
+	  "mark_force_crit": true,
+	  "mark_crit_dmg_add": 0.5,
+	  "desc": "Kẻ địch trúng tên sau 2 giây sẽ bung ra các gai nhọn, nhận ngay 350% Tấn công sát thương; đòn bung gai này chắc chắn chí mạng và được cộng thêm 50% sát thương chí mạng."
+	}
+  },
+  "bloom": {
+	"name": "Thần thụ - Bung nở",
+	"desc": "Triệu hồi dây gai quấn lấy toàn bộ kẻ địch, trói chân và bào mòn máu.",
+	"icon": "icons/skill_bloom",
+	"kind": "area",
+	"parent": "thorn_vine",
+	"unlock_level": 50,
+	"mp": 65,
+	"cooldown": 22.0,
+	"center": "self",
+	"radius": 240,
+	"ticks": 1,
+	"interval": 0.5,
+	"fx": "vines",
+	"damage_mult": 3.0,
+	"dot_pct": 2.0,
+	"dot_dur": 5.0,
+	"root_dur": 3.0,
+	"color": "#3fae4a",
+	"special": {
+	  "kill_normal": 0.1,
+	  "kill_elite": 0.02,
+	  "kill_boss": 0.01,
+	  "desc": "Mỗi kẻ địch trúng đòn có 10% bị đột tử (quái thường), 2% (Tinh Anh), 1% (Boss)."
+	}
+  },
+  "iron_body": {
+	"name": "Thân thể sắt",
+	"desc": "Rèn luyện thân thể: tăng máu tối đa và giảm sát thương nhận vào. Luôn có hiệu lực.",
+	"icon": "icons/skill_iron_body",
+	"parent": "fire_sword",
+	"kind": "passive",
+	"unlock_level": 10,
+	"stats": {
+	  "hp_pct": 5,
+	  "dmg_reduce": 2
+	},
+	"color": "#d9a066",
+	"max_level": 1
+  },
+  "eagle_eye": {
+	"name": "Mắt đại bàng",
+	"desc": "Nhìn thấu điểm yếu: tăng tỉ lệ chí mạng và khả năng né đòn. Luôn có hiệu lực.",
+	"icon": "icons/skill_eagle_eye",
+	"parent": "silver_arrow",
+	"kind": "passive",
+	"unlock_level": 10,
+	"stats": {
+	  "crit": 4,
+	  "dodge": 2
+	},
+	"color": "#9be07a",
+	"max_level": 1
+  },
+  "mana_flow": {
+	"name": "Dòng ma lực",
+	"desc": "Dòng ma lực chảy đều: tăng Mana tối đa và hồi Mana mỗi 5 giây. Luôn có hiệu lực.",
+	"icon": "icons/skill_mana_flow",
+	"parent": "ice_bolt",
+	"kind": "passive",
+	"unlock_level": 10,
+	"stats": {
+	  "mp_pct": 6,
+	  "mp_regen": 0.4
+	},
+	"color": "#7ab8ff",
+	"max_level": 1
+  },
+  "heavy_blow": {
+	"name": "Chùy nặng nề",
+	"desc": "Giáng một đòn nặng như búa tạ vào mục tiêu. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_heavy_blow",
+	"kind": "target_hit",
+	"unlock_level": 8,
+	"mp": 12,
+	"cooldown": 4.0,
+	"range": 60,
+	"damage_mult": 2.6,
+	"color": "#e0a040",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 300
+	}
+  },
+  "ice_lance": {
+	"name": "Băng thương",
+	"desc": "Phóng một ngọn thương băng xuyên qua nhiều kẻ địch. Học từ Sách Băng Thương.",
+	"icon": "icons/skill_ice_lance",
+	"kind": "projectile",
+	"unlock_level": 12,
+	"mp": 14,
+	"cooldown": 5.0,
+	"range": 230,
+	"speed": 340,
+	"count": 1,
+	"spread_deg": 0,
+	"pierce": 3,
+	"damage_mult": 2.0,
+	"color": "#a8e6ff",
+	"classes": [
+      "mage"
+	],
+	"learn": {}
+  },
+  "iron_will": {
+	"name": "Ý chí thép",
+	"desc": "Ý chí kiên định: tăng phòng thủ và kháng hiệu ứng xấu. Luôn có hiệu lực. Học từ Pháp sư Mira hoặc Sách Ý Chí Thép.",
+	"icon": "icons/skill_iron_will",
+	"kind": "passive",
+	"unlock_level": 5,
+	"stats": {
+	  "def_pct": 4,
+	  "effect_resist": 5
+	},
+	"color": "#9fb4d8",
+	"max_level": 1,
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 500
+	}
+  },
+  "battle_cry": {
+	"name": "Tiếng thét chiến trường",
+	"desc": "Gầm lên, tăng 25% sát thương trong 20 giây. Có thể đặt tự dùng ở Menu, tab Auto. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_battle_cry",
+	"kind": "buff",
+	"unlock_level": 5,
+	"mp": 25,
+	"cooldown": 30.0,
+	"stat": "atk",
+	"amount": 0.25,
+	"duration": 20.0,
+	"color": "#ff9f43",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 200
+	}
+  },
+  "hunters_focus": {
+	"name": "Tập trung săn mồi",
+	"desc": "Hít sâu ngắm kỹ, tăng 25% sát thương trong 20 giây. Có thể đặt tự dùng ở Menu, tab Auto. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_hunters_focus",
+	"kind": "buff",
+	"unlock_level": 5,
+	"mp": 25,
+	"cooldown": 30.0,
+	"stat": "atk",
+	"amount": 0.25,
+	"duration": 20.0,
+	"color": "#7bd88f",
+	"classes": [
+      "archer"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 200
+	}
+  },
+  "arcane_focus": {
+	"name": "Tinh thần tập trung",
+	"desc": "Dồn ma lực vào phép thuật, tăng 25% sát thương trong 20 giây. Có thể đặt tự dùng ở Menu, tab Auto. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_arcane_focus",
+	"kind": "buff",
+	"unlock_level": 5,
+	"mp": 25,
+	"cooldown": 30.0,
+	"stat": "atk",
+	"amount": 0.25,
+	"duration": 20.0,
+	"color": "#b78cff",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 200
+	}
+  },
+  "healing_light": {
+	"name": "Ánh sáng chữa lành",
+	"desc": "Triệu hồi ánh sáng chữa lành, hồi 35% HP tối đa. Có thể đặt tự dùng ở Menu, tab Auto (dùng khi máu thấp). Học từ Pháp sư Mira.",
+	"icon": "icons/skill_healing_light",
+	"kind": "heal",
+	"unlock_level": 5,
+	"mp": 30,
+	"cooldown": 12.0,
+	"heal_pct": 0.35,
+	"color": "#8affb0",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 250
+	}
+  },
+  "earth_spikes": {
+	"name": "Gai đất",
+	"desc": "Phóng một đường thẳng, gai nhọn trồi lên lần lượt dọc đường đi, gây choáng. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_earth_spikes",
+	"kind": "spike_line",
+	"unlock_level": 10,
+	"mp": 20,
+	"cooldown": 8.0,
+	"length": 280,
+	"spikes": 8,
+	"spike_radius": 30,
+	"delay": 0.35,
+	"interval": 0.07,
+	"stun_dur": 0.8,
+	"damage_mult": 1.6,
+	"color": "#b08850",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 400
+	}
+  },
+  "war_leap": {
+	"name": "Nhảy bổ",
+	"desc": "Nhảy vọt tới mục tiêu rồi giáng xuống, hất lùi mọi kẻ địch xung quanh. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_war_leap",
+	"kind": "leap",
+	"unlock_level": 12,
+	"mp": 22,
+	"cooldown": 9.0,
+	"range": 220,
+	"radius": 95,
+	"jump_time": 0.35,
+	"knockback": 70,
+	"damage_mult": 2.4,
+	"color": "#ff7043",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 450
+	}
+  },
+  "blade_fan": {
+	"name": "Chém quạt",
+	"desc": "Vung kiếm quét một vòng cung phía trước hai nhát liên tiếp. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_blade_fan",
+	"kind": "cone",
+	"unlock_level": 6,
+	"mp": 14,
+	"cooldown": 5.0,
+	"range": 120,
+	"angle": 120,
+	"hits": 2,
+	"interval": 0.12,
+	"knockback": 40,
+	"damage_mult": 1.3,
+	"color": "#ffd180",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 250
+	}
+  },
+  "shock_stomp": {
+	"name": "Dậm đất",
+	"desc": "Dậm xuống tạo hai vòng sóng xung kích lan ra, hất lùi kẻ địch. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_shock_stomp",
+	"kind": "shockwave",
+	"unlock_level": 14,
+	"mp": 28,
+	"cooldown": 12.0,
+	"radius": 210,
+	"speed": 430,
+	"rings": 2,
+	"interval": 0.3,
+	"thickness": 46,
+	"knockback": 90,
+	"damage_mult": 1.2,
+	"color": "#ffa726",
+	"classes": [
+      "warrior"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 600
+	}
+  },
+  "thunder_call": {
+	"name": "Triệu sét",
+	"desc": "Đánh dấu các kẻ địch gần nhất rồi giáng sét xuống từng tên, gây choáng. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_thunder_call",
+	"kind": "lightning_strike",
+	"unlock_level": 10,
+	"mp": 26,
+	"cooldown": 9.0,
+	"radius": 240,
+	"max_targets": 4,
+	"bolts": 1,
+	"delay": 0.5,
+	"interval": 0.12,
+	"strike_radius": 42,
+	"track": true,
+	"stun_dur": 0.6,
+	"paralyze_dur": 3.0,
+	"damage_mult": 2.0,
+	"color": "#fff176",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 500
+	}
+  },
+  "chain_thunder": {
+	"name": "Sét lan",
+	"desc": "Tia sét đánh mục tiêu rồi nảy sang các kẻ địch gần đó, yếu dần sau mỗi lần nảy. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_chain_thunder",
+	"kind": "chain_lightning",
+	"unlock_level": 8,
+	"mp": 18,
+	"cooldown": 6.0,
+	"range": 230,
+	"jumps": 4,
+	"jump_range": 150,
+	"decay": 0.85,
+	"interval": 0.1,
+	"paralyze_dur": 2.0,
+	"damage_mult": 1.8,
+	"color": "#80d8ff",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 350
+	}
+  },
+  "meteor_crash": {
+	"name": "Thiên thạch",
+	"desc": "Gọi một thiên thạch khổng lồ giáng xuống mục tiêu, nổ lan, gây choáng, hất lùi và thiêu đốt. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_meteor_crash",
+	"kind": "meteor",
+	"unlock_level": 20,
+	"mp": 45,
+	"cooldown": 18.0,
+	"range": 240,
+	"radius": 150,
+	"delay": 1.1,
+	"count": 1,
+	"stun_dur": 1.5,
+	"dot_pct": 2.0,
+	"dot_dur": 3.0,
+	"knockback": 80,
+	"damage_mult": 6.0,
+	"color": "#ff5722",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 1500
+	}
+  },
+  "gravity_well": {
+	"name": "Hố trọng lực",
+	"desc": "Mở một hố hút tại mục tiêu, kéo kẻ địch về tâm và gây sát thương liên tục. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_gravity_well",
+	"kind": "vortex",
+	"unlock_level": 16,
+	"mp": 32,
+	"cooldown": 16.0,
+	"place": "target",
+	"range": 220,
+	"radius": 130,
+	"duration": 5.0,
+	"pull": 110,
+	"tick": 0.5,
+	"damage_mult": 0.9,
+	"color": "#7e57c2",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 900
+	}
+  },
+  "arcane_orbs": {
+	"name": "Tinh cầu phép",
+	"desc": "Ba tinh cầu phép thuật xoay quanh người, chạm kẻ địch là gây sát thương. Học từ Pháp sư Mira.",
+	"icon": "icons/skill_arcane_orbs",
+	"kind": "orbit",
+	"unlock_level": 12,
+	"mp": 30,
+	"cooldown": 20.0,
+	"count": 3,
+	"orbit_radius": 72,
+	"duration": 10.0,
+	"rot_speed": 3.4,
+	"orb_radius": 22,
+	"tick": 0.5,
+	"damage_mult": 1.1,
+	"color": "#b388ff",
+	"classes": [
+      "mage"
+	],
+	"learn": {
+	  "npcs": [
+        "sage"
+	  ],
+	  "gold": 700
+	}
+  },
+  "elder_tree": {
+	"name": "Cổ thụ gai độc",
+	"desc": "Gọi một cổ thụ trước mặt, phóng gai độc vào các kẻ địch gần nhất trong 12 giây. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_elder_tree",
+	"kind": "turret",
+	"unlock_level": 15,
+	"mp": 35,
+	"cooldown": 25.0,
+	"place": "front",
+	"distance": 80,
+	"duration": 12.0,
+	"look": "tree",
+	"radius": 240,
+	"interval": 1.0,
+	"max_targets": 3,
+	"shot": "thorn",
+	"poison_def_pct": 1.0,
+	"poison_dur": 5.0,
+	"damage_mult": 1.2,
+	"color": "#66bb6a",
+	"classes": [
+      "archer"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 800
+	}
+  },
+  "radiant_tree": {
+	"name": "Cổ thụ ánh sáng",
+	"desc": "Gọi một cổ thụ bắn các tia sáng vào nhiều kẻ địch cùng lúc. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_radiant_tree",
+	"kind": "turret",
+	"unlock_level": 18,
+	"mp": 40,
+	"cooldown": 28.0,
+	"place": "front",
+	"distance": 80,
+	"duration": 12.0,
+	"look": "tree",
+	"radius": 260,
+	"interval": 1.2,
+	"max_targets": 4,
+	"shot": "beam",
+	"damage_mult": 1.0,
+	"color": "#ffe082",
+	"classes": [
+      "archer"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 1000
+	}
+  },
+  "wind_chakram": {
+	"name": "Vòng gió",
+	"desc": "Ném một vòng gió bay ra rồi quay về, chém kẻ địch cả lúc đi lẫn lúc về. Học từ Đội trưởng Rex.",
+	"icon": "icons/skill_wind_chakram",
+	"kind": "boomerang",
+	"unlock_level": 9,
+	"mp": 16,
+	"cooldown": 6.0,
+	"range": 240,
+	"speed": 380,
+	"hit_radius": 28,
+	"damage_mult": 1.5,
+	"color": "#4dd0e1",
+	"classes": [
+      "archer"
+	],
+	"learn": {
+	  "npcs": [
+        "captain"
+	  ],
+	  "gold": 450
+	}
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_doc": "Diện mạo nhân vật người chơi (xem Appearance, Paperdoll). Mỗi BỘ PHẬN của cơ thể là một lớp hình riêng, trang bị tương ứng thay lớp đó: Mũ -> Đầu, Áo giáp -> Thân, Quần -> Chân. Món ở ô 'disguise' (Ngụy trang) thay TOÀN BỘ. Chưa có ảnh thì game tự vẽ hình tạm bằng code theo màu / loại / phẩm chất của món đồ. Ảnh đặt theo quy ước tên (xem README, mục Diện mạo nhân vật), không cần khai báo trong data.",
+  "parts": [
+    {"id": "legs", "slot": "pants", "name": "Chân"},
+    {"id": "body", "slot": "armor", "name": "Thân"},
+    {"id": "head", "slot": "helmet", "name": "Đầu"}
+  ],
+  "disguise_slot": "disguise",
+  "gear_path": "characters/gear/",
+  "genders": {"male": "Nam", "female": "Nữ"},
+  "tiers": ["cloth", "leather", "iron", "dragon", "phoenix", "supreme"],
+  "auto_kinds": {
+    "_doc": "Hình tạm: loại đồ mặc định theo giới tính và bậc phẩm chất (trắng, lam, vàng, tím, cam, đỏ). Lớp có thể ép loại riêng (classes.json -> look.kinds), món có thể ghi đè bằng look.kind.",
+    "male": {
+      "head": ["cap", "cap", "helm", "helm", "helm", "helm"],
+      "body": ["shirt", "leather", "plate", "plate", "plate", "plate"],
+      "legs": ["pants", "pants", "greaves", "greaves", "greaves", "greaves"]
+    },
+    "female": {
+      "head": ["cap", "cap", "helm", "helm", "helm", "helm"],
+      "body": ["blouse", "blouse", "blouse", "plate", "plate", "plate"],
+      "legs": ["skirt", "skirt", "skirt", "skirt", "skirt", "skirt"]
+    }
+  },
+  "kinds": {
+    "head": ["none", "cap", "helm", "wizard", "beast"],
+    "body": ["shirt", "leather", "plate", "robe", "blouse"],
+    "legs": ["pants", "greaves", "skirt"]
+  },
+  "disguise_kinds": ["blob", "parts"],
+  "default_look": {
+    "skin": "#efc9a4",
+    "hair": "#4a3020",
+    "hair_style": "short",
+    "default": {
+      "head": {"kind": "none"},
+      "body": {"kind": "shirt", "color": "#8a6a4a"},
+      "legs": {"kind": "pants", "color": "#5a4a3a"}
+    }
+  }
+}

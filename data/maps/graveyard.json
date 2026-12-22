@@ -1,0 +1,197 @@
+{
+ "name": "Nghĩa Địa U Ám",
+ "tile_size": 32,
+ "safe": false,
+ "recommended_level": 8,
+ "bgm": "audio/bgm_graveyard.ogg",
+ "tiles": {
+  ".": {
+   "name": "grave_ground",
+   "color": "#4a4a52",
+   "solid": false
+  },
+  ",": {
+   "name": "grave_path",
+   "color": "#6a6a72",
+   "solid": false
+  },
+  "T": {
+   "name": "dead_tree",
+   "color": "#3a3a42",
+   "solid": true
+  },
+  "x": {
+   "name": "tombstone",
+   "color": "#8a8a92",
+   "solid": true
+  },
+  "f": {
+   "name": "bones_decor",
+   "color": "#9a9aa2",
+   "solid": false
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "T..................TTTf................T",
+  "T....x.............TTT......x..f.......T",
+  "Tf........f........TTT...........x.....T",
+  "Txxx.........x..............x.......f..T",
+  "Txxx....TTTf..........x................T",
+  "Txxx...TTTTT...........................T",
+  "T.....xTTTTT..............f....x.f.f...T",
+  "T.f.x..TTTTT.....f..........f..........T",
+  "Tf......TTT............................T",
+  "T..................x............x......T",
+  "T............f......................x.fT",
+  "T........x.....x......x................T",
+  ",,.........f...x...............f.f.....T",
+  ",,,,,,,,,,,,,,,,,,,,,............x.....T",
+  ",,............f.......x....xxx.....x...T",
+  "T......x......f...........xxxxx........T",
+  "T........................xxxxxxx..f....T",
+  "Tf......x..........x.....xxxxx.........T",
+  "T...................f....xxxxx........xT",
+  "T................x........xxxx.........T",
+  "T...................xxx...xxxx.........T",
+  "T..................xxxxx.xxxxx......x..T",
+  "T.................xxxxxxxxxxxxx....f...T",
+  "T.......x...f...x.xxxxxxxxxxxxx.x...x..T",
+  "T..............x..xxxxxxxxxxxxx........T",
+  "T........x.........xxxxx.xxxxxf........T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   4,
+   14
+  ],
+  "from_forest": [
+   4,
+   14
+  ]
+ },
+ "portals": [
+  {
+   "rect": [
+    0,
+    13,
+    2,
+    3
+   ],
+   "to": "forest",
+   "spawn": "from_graveyard",
+   "label": "Rừng sâu"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "teleport_stone",
+   "pos": [
+    6,
+    12
+   ]
+  }
+ ],
+ "spawners": [
+  {
+   "monster": "skeleton",
+   "pos": [
+    14,
+    7
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "skeleton",
+   "pos": [
+    14,
+    21
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "skeleton",
+   "pos": [
+    26,
+    12
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "skeleton",
+   "pos": [
+    32,
+    20
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "bone_lord",
+   "pos": [
+    34,
+    5
+   ],
+   "radius": 0,
+   "max": 1
+  }
+ ],
+ "env": {
+  "preset": "haunted",
+  "lights": [
+   {
+    "type": "torch",
+    "pos": [
+     2,
+     13
+    ]
+   },
+   {
+    "type": "torch",
+    "pos": [
+     2,
+     15
+    ]
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     25,
+     16
+    ]
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     24,
+     20
+    ]
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     13,
+     12
+    ]
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     9,
+     18
+    ]
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     30,
+     13
+    ]
+   }
+  ]
+ }
+}

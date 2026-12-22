@@ -1,0 +1,179 @@
+{
+ "_doc": "Bố cục các bàn rèn (Cường hóa, Đục lỗ & khảm đá, Chế tạo cánh, Cường hóa cánh). Sửa bằng map editor: nút 'Thiết kế Bàn rèn'. Mỗi bàn rộng 480x256 (toạ độ pixel, gốc ở góc trên trái). slots[khoá] = [x, y] là TÂM ô vuông của nguyên liệu; 'center' = ô giữa (trang bị, hoặc ô kết quả khi chế tạo cánh). slot = cạnh ô nguyên liệu, center_size = cạnh ô giữa. links = 'spokes' (nối ô giữa tới mọi ô) hoặc danh sách cặp khoá [[\"center\",\"bone\"],[\"bone\",\"blue\"]] để vẽ như một chòm sao. style = 'altar' (vòng phép, bàn thờ) hoặc 'stars' (chòm sao, sao nhấp nháy tại các ô). background = đường dẫn ảnh trong assets/ không ghi đuôi (để trống thì thử assets/ui/forge_bg_<tên bàn>.png), ảnh nên 480x256 hoặc 960x512 và được kéo vừa khung. Khoá ô thiếu thì game dùng vị trí vòng mặc định.",
+ "version": 1,
+ "stages": {
+  "enhance": {
+   "name": "Cường hóa trang bị",
+   "background": "",
+   "style": "altar",
+   "accent": "#ffcc4d",
+   "slot": 50,
+   "center": [
+    240,
+    120
+   ],
+   "center_size": 84,
+   "links": "spokes",
+   "slots": {
+    "shard": [
+     57,
+     135
+    ],
+    "stone": [
+     423,
+     135
+    ],
+    "gold": [
+     240,
+     208
+    ],
+    "clover1": [
+     133,
+     48
+    ],
+    "clover2": [
+     347,
+     48
+    ]
+   }
+  },
+  "socket": {
+   "name": "Đục lỗ & khảm đá",
+   "background": "",
+   "style": "altar",
+   "accent": "#b880ff",
+   "slot": 50,
+   "center": [
+    240,
+    120
+   ],
+   "center_size": 84,
+   "links": "spokes",
+   "slots": {
+    "hole1": [
+     240,
+     32
+    ],
+    "hole2": [
+     417,
+     93
+    ],
+    "hole3": [
+     349,
+     191
+    ],
+    "hole4": [
+     131,
+     191
+    ],
+    "hole5": [
+     63,
+     93
+    ]
+   }
+  },
+  "wing_craft": {
+   "name": "Chế tạo cánh",
+   "background": "",
+   "style": "stars",
+   "accent": "#8fd0ff",
+   "slot": 50,
+   "center": [
+    80,
+    128
+   ],
+   "center_size": 84,
+   "links": [
+    [
+     "center",
+     "bone"
+    ],
+    [
+     "bone",
+     "blue"
+    ],
+    [
+     "blue",
+     "yellow"
+    ],
+    [
+     "yellow",
+     "purple"
+    ],
+    [
+     "purple",
+     "orange"
+    ],
+    [
+     "blue",
+     "gold"
+    ]
+   ],
+   "slots": {
+    "bone": [
+     170,
+     70
+    ],
+    "blue": [
+     250,
+     128
+    ],
+    "yellow": [
+     320,
+     60
+    ],
+    "purple": [
+     380,
+     150
+    ],
+    "orange": [
+     440,
+     76
+    ],
+    "gold": [
+     230,
+     200
+    ]
+   }
+  },
+  "wing_enhance": {
+   "name": "Cường hóa cánh",
+   "background": "",
+   "style": "altar",
+   "accent": "#7fd8ff",
+   "slot": 50,
+   "center": [
+    240,
+    120
+   ],
+   "center_size": 84,
+   "links": "spokes",
+   "slots": {
+    "blue": [
+     57,
+     135
+    ],
+    "yellow": [
+     126,
+     51
+    ],
+    "purple": [
+     354,
+     51
+    ],
+    "orange": [
+     240,
+     28
+    ],
+    "bone": [
+     423,
+     135
+    ],
+    "gold": [
+     240,
+     208
+    ]
+   }
+  }
+ }
+}

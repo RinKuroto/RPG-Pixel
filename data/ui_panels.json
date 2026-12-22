@@ -1,0 +1,377 @@
+{
+ "_doc": "Danh mục bảng UI và các khối trong tab: MẶC ĐỊNH cho hud / ui_layout.gd và cho trình thiết kế trong map editor. KHÔNG sửa tay file này để đổi bố cục, hãy dùng data/ui_layout.json (hoặc map editor -> Thiết kế Bảng UI). panels: anchor tl tc tr ml c mr bl bc br, x, y = khoảng cách (px) từ mép màn hình tới mép tương ứng của bảng (dương = vào trong; neo giữa thì dương = sang phải / xuống). content = kích thước vùng nội dung của bảng nhân vật. blocks: x, y, w, h tính bằng px từ góc trên trái vùng nội dung; w hoặc h = 0 là tự theo nội dung. mock / min / chrome chỉ để trình thiết kế vẽ và cảnh báo, game không đọc.",
+ "version": 1,
+ "groups": [
+  [
+   "main",
+   "Bảng nhân vật"
+  ],
+  [
+   "other",
+   "Bảng khác"
+  ]
+ ],
+ "panels": {
+  "character": {
+   "name": "Bảng nhân vật (C, I, P, N, Q)",
+   "group": "main",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "content": [
+    690,
+    440
+   ],
+   "content_min": [
+    420,
+    300
+   ],
+   "chrome": [
+    20,
+    62
+   ],
+   "mock": [
+    710,
+    502
+   ],
+   "hint": "Gồm 5 tab. Chọn từng tab trong danh sách để kéo thả các khối bên trong. Vùng nội dung là khung mà các khối nằm trong.",
+   "tabs": [
+    [
+     "info",
+     "Thông tin"
+    ],
+    [
+     "bag",
+     "Hành trang"
+    ],
+    [
+     "skills",
+     "Kỹ năng"
+    ],
+    [
+     "pets",
+     "Thú cưng"
+    ],
+    [
+     "quests",
+     "Nhiệm vụ & Phím tắt"
+    ]
+   ]
+  },
+  "shop": {
+   "name": "Cửa hàng",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    640,
+    528
+   ],
+   "hint": "Cửa hàng dạng lưới ô: hàng bán bên trái, túi đồ bên phải, thông tin và nút Mua / Bán bên dưới. Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ."
+  },
+  "storage": {
+   "name": "Kho đồ (rương đồ)",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    640,
+    504
+   ],
+   "hint": "Kho đồ dạng lưới ô: túi đồ bên trái, kho 50 ô bên phải, ô Số lượng và nút Cất / Lấy bên dưới. Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ."
+  },
+  "teleport": {
+   "name": "Đá dịch chuyển",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    520,
+    420
+   ],
+   "hint": "Bảng Đá dịch chuyển: mỗi khu vực đã khám phá là một dòng, kèm phí và nút Dịch chuyển. Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ."
+  },
+  "enhance": {
+   "name": "Cường hóa",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    820,
+    534
+   ],
+   "hint": "Bảng Cường hóa: danh sách trang bị bên trái, bàn rèn bên phải (trang bị ở giữa, nguyên liệu xung quanh). Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ."
+  },
+  "socket": {
+   "name": "Đục lỗ và khảm đá",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    820,
+    534
+   ],
+   "hint": "Bảng Đục lỗ và khảm đá: các lỗ xếp vòng quanh trang bị ở giữa. Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ."
+  },
+  "wing": {
+   "name": "Cánh",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    820,
+    534
+   ],
+   "hint": "Bảng Thợ Cánh: danh sách cánh bên trái, bàn rèn bên phải (hai chế độ Chế tạo và Cường hóa). Cỡ bảng cố định, chỉ chỉnh được vị trí và tỉ lệ. Bố cục bên trong bàn rèn chỉnh ở nút 'Thiết kế Bàn rèn'."
+  },
+  "dialogue": {
+   "name": "Hộp hội thoại NPC",
+   "group": "other",
+   "anchor": "bc",
+   "x": 0,
+   "y": 24,
+   "mock": [
+    688,
+    210
+   ],
+   "hint": "Neo ở dưới giữa. y là khoảng cách tới mép dưới màn hình. Có avatar NPC bên trái khi NPC có ảnh chân dung."
+  },
+  "menu": {
+   "name": "Menu (Esc)",
+   "group": "other",
+   "anchor": "c",
+   "x": 0,
+   "y": 0,
+   "mock": [
+    386,
+    420
+   ]
+  }
+ },
+ "blocks": {
+  "info.char": {
+   "panel": "character",
+   "tab": "info",
+   "name": "Nhân vật + danh hiệu",
+   "kind": "info_char",
+   "x": 0,
+   "y": 0,
+   "w": 230,
+   "h": 0,
+   "mock": [
+    230,
+    155
+   ],
+   "min": [
+    230,
+    150
+   ],
+   "hint": "Khung hiện nhân vật đang mặc trang bị và dòng danh hiệu. h = 0 là tự theo nội dung."
+  },
+  "info.equip": {
+   "panel": "character",
+   "tab": "info",
+   "name": "Ô trang bị",
+   "kind": "info_equip",
+   "x": 0,
+   "y": 160,
+   "w": 230,
+   "h": 0,
+   "mock": [
+    230,
+    279
+   ],
+   "min": [
+    230,
+    270
+   ],
+   "essential": true,
+   "hint": "Lưới 11 ô trang bị, bấm để xem hoặc tháo. h = 0 là tự theo nội dung."
+  },
+  "info.stats": {
+   "panel": "character",
+   "tab": "info",
+   "name": "Chỉ số và điểm cộng",
+   "kind": "info_stats",
+   "x": 248,
+   "y": 0,
+   "w": 442,
+   "h": 440,
+   "mock": [
+    442,
+    440
+   ],
+   "min": [
+    300,
+    200
+   ],
+   "essential": true,
+   "hint": "Chỉ số, điểm cộng chỉ số (+1 / +5), vàng, thời gian chơi, hiệu ứng. Có thanh cuộn."
+  },
+  "bag.grid": {
+   "panel": "character",
+   "tab": "bag",
+   "name": "Lưới túi đồ",
+   "kind": "bag_grid",
+   "x": 0,
+   "y": 0,
+   "w": 315,
+   "h": 0,
+   "mock": [
+    315,
+    300
+   ],
+   "min": [
+    315,
+    290
+   ],
+   "essential": true,
+   "hint": "Lưới 6 cột, hiện 5 hàng, phần còn lại cuộn."
+  },
+  "bag.item": {
+   "panel": "character",
+   "tab": "bag",
+   "name": "Thông tin vật phẩm",
+   "kind": "bag_item",
+   "x": 333,
+   "y": 0,
+   "w": 357,
+   "h": 0,
+   "mock": [
+    357,
+    218
+   ],
+   "min": [
+    256,
+    200
+   ],
+   "essential": true,
+   "hint": "Thông tin món đang chọn và nút Dùng / Mặc, Vứt bỏ."
+  },
+  "skills.tree": {
+   "panel": "character",
+   "tab": "skills",
+   "name": "Cây kỹ năng",
+   "kind": "skill_tree",
+   "x": 0,
+   "y": 0,
+   "w": 426,
+   "h": 440,
+   "mock": [
+    426,
+    440
+   ],
+   "min": [
+    260,
+    200
+   ],
+   "essential": true,
+   "hint": "Cây kỹ năng của lớp, cuộn được nếu cây lớn."
+  },
+  "skills.detail": {
+   "panel": "character",
+   "tab": "skills",
+   "name": "Chi tiết kỹ năng",
+   "kind": "skill_detail",
+   "x": 440,
+   "y": 0,
+   "w": 250,
+   "h": 440,
+   "mock": [
+    250,
+    440
+   ],
+   "min": [
+    250,
+    260
+   ],
+   "essential": true,
+   "hint": "Mô tả, nút Nâng cấp và các ô phím."
+  },
+  "pets.list": {
+   "panel": "character",
+   "tab": "pets",
+   "name": "Danh sách thú",
+   "kind": "pet_list",
+   "x": 0,
+   "y": 0,
+   "w": 250,
+   "h": 440,
+   "mock": [
+    250,
+    440
+   ],
+   "min": [
+    250,
+    150
+   ],
+   "essential": true,
+   "hint": "Thú cưng, thú cưỡi, đồng hành."
+  },
+  "pets.detail": {
+   "panel": "character",
+   "tab": "pets",
+   "name": "Chi tiết thú",
+   "kind": "pet_detail",
+   "x": 264,
+   "y": 0,
+   "w": 426,
+   "h": 440,
+   "mock": [
+    426,
+    440
+   ],
+   "min": [
+    200,
+    150
+   ],
+   "essential": true,
+   "hint": "Thông tin và nút hành động của mục đang chọn."
+  },
+  "quests.list": {
+   "panel": "character",
+   "tab": "quests",
+   "name": "Nhiệm vụ",
+   "kind": "quest_list",
+   "x": 0,
+   "y": 0,
+   "w": 340,
+   "h": 440,
+   "mock": [
+    340,
+    440
+   ],
+   "min": [
+    300,
+    150
+   ],
+   "essential": true,
+   "hint": "Nhiệm vụ đang làm, có thể nhận, đã xong."
+  },
+  "quests.guide": {
+   "panel": "character",
+   "tab": "quests",
+   "name": "Phím tắt",
+   "kind": "guide",
+   "x": 380,
+   "y": 0,
+   "w": 310,
+   "h": 440,
+   "mock": [
+    310,
+    440
+   ],
+   "min": [
+    270,
+    150
+   ],
+   "hint": "Bảng hướng dẫn phím tắt."
+  }
+ }
+}

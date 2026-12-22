@@ -1,0 +1,232 @@
+{
+  "_doc": "Luật cường hóa (Thợ rèn) và đục lỗ / khảm đá (Pháp sư). Các mảng 'rates' và 'costs' có một phần tử cho mỗi bước: bước n là lần thử nâng từ cấp n lên cấp n+1 (hoặc đục lỗ thứ n+1).",
+  "enhance": {
+    "max_level": 10,
+    "bonus_per_level": 0.1,
+    "downgrade_from_level": 4,
+    "shard_item": "forge_shard",
+    "stone_item": "enhance_stone",
+    "rates": [
+      100,
+      80,
+      60,
+      45,
+      30,
+      20,
+      12,
+      6,
+      3,
+      1
+    ],
+    "costs": [
+      {
+        "shard": 1,
+        "stone": 1,
+        "gold": 50
+      },
+      {
+        "shard": 1,
+        "stone": 1,
+        "gold": 120
+      },
+      {
+        "shard": 2,
+        "stone": 1,
+        "gold": 250
+      },
+      {
+        "shard": 2,
+        "stone": 2,
+        "gold": 500
+      },
+      {
+        "shard": 3,
+        "stone": 2,
+        "gold": 1000
+      },
+      {
+        "shard": 3,
+        "stone": 3,
+        "gold": 2000
+      },
+      {
+        "shard": 4,
+        "stone": 3,
+        "gold": 4000
+      },
+      {
+        "shard": 5,
+        "stone": 4,
+        "gold": 8000
+      },
+      {
+        "shard": 6,
+        "stone": 5,
+        "gold": 16000
+      },
+      {
+        "shard": 8,
+        "stone": 6,
+        "gold": 32000
+      }
+    ],
+    "clovers": {
+      "clover_3": {
+        "luck": 10,
+        "protect": false
+      },
+      "clover_4": {
+        "luck": 15,
+        "protect": true
+      }
+    }
+  },
+  "socket": {
+    "max_sockets": 5,
+    "drill_item": "mystic_drill",
+    "rates": [
+      50,
+      20,
+      5,
+      1,
+      0.1
+    ],
+    "costs": [
+      {
+        "drill": 1,
+        "gold": 500,
+        "gems": 1
+      },
+      {
+        "drill": 1,
+        "gold": 2000,
+        "gems": 2
+      },
+      {
+        "drill": 1,
+        "gold": 6000,
+        "gems": 3
+      },
+      {
+        "drill": 1,
+        "gold": 15000,
+        "gems": 5
+      },
+      {
+        "drill": 1,
+        "gold": 40000,
+        "gems": 8
+      }
+    ],
+    "stones": {
+      "emerald": {
+        "name": "Lục bảo",
+        "color": "#3ddc84",
+        "icon": "icons/stone_emerald",
+        "slots": [],
+        "stats": {
+          "hp_pct": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dmg_reduce": [
+            0.4,
+            0.8,
+            1.2,
+            1.6,
+            2.0
+          ]
+        }
+      },
+      "amethyst": {
+        "name": "Thạch anh tím",
+        "color": "#b46bff",
+        "icon": "icons/stone_amethyst",
+        "slots": [],
+        "stats": {
+          "crit_dmg": [
+            3,
+            6,
+            9,
+            12,
+            15
+          ]
+        }
+      },
+      "lapis": {
+        "name": "Lưu ly",
+        "color": "#4f7bff",
+        "icon": "icons/stone_lapis",
+        "slots": [],
+        "stats": {
+          "mp_pct": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "dmg_pct": [
+            0.4,
+            0.8,
+            1.2,
+            1.6,
+            2.0
+          ]
+        }
+      },
+      "diamond": {
+        "name": "Kim cương",
+        "color": "#9fe8ff",
+        "icon": "icons/stone_diamond",
+        "slots": [],
+        "stats": {
+          "dodge": [
+            0.3,
+            0.6,
+            0.9,
+            1.2,
+            1.5
+          ]
+        }
+      },
+      "light": {
+        "name": "Ngọc ánh sáng",
+        "color": "#ffe680",
+        "icon": "icons/stone_light",
+        "slots": [
+          "weapon"
+        ],
+        "stats": {
+          "light_dmg": [
+            100,
+            400,
+            1000,
+            2500,
+            5000
+          ]
+        }
+      },
+      "dark": {
+        "name": "Ngọc bóng tối",
+        "color": "#8a5fc8",
+        "icon": "icons/stone_dark",
+        "slots": [
+          "weapon"
+        ],
+        "stats": {
+          "dark_dmg": [
+            100,
+            400,
+            1000,
+            2500,
+            5000
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+ "q_slime_hunt": {
+  "name": "Dọn dẹp slime",
+  "giver": "elder",
+  "min_level": 1,
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "slime",
+    "count": 8
+   }
+  ],
+  "reward": {
+   "exp": 80,
+   "gold": 60,
+   "items": [
+    {
+     "id": "potion_hp_small",
+     "count": 5
+    }
+   ],
+   "gems": 2
+  },
+  "offer": "Slime đang phá hoại ruộng của dân làng. Hãy hạ 8 con slime ngoài đồng cỏ giúp ta nhé.",
+  "progress": "Cậu vẫn chưa diệt đủ slime đâu. Đồng cỏ nằm ở phía đông làng.",
+  "done": "Tuyệt vời! Ruộng của dân làng được yên rồi. Đây là phần thưởng của cậu."
+ },
+ "q_wolf_fangs": {
+  "name": "Nanh sói",
+  "giver": "smith",
+  "min_level": 3,
+  "prereq": "q_slime_hunt",
+  "objectives": [
+   {
+    "type": "collect",
+    "item": "wolf_fang",
+    "count": 5
+   }
+  ],
+  "reward": {
+   "exp": 200,
+   "gold": 150,
+   "items": [
+    {
+     "id": "ring_silver",
+     "count": 1
+    }
+   ],
+   "gems": 3
+  },
+  "offer": "Ta cần nanh sói để chế tạo vũ khí. Hãy mang về cho ta 5 chiếc.",
+  "progress": "Chưa đủ 5 chiếc nanh đâu. Sói hay lảng vảng ở phía đông đồng cỏ.",
+  "done": "Nanh sói tốt lắm! Chiếc nhẫn này ta tặng cậu."
+ },
+ "q_goblin_menace": {
+  "name": "Hiểm họa goblin",
+  "giver": "elder",
+  "min_level": 5,
+  "prereq": "q_slime_hunt",
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "goblin",
+    "count": 10
+   }
+  ],
+  "reward": {
+   "exp": 500,
+   "gold": 400,
+   "items": [
+    {
+     "id": "potion_hp_medium",
+     "count": 5
+    },
+    {
+     "id": "potion_mp_medium",
+     "count": 3
+    }
+   ],
+   "gems": 5
+  },
+  "offer": "Goblin đang tụ tập trong rừng. Hãy diệt 10 con để làng được yên ổn.",
+  "progress": "Goblin trong rừng vẫn còn nhiều lắm.",
+  "done": "Làng ta nợ cậu một ân huệ lớn!"
+ },
+ "q_story_slime": {
+  "name": "Giải cứu bìa rừng",
+  "giver": "story_guide",
+  "min_level": 1,
+  "objectives": [
+   {
+    "type": "kill",
+    "target": "slime",
+    "count": 5
+   }
+  ],
+  "reward": {
+   "exp": 60,
+   "gold": 50,
+   "items": [
+    {
+     "id": "potion_hp_small",
+     "count": 3
+    }
+   ],
+   "gems": 1
+  },
+  "offer": "Slime đang tràn ra bìa rừng! Hạ 5 con giúp tớ, rồi mình sẽ chỉ đường vào làng.",
+  "progress": "Cậu hạ chưa đủ 5 con slime đâu. Chúng ở phía đông con đường mòn.",
+  "done": "Cậu giỏi thật! Đường vào làng ở phía đông, cậu đi thẳng theo lối mòn nhé."
+ }
+}

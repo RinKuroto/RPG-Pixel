@@ -1,0 +1,220 @@
+{
+ "name": "Làng Khởi Đầu",
+ "tile_size": 32,
+ "safe": true,
+ "recommended_level": 1,
+ "bgm": "audio/bgm_village.ogg",
+ "tiles": {
+  ".": {
+   "name": "grass",
+   "color": "#4f8a3c",
+   "solid": false
+  },
+  ",": {
+   "name": "dirt",
+   "color": "#b89a6a",
+   "solid": false
+  },
+  "#": {
+   "name": "house",
+   "color": "#6a4a3a",
+   "solid": true
+  },
+  "T": {
+   "name": "tree",
+   "color": "#2f6a2c",
+   "solid": true
+  },
+  "~": {
+   "name": "water",
+   "color": "#3a6fb0",
+   "solid": true
+  },
+  "f": {
+   "name": "flowers",
+   "color": "#6aaa4c",
+   "solid": false
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "T.TTTTT...T.f..f.............T",
+  "TTT#####....######....#####..T",
+  "TTT#####T...######....#####..T",
+  "TTT#####....######...f#####..T",
+  "T.T..,........,.........,....T",
+  "T....,........,.........,....T",
+  "T....,........,.........,....T",
+  "T....,........,.........,....T",
+  "T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "T.................f..........T",
+  "T....f.......T..f...........fT",
+  "TT..~~~~~.f....~~~...........T",
+  "T..~~~~~~~....~~~~~..........T",
+  "T..~~~~~~~~...~~~~~.f........T",
+  "TT.~~~~~~~~...~~~~~..........T",
+  "T...~~~~~~~....~~~...........T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   5,
+   10
+  ],
+  "from_field": [
+   25,
+   10
+  ]
+ },
+ "portals": [
+  {
+   "rect": [
+    28,
+    9,
+    2,
+    3
+   ],
+   "to": "field",
+   "spawn": "from_village",
+   "label": "Đồng cỏ"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "elder",
+   "pos": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "merchant",
+   "pos": [
+    14,
+    6
+   ]
+  },
+  {
+   "id": "smith",
+   "pos": [
+    24,
+    6
+   ]
+  },
+  {
+   "id": "guard",
+   "pos": [
+    20,
+    8
+   ]
+  },
+  {
+   "id": "sage",
+   "pos": [
+    9,
+    6
+   ]
+  },
+  {
+   "id": "captain",
+   "pos": [
+    18,
+    6
+   ]
+  },
+  {
+   "id": "wingsmith",
+   "pos": [
+    27,
+    6
+   ]
+  },
+  {
+   "id": "teleport_stone",
+   "pos": [
+    9,
+    12
+   ]
+  },
+  {
+   "id": "storage_chest",
+   "pos": [
+    12,
+    12
+   ]
+  },
+  {
+   "id": "duelist",
+   "pos": [
+    22,
+    12
+   ]
+  }
+ ],
+ "spawners": [
+  {"monster": "training_dummy", "pos": [16, 12], "radius": 0, "max": 1}
+ ],
+ "env": {
+  "preset": "day_night",
+  "lights": [
+   {
+    "type": "lamp",
+    "pos": [
+     4,
+     5
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     15,
+     5
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     23,
+     5
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     8,
+     9
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     20,
+     9
+    ]
+   },
+   {
+    "type": "window",
+    "pos": [
+     5,
+     4
+    ]
+   },
+   {
+    "type": "window",
+    "pos": [
+     14,
+     4
+    ]
+   },
+   {
+    "type": "window",
+    "pos": [
+     24,
+     4
+    ]
+   }
+  ]
+ }
+}

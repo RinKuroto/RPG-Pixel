@@ -1,0 +1,68 @@
+{
+ "name": "Đấu Trường Hắc Ảnh",
+ "tile_size": 32,
+ "safe": false,
+ "recommended_level": 50,
+ "bgm": "audio/bgm_graveyard.ogg",
+ "tiles": {
+  ".": {
+   "name": "grave_ground",
+   "color": "#3a3a44",
+   "solid": false
+  },
+  ",": {
+   "name": "grave_path",
+   "color": "#5a5a66",
+   "solid": false
+  },
+  "T": {
+   "name": "dead_tree",
+   "color": "#2a2a32",
+   "solid": true
+  },
+  "x": {
+   "name": "tombstone",
+   "color": "#8a8a92",
+   "solid": true
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTT",
+  "T..........x...........T",
+  "T.x..................x.T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T......................T",
+  "T.x..................x.T",
+  "T...........x..........T",
+  "TTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   4,
+   8
+  ]
+ },
+ "portals": [],
+ "npcs": [
+  {
+   "id": "story_mentor",
+   "pos": [
+    7,
+    8
+   ]
+  }
+ ],
+ "spawners": [],
+ "env": {
+  "preset": "haunted",
+  "tint": "#b9a8ff"
+ }
+}

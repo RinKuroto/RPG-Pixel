@@ -1,0 +1,344 @@
+{
+  "_doc": "Hệ thống chỉ số trang bị. Mỗi món có 1 dòng chính (khoảng giá trị khai báo ở 'main' trong items.json) và các dòng thưởng theo phẩm chất khai báo ở đây. Giá trị được roll ngẫu nhiên khi người chơi nhận món đồ.",
+  "bonus_unlock_rank": [
+    2,
+    4
+  ],
+  "bonus_scale": {
+    "white": 1.0,
+    "blue": 1.15,
+    "yellow": 1.3,
+    "purple": 1.45,
+    "orange": 1.6,
+    "red": 1.75
+  },
+  "caps": {
+    "crit": 60,
+    "dodge": 40,
+    "dmg_reduce": 50,
+    "effect_resist": 75
+  },
+  "skill_level_scale": 0.12,
+  "passive_level_scale": 0.5,
+  "stats": {
+    "atk": {
+      "name": "Tấn công",
+      "unit": "",
+      "decimals": 0
+    },
+    "def": {
+      "name": "Giáp",
+      "unit": "",
+      "decimals": 0,
+      "bonus": [
+        2,
+        3
+      ]
+    },
+    "hp": {
+      "name": "HP",
+      "unit": "",
+      "decimals": 0
+    },
+    "mp": {
+      "name": "Mana",
+      "unit": "",
+      "decimals": 0
+    },
+    "dmg_pct": {
+      "name": "Sát thương",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        2,
+        4
+      ]
+    },
+    "hp_pct": {
+      "name": "HP",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        2,
+        4
+      ]
+    },
+    "mp_pct": {
+      "name": "Mana",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        2,
+        4
+      ]
+    },
+    "hpmp_pct": {
+      "name": "HP và Mana",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        2,
+        3
+      ],
+      "alias": [
+        "hp_pct",
+        "mp_pct"
+      ]
+    },
+    "def_pct": {
+      "name": "Giáp",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        2,
+        4
+      ]
+    },
+    "expgold_pct": {
+      "name": "EXP và Vàng",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        3,
+        6
+      ]
+    },
+    "crit": {
+      "name": "Chí mạng",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        1,
+        2
+      ]
+    },
+    "crit_dmg": {
+      "name": "Sát thương chí mạng",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        5,
+        10
+      ]
+    },
+    "dmg_reduce": {
+      "name": "Giảm sát thương",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        1,
+        2
+      ]
+    },
+    "effect_resist": {
+      "name": "Kháng hiệu ứng",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        3,
+        6
+      ]
+    },
+    "dodge": {
+      "name": "Né đòn",
+      "unit": "%",
+      "decimals": 1,
+      "bonus": [
+        1,
+        2
+      ]
+    },
+    "hp_regen": {
+      "name": "Hồi HP",
+      "unit": "%/5 giây",
+      "decimals": 2,
+      "bonus": [
+        0.2,
+        0.4
+      ]
+    },
+    "mp_regen": {
+      "name": "Hồi Mana",
+      "unit": "%/5 giây",
+      "decimals": 2,
+      "bonus": [
+        0.3,
+        0.6
+      ]
+    },
+    "regen_pct": {
+      "name": "Hồi HP và Mana",
+      "unit": "%/5 giây",
+      "decimals": 2,
+      "bonus": [
+        0.15,
+        0.3
+      ],
+      "alias": [
+        "hp_regen",
+        "mp_regen"
+      ]
+    },
+    "passive_lv": {
+      "name": "Kỹ năng bị động",
+      "unit": "",
+      "decimals": 0,
+      "fixed": 1
+    },
+    "attack_skill_lv": {
+      "name": "Kỹ năng tấn công",
+      "unit": "",
+      "decimals": 0,
+      "fixed": 1
+    },
+    "light_dmg": {
+      "name": "Sát thương ánh sáng",
+      "unit": "",
+      "decimals": 0
+    },
+    "dark_dmg": {
+      "name": "Sát thương bóng tối",
+      "unit": "",
+      "decimals": 0
+    },
+    "str": {
+      "name": "Sức mạnh",
+      "unit": "",
+      "decimals": 0,
+      "attr": true
+    },
+    "agi": {
+      "name": "Nhanh nhẹn",
+      "unit": "",
+      "decimals": 0,
+      "attr": true
+    },
+    "vit": {
+      "name": "Thể lực",
+      "unit": "",
+      "decimals": 0,
+      "attr": true
+    },
+    "int": {
+      "name": "Tinh thần",
+      "unit": "",
+      "decimals": 0,
+      "attr": true
+    }
+  },
+  "slots": {
+    "weapon": {
+      "bonus": [
+        {
+          "stat": "crit"
+        },
+        {
+          "stat": "attack_skill_lv"
+        }
+      ]
+    },
+    "helmet": {
+      "bonus": [
+        {
+          "stat": "hp_pct"
+        },
+        {
+          "stat": "crit"
+        }
+      ]
+    },
+    "armor": {
+      "bonus": [
+        {
+          "stat": "dmg_reduce"
+        },
+        {
+          "stat": "effect_resist"
+        }
+      ]
+    },
+    "pants": {
+      "bonus": [
+        {
+          "stat": "hp_regen"
+        },
+        {
+          "stat": "def_pct"
+        }
+      ]
+    },
+    "boots": {
+      "bonus": [
+        {
+          "stat": "mp_regen"
+        },
+        {
+          "stat": "dodge"
+        }
+      ]
+    },
+    "gloves": {
+      "bonus": [
+        {
+          "by_main": {
+            "dmg_pct": "crit_dmg",
+            "hpmp_pct": "regen_pct",
+            "def_pct": "dmg_reduce",
+            "expgold_pct": "dodge"
+          }
+        },
+        {
+          "stat": "def"
+        }
+      ]
+    },
+    "ring": {
+      "bonus": [
+        {
+          "by_main": {
+            "dmg_pct": "crit_dmg",
+            "hpmp_pct": "regen_pct",
+            "def_pct": "dmg_reduce",
+            "expgold_pct": "dodge"
+          }
+        },
+        {
+          "stat": "def",
+          "random_from_rank": 3,
+          "random_pool": [
+            "crit",
+            "crit_dmg",
+            "dmg_reduce",
+            "effect_resist",
+            "dodge"
+          ]
+        }
+      ]
+    },
+    "necklace": {
+      "bonus": [
+        {
+          "stat": "passive_lv"
+        },
+        {
+          "random_pool": [
+            "hp_pct",
+            "def_pct",
+            "crit",
+            "crit_dmg",
+            "dodge",
+            "dmg_reduce",
+            "expgold_pct",
+            "effect_resist"
+          ]
+        }
+      ]
+    },
+    "disguise": {
+      "bonus": []
+    },
+    "wings": {
+      "bonus": []
+    }
+  }
+}

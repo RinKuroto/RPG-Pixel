@@ -1,0 +1,108 @@
+{
+ "_doc": "Môi trường: ánh sáng, đèn, bóng đổ, sương mù, mưa / tuyết, hiệu ứng hậu kỳ (shader). Bóng đổ: chỉ có bóng dưới chân cây, nhà, bia mộ và nhân vật, không theo mặt trời hay đèn (xem README). Mỗi map có khối \"env\" riêng (xem README, mục Ánh sáng, thời tiết và shader); khối này chỉ là giá trị dùng chung. env của map = default_preset <- preset được chọn <- phần map tự khai báo.",
+ "enabled": true,
+ "quality": "high",
+ "default_preset": "clear",
+ "day_minutes": 24,
+ "start_hour": 9,
+ "day_curve": [
+  {"hour": 0, "ambient": "#3a4378", "sun": 0.0},
+  {"hour": 5, "ambient": "#3f4a80", "sun": 0.0},
+  {"hour": 6.3, "ambient": "#e8a283", "sun": 0.35},
+  {"hour": 8, "ambient": "#fff1dc", "sun": 0.9},
+  {"hour": 10, "ambient": "#ffffff", "sun": 1.0},
+  {"hour": 16, "ambient": "#fff6e6", "sun": 1.0},
+  {"hour": 18, "ambient": "#f2a070", "sun": 0.5},
+  {"hour": 19.5, "ambient": "#6a5a98", "sun": 0.15},
+  {"hour": 21, "ambient": "#3f4a80", "sun": 0.0}
+ ],
+ "light_types": {
+  "torch": {"color": "#ffa14d", "radius": 120, "energy": 1.1, "flicker": 0.22, "day": 0.12},
+  "lamp": {"color": "#ffd28a", "radius": 140, "energy": 1.0, "flicker": 0.05, "day": 0.05},
+  "window": {"color": "#ffc873", "radius": 70, "energy": 0.9, "flicker": 0.0, "day": 0.0},
+  "magic": {"color": "#8fb0ff", "radius": 150, "energy": 1.0, "flicker": 0.1, "day": 0.4},
+  "ghost": {"color": "#7dffd2", "radius": 110, "energy": 0.9, "flicker": 0.3, "day": 0.2},
+  "fire": {"color": "#ff7a3a", "radius": 170, "energy": 1.2, "flicker": 0.28, "day": 0.3}
+ },
+ "shadow_tiles": {
+  "tombstone": {"height": 0.8, "shape": "blob"},
+  "tomb": {"height": 0.8, "shape": "blob"},
+  "tree": {"height": 1.7, "shape": "blob"},
+  "house": {"height": 1.0, "shape": "block"},
+  "wall": {"height": 0.9, "shape": "block"}
+ },
+ "light_occlusion": false,
+ "occluder_tiles": ["house", "wall", "tree", "tomb"],
+ "presets": {
+  "clear": {},
+  "day_night": {
+   "time": "cycle",
+   "shadows": {"enabled": true, "alpha": 0.3},
+   "post": {"vignette": 0.16, "bloom": 0.2},
+   "player_light": {"radius": 130, "energy": 0.9, "color": "#ffd9a0", "auto": true}
+  },
+  "snow": {
+   "time": "cycle",
+   "tint": "#e6eeff",
+   "weather": {"type": "snow", "intensity": 0.7, "wind": 0.25},
+   "fog": {"density": 0.16, "color": "#eef4ff", "speed": 0.25},
+   "shadows": {"enabled": true, "alpha": 0.22, "color": "#34456f"},
+   "post": {"vignette": 0.22, "bloom": 0.35, "saturation": 0.92, "blur": 0.5},
+   "player_light": {"radius": 130, "energy": 0.9, "color": "#ffd9a0", "auto": true}
+  },
+  "rain": {
+   "time": "cycle",
+   "tint": "#b9c4d8",
+   "weather": {"type": "rain", "intensity": 0.7, "wind": 0.15},
+   "fog": {"density": 0.14, "color": "#aab6c6"},
+   "post": {"vignette": 0.25, "saturation": 0.82},
+   "player_light": {"radius": 130, "energy": 0.9, "color": "#ffd9a0", "auto": true}
+  },
+  "storm": {
+   "time": "cycle",
+   "tint": "#8f9bb4",
+   "weather": {"type": "storm", "intensity": 0.85, "wind": 0.4},
+   "fog": {"density": 0.2, "color": "#8d99ab"},
+   "post": {"vignette": 0.32, "saturation": 0.75, "contrast": 1.06},
+   "player_light": {"radius": 140, "energy": 1.0, "color": "#ffd9a0", "auto": true}
+  },
+  "mist": {
+   "time": "cycle",
+   "fog": {"density": 0.34, "color": "#d5dde6", "speed": 0.2},
+   "post": {"vignette": 0.2, "blur": 0.3},
+   "player_light": {"radius": 130, "energy": 0.9, "color": "#ffd9a0", "auto": true}
+  },
+  "night_forest": {
+   "time": "none",
+   "ambient": "#3c4a7c",
+   "weather": {"type": "fireflies", "intensity": 0.7},
+   "fog": {"density": 0.16, "color": "#9fb4d8", "speed": 0.2},
+   "post": {"vignette": 0.34, "bloom": 0.5},
+   "player_light": {"radius": 150, "energy": 1.0, "color": "#ffd9a0", "auto": false}
+  },
+  "haunted": {
+   "time": "none",
+   "ambient": "#4a5282",
+   "fog": {"density": 0.26, "color": "#a9bbd6", "speed": 0.22},
+   "post": {"vignette": 0.38, "saturation": 0.8, "bloom": 0.35},
+   "shadows": {"enabled": true, "alpha": 0.3},
+   "player_light": {"radius": 150, "energy": 1.0, "color": "#e8d8b0", "auto": false}
+  },
+  "cave": {
+   "time": "none",
+   "ambient": "#28243a",
+   "min_light": 0.16,
+   "fog": {"density": 0.12, "color": "#6a6a8a", "speed": 0.15},
+   "post": {"vignette": 0.45, "bloom": 0.3},
+   "player_light": {"radius": 170, "energy": 1.1, "color": "#ffd9a0", "auto": false}
+  },
+  "ash": {
+   "time": "none",
+   "ambient": "#7a5a56",
+   "weather": {"type": "embers", "intensity": 0.7, "wind": 0.2},
+   "fog": {"density": 0.14, "color": "#8a4a38", "speed": 0.3},
+   "post": {"vignette": 0.36, "bloom": 0.5, "contrast": 1.05},
+   "player_light": {"radius": 140, "energy": 0.9, "color": "#ffc890", "auto": false}
+  }
+ }
+}

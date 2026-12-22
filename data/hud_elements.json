@@ -1,0 +1,248 @@
+{
+ "_doc": "Danh mục thành phần HUD: mặc định (khớp bố cục gốc của game) cho trình thiết kế trong map editor và cho hud.gd. KHÔNG sửa tay file này để đổi bố cục, hãy dùng data/hud_layout.json (hoặc map editor -> Thiết kế HUD). anchor: tl tc tr ml c mr bl bc br; x, y: khoảng cách (px) từ mép màn hình tới thành phần, dương = vào trong (neo giữa thì dương = sang phải / xuống). w, h: kích thước (0 = tự theo nội dung); resize: cho đổi w, h trong hud_layout.json.",
+ "groups": [
+  [
+   "info",
+   "Thông tin nhân vật & mục tiêu"
+  ],
+  [
+   "corner",
+   "Góc phải trên"
+  ],
+  [
+   "text",
+   "Chữ thông báo"
+  ],
+  [
+   "buttons",
+   "Nút điều khiển"
+  ]
+ ],
+ "elements": {
+  "status": {
+   "name": "Khung trạng thái",
+   "group": "info",
+   "anchor": "tl",
+   "x": 10,
+   "y": 10,
+   "w": 230,
+   "h": 0,
+   "resize": true,
+   "hideable": false,
+   "mock": [
+    230,
+    88
+   ],
+   "kind": "status",
+   "hint": "Tên, thanh HP / MP / EXP, điểm đói, dòng thú cưng. Bấm vào để mở bảng nhân vật nên không ẩn được. Chiều cao tự theo nội dung. Hàng icon buff của vật phẩm tiêu hao (EXP x2, sát thương...) tự nằm ngay dưới khung này, cùng tỉ lệ; sát mép dưới màn hình thì nằm phía trên."
+  },
+  "target": {
+   "name": "Khung mục tiêu",
+   "group": "info",
+   "anchor": "tc",
+   "x": 0,
+   "y": 10,
+   "w": 0,
+   "h": 0,
+   "mock": [
+    186,
+    52
+   ],
+   "kind": "target",
+   "hint": "Quái đang chọn. Hiện khi có mục tiêu. Khi thanh Boss hiện, khung này tự dịch xuống 64px (nhân với tỉ lệ của thanh Boss)."
+  },
+  "boss": {
+   "name": "Thanh máu Boss",
+   "group": "info",
+   "anchor": "tc",
+   "x": 0,
+   "y": 10,
+   "w": 0,
+   "h": 0,
+   "mock": [
+    306,
+    64
+   ],
+   "kind": "boss",
+   "hint": "Hiện khi Boss hoặc Thủ lĩnh đang giao chiến ở gần."
+  },
+  "menu": {
+   "name": "Nút Menu (và GM)",
+   "group": "corner",
+   "anchor": "tr",
+   "x": 10,
+   "y": 10,
+   "w": 0,
+   "h": 0,
+   "hideable": false,
+   "mock": [
+    66,
+    36
+   ],
+   "kind": "menu",
+   "hint": "Mở Menu. Không ẩn được vì cảm ứng không có phím Esc."
+  },
+  "currency": {
+   "name": "Vàng và Gem",
+   "group": "corner",
+   "anchor": "tr",
+   "x": 10,
+   "y": 52,
+   "w": 0,
+   "h": 0,
+   "mock": [
+    96,
+    48
+   ],
+   "kind": "currency"
+  },
+  "mapinfo": {
+   "name": "Tên map, dòng AUTO, Boss ngẫu nhiên",
+   "group": "corner",
+   "anchor": "tr",
+   "x": 10,
+   "y": 106,
+   "w": 0,
+   "h": 0,
+   "mock": [
+    200,
+    20
+   ],
+   "kind": "mapinfo",
+   "hint": "Tên map, dòng xanh AUTO, dòng đỏ Boss ngẫu nhiên và các chế độ thử của GM."
+  },
+  "log": {
+   "name": "Nhật ký thông báo",
+   "group": "text",
+   "anchor": "bl",
+   "x": 12,
+   "y": 30,
+   "w": 380,
+   "h": 130,
+   "resize": true,
+   "kind": "log",
+   "hint": "Các dòng thông báo ngắn (nhặt đồ, lên cấp...) tự mờ dần. Có thể kéo to, nhỏ bằng ô Rộng / Cao."
+  },
+  "announce": {
+   "name": "Thông báo lớn giữa màn hình",
+   "group": "text",
+   "anchor": "tc",
+   "x": 0,
+   "y": 96,
+   "w": 0,
+   "h": 0,
+   "mock": [
+    320,
+    60
+   ],
+   "kind": "announce",
+   "hint": "Chữ lớn khi Boss ngẫu nhiên xuất hiện, tự mờ dần. Ẩn thì không hiện chữ lớn nhưng nhật ký vẫn ghi."
+  },
+  "attack": {
+   "name": "Nút Đánh",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 38,
+   "y": 38,
+   "w": 84,
+   "h": 84,
+   "kind": "attack"
+  },
+  "skill1": {
+   "name": "Nút kỹ năng 1 (phím 1)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 192,
+   "y": 57,
+   "w": 56,
+   "h": 56,
+   "kind": "skill",
+   "hint": "Chỉ hiện khi ô kỹ năng này có kỹ năng."
+  },
+  "skill2": {
+   "name": "Nút kỹ năng 2 (phím 2)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 180,
+   "y": 108,
+   "w": 56,
+   "h": 56,
+   "kind": "skill"
+  },
+  "skill3": {
+   "name": "Nút kỹ năng 3 (phím 3)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 143,
+   "y": 158,
+   "w": 56,
+   "h": 56,
+   "kind": "skill"
+  },
+  "skill4": {
+   "name": "Nút kỹ năng 4 (phím 4)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 88,
+   "y": 187,
+   "w": 56,
+   "h": 56,
+   "kind": "skill"
+  },
+  "skill5": {
+   "name": "Nút kỹ năng 5 (phím 5)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 27,
+   "y": 190,
+   "w": 56,
+   "h": 56,
+   "kind": "skill"
+  },
+  "potion_hp": {
+   "name": "Nút bình HP",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 260,
+   "y": 12,
+   "w": 46,
+   "h": 46,
+   "kind": "potion_hp"
+  },
+  "potion_mp": {
+   "name": "Nút bình MP",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 260,
+   "y": 66,
+   "w": 46,
+   "h": 46,
+   "kind": "potion_mp"
+  },
+  "dash": {
+   "name": "Nút kỹ năng di chuyển (Shift)",
+   "group": "buttons",
+   "anchor": "br",
+   "x": 206,
+   "y": 4,
+   "w": 46,
+   "h": 46,
+   "kind": "dash",
+   "hint": "Chỉ hiện khi lớp có kỹ năng di chuyển."
+  },
+  "joystick": {
+   "name": "Vùng joystick ảo",
+   "group": "buttons",
+   "kind": "joystick",
+   "zone": true,
+   "rect": [
+    0.0,
+    0.38,
+    0.45,
+    1.0
+   ],
+   "radius": 58,
+   "hint": "Vùng chạm để đặt cần điều khiển (số liệu là tỉ lệ so với màn hình). Bật tắt trong Menu của người chơi nên không ẩn ở đây."
+  }
+ }
+}

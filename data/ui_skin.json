@@ -1,0 +1,17 @@
+{
+  "_doc": "Skin giao diện bằng ảnh: đặt PNG vào assets/ui/ (tên: panel, panel_inner, button, button_hover, button_pressed, button_disabled, button_active, input, input_focus, slot, slot_selected, bar_bg, bar_fill, bar_frame, action_btn, action_btn_pressed, joystick_base, joystick_knob, title_bg). Ảnh nào chưa có thì phần đó vẫn vẽ bằng code. slice = viền cắt 9 mảnh [trái, trên, phải, dưới] tính bằng px của ảnh (góc giữ nguyên, cạnh và giữa kéo giãn). padding = khoảng đệm giữa viền và nội dung. Các biến thể (button_hover...) dùng chung mục của ảnh gốc (button). Xem README, mục 'Giao diện (skin)'.",
+
+  "panel":       { "slice": [10, 10, 10, 10], "padding": [10, 10, 10, 10] },
+  "panel_inner": { "slice": [8, 8, 8, 8],     "padding": [8, 8, 8, 8] },
+  "button":      { "slice": [8, 8, 8, 8],     "padding": [8, 5, 8, 5] },
+  "input":       { "slice": [6, 6, 6, 6],     "padding": [6, 6, 6, 6] },
+  "slot":        { "slice": [6, 6, 6, 6],     "quality_border": true },
+  "bar":         { "slice": [3, 3, 3, 3],     "inset": [2, 2, 2, 2], "tint_fill": true },
+  "action_btn":  { "tint": false },
+  "joystick":    { "base_size": 116, "knob_size": 48 },
+
+  "colors": {
+    "button_text": "#ffffff",
+    "button_text_disabled": "#808088"
+  }
+}

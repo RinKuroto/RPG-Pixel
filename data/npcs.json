@@ -1,0 +1,661 @@
+{
+ "elder": {
+  "name": "Trưởng làng Aron",
+  "color": "#e0c060",
+  "sprite": {
+   "path": "npcs/elder"
+  },
+  "greeting": [
+   "Chào dũng sĩ trẻ! Làng ta đang cần người giúp sức.",
+   "Quái vật ngoài cánh đồng ngày một nhiều."
+  ],
+  "quests": [
+   "q_slime_hunt",
+   "q_goblin_menace"
+  ],
+  "bond": {
+   "likes": [
+    "gift_wine",
+    "flower_lily"
+   ],
+   "dislikes": [
+    "slime_jelly"
+   ],
+   "chat": [
+    "Hôm nay trời đẹp, hợp để ra đồng.",
+    "Làng này yên ổn hơn nhờ những người như cậu.",
+    "Ngày xưa ta cũng từng cầm kiếm đấy, tin không?"
+   ],
+   "scenes": [
+    {
+     "id": "elder_memory",
+     "name": "Chuyện ngày xưa",
+     "at": 20,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Cậu có biết cánh đồng ngoài kia từng là chiến trường không?"
+      },
+      {
+       "who": "player",
+       "text": "Chiến trường ạ?"
+      },
+      {
+       "who": "npc",
+       "text": "Hồi ta còn trẻ, goblin kéo xuống tận cổng làng. Ta cầm kiếm đứng ở chỗ lính gác Tom bây giờ suốt một đêm."
+      },
+      {
+       "who": "npc",
+       "text": "Giờ ta già rồi, chỉ biết trông cậy vào lớp trẻ. Cảm ơn cậu vì đã ở lại giúp làng."
+      }
+     ],
+     "reward": {
+      "exp": 120,
+      "gold": 100
+     }
+    },
+    {
+     "id": "elder_secret",
+     "name": "Bí mật của trưởng làng",
+     "at": 100,
+     "quest": "q_goblin_menace",
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Cậu đã hạ bọn goblin rồi, ta nên kể cậu nghe điều ta giấu bấy lâu."
+      },
+      {
+       "who": "npc",
+       "text": "Thanh kiếm cũ của ta cất dưới hầm nhà. Ta không đủ sức dùng nó nữa."
+      },
+      {
+       "who": "player",
+       "text": "Cháu có thể nhận nó sao?"
+      },
+      {
+       "who": "npc",
+       "text": "Ta tin cậu hơn bất kỳ ai. Cầm lấy, và đừng để lưỡi kiếm này nhuốm máu vô nghĩa."
+      }
+     ],
+     "reward": {
+      "exp": 400,
+      "gems": 3,
+      "items": [
+       {
+        "id": "sword_steel",
+        "count": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "merchant": {
+  "name": "Thương nhân Bo",
+  "color": "#d08a4a",
+  "sprite": {
+   "path": "npcs/merchant"
+  },
+  "greeting": [
+   "Hàng tốt giá hời đây! Xem thử nhé?",
+   "Cỏ may mắn chỉ bán bằng Gem thôi nhé.",
+   "Trứng thú cưng và dây cương thú cưỡi cũng có đủ cả nhé!",
+   "Hoa tươi và quà tặng cũng có đây, tặng ai đó cho thân thiết hơn nhé!"
+  ],
+  "shop": [
+   "potion_hp_small",
+   "potion_hp_medium",
+   "potion_mp_small",
+   "potion_mp_medium",
+   "bread",
+   "meat_roast",
+   "feast",
+   "elixir_exp",
+   "elixir_power",
+   "elixir_guard",
+   "elixir_luck",
+   "revive_charm",
+   "helm_cloth",
+   "gloves_cloth",
+   "pants_cloth",
+   "boots_cloth",
+   "ring_copper",
+   "ring_silver",
+   "necklace_silver",
+   "clover_3",
+   "clover_4",
+   "egg_wolf",
+   "egg_slime",
+   "egg_bird",
+   "reins_horse",
+   "reins_wolf",
+   "flower_daisy",
+   "flower_rose",
+   "flower_lily",
+   "gift_honey_cake",
+   "gift_wine",
+   "gift_ribbon",
+   "gift_perfume",
+   "flower_bouquet",
+   "gift_music_box",
+   "disguise_slime",
+   "disguise_wolf",
+   "disguise_knight",
+   "book_iron_will"
+  ],
+  "bond": {
+   "likes": [
+    "gift_honey_cake",
+    "flower_rose"
+   ],
+   "dislikes": [],
+   "chat": [
+    "Buôn bán vất vả nhưng được gặp nhiều người thú vị như cậu.",
+    "Có thứ gì hay ho ngoài kia thì cứ mang về, ta trả giá hời!"
+   ],
+   "scenes": [
+    {
+     "id": "merchant_dream",
+     "name": "Giấc mơ của Bo",
+     "at": 20,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Cậu biết không, ta mơ có một cửa tiệm lớn ở kinh thành."
+      },
+      {
+       "who": "player",
+       "text": "Sao anh không đi?"
+      },
+      {
+       "who": "npc",
+       "text": "Đường xa, giặc cỏ nhiều. Ta cần người hộ tống... có lẽ một ngày nào đó."
+      }
+     ],
+     "reward": {
+      "gold": 200
+     }
+    },
+    {
+     "id": "merchant_trip",
+     "name": "Chuyến hàng đầu tiên",
+     "at": 100,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Ngày đầu ta bán hàng, một đứa trẻ cho ta chiếc nhẫn đồng này."
+      },
+      {
+       "who": "npc",
+       "text": "Giờ ta muốn cậu giữ nó. Coi như lời cảm ơn vì đã tin tưởng ta."
+      }
+     ],
+     "reward": {
+      "gems": 2,
+      "items": [
+       {
+        "id": "ring_silver",
+        "count": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "smith": {
+  "name": "Thợ rèn Gor",
+  "color": "#8a8f98",
+  "sprite": {
+   "path": "npcs/smith"
+  },
+  "greeting": [
+   "Vũ khí và giáp rèn tại đây đều là hàng chắc tay.",
+   "Có Tinh thạch và Đá cường hóa thì ta sẽ cường hóa trang bị cho cậu. Cỏ may mắn mua ở chỗ thương nhân Bo (trả bằng Gem).",
+   "Mang nanh sói về đây, ta sẽ trả công xứng đáng."
+  ],
+  "quests": [
+   "q_wolf_fangs"
+  ],
+  "shop": [
+   "sword_iron",
+   "bow_hunter",
+   "staff_oak",
+   "helm_leather",
+   "leather_armor",
+   "gloves_leather",
+   "pants_leather",
+   "boots_leather",
+   "helm_iron",
+   "iron_armor",
+   "gloves_iron",
+   "pants_iron",
+   "boots_iron"
+  ],
+  "services": [
+   "enhance"
+  ],
+  "bond": {
+   "likes": [
+    "gift_wine",
+    "wolf_fang",
+    "forge_shard"
+   ],
+   "dislikes": [
+    "flower_rose"
+   ],
+   "chat": [
+    "Lửa lò hôm nay đượm lắm.",
+    "Một lưỡi kiếm tốt cần ba thứ: sắt, lửa và kiên nhẫn."
+   ],
+   "scenes": [
+    {
+     "id": "smith_forge",
+     "name": "Lò rèn nhà Gor",
+     "at": 20,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Lò rèn này do cha ta dựng. Ông bảo: kim loại không biết nói dối."
+      },
+      {
+       "who": "npc",
+       "text": "Rèn đồ cũng như làm người, nung đủ lửa thì mới cứng."
+      }
+     ],
+     "reward": {
+      "exp": 150,
+      "items": [
+       {
+        "id": "forge_shard",
+        "count": 10
+       }
+      ]
+     }
+    },
+    {
+     "id": "smith_vow",
+     "name": "Lời hứa của thợ rèn",
+     "at": 100,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Ta chưa từng làm món gì cho riêng ai, nhưng cậu thì khác."
+      },
+      {
+       "who": "npc",
+       "text": "Đây là Đục huyền bí ta giữ lâu nay. Dùng nó thật xứng đáng nhé."
+      }
+     ],
+     "reward": {
+      "items": [
+       {
+        "id": "mystic_drill",
+        "count": 2
+       }
+      ],
+      "gems": 2
+     }
+    }
+   ]
+  }
+ },
+ "guard": {
+  "name": "Lính gác Tom",
+  "color": "#8aa0c0",
+  "sprite": {
+   "path": "npcs/guard"
+  },
+  "greeting": [
+   "Cổng phía đông dẫn ra đồng cỏ, nơi có slime và sói.",
+   "Rừng phía sau đồng cỏ rất nguy hiểm. Hãy đạt cấp 5 trước khi vào."
+  ],
+  "bond": {
+   "likes": [
+    "gift_wine",
+    "gift_honey_cake"
+   ],
+   "dislikes": [],
+   "chat": [
+    "Đứng gác cả ngày cũng buồn, có người trò chuyện thật tốt.",
+    "Dạo này quái ngoài đồng đông hơn trước."
+   ],
+   "scenes": [
+    {
+     "id": "guard_post",
+     "name": "Trạm gác đêm",
+     "at": 20,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Đêm trực dài nhất ta nhớ là đêm sói hú vây quanh cổng."
+      },
+      {
+       "who": "player",
+       "text": "Anh không sợ à?"
+      },
+      {
+       "who": "npc",
+       "text": "Sợ chứ. Nhưng sau lưng ta là cả làng, nên ta không lùi."
+      }
+     ],
+     "reward": {
+      "exp": 150,
+      "gold": 80
+     }
+    },
+    {
+     "id": "guard_oath",
+     "name": "Lời thề hộ vệ",
+     "at": 60,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Nếu một ngày cậu cần người đi cùng, cứ nói với ta."
+      },
+      {
+       "who": "npc",
+       "text": "Cổng làng đã có người thay phiên, ta có thể rời trạm một thời gian."
+      }
+     ],
+     "reward": {
+      "exp": 250
+     }
+    }
+   ],
+   "recruit": {
+    "at": 50,
+    "cost": {
+     "gold": 300
+    },
+    "role": "Hộ vệ cận chiến",
+    "desc": "Lính gác dày dạn, xông lên chém kẻ địch và dựng khiên bảo vệ bạn.",
+    "size": 10,
+    "atk_ratio": 0.6,
+    "speed": 1.05,
+    "attack": {
+     "kind": "melee",
+     "range": 34,
+     "cooldown": 1.0,
+     "color": "#cfe0ff"
+    },
+    "skills": [
+     {
+      "id": "guard_slash",
+      "name": "Chém Mạnh",
+      "unlock_level": 1,
+      "kind": "strike",
+      "mult": 2.0,
+      "range": 80,
+      "cooldown": 5,
+      "color": "#cfe0ff",
+      "desc": "Lao tới chém mục tiêu."
+     },
+     {
+      "id": "guard_shield",
+      "name": "Khiên Hộ Vệ",
+      "unlock_level": 3,
+      "kind": "buff",
+      "stat": "def",
+      "amount": 0.2,
+      "duration": 12,
+      "cooldown": 28,
+      "when": "combat",
+      "color": "#8aa0ff",
+      "desc": "Dựng khiên, tăng phòng thủ cho bạn khi giao chiến."
+     },
+     {
+      "id": "guard_whirl",
+      "name": "Xoáy Kiếm",
+      "unlock_level": 5,
+      "kind": "nova",
+      "at": "self",
+      "mult": 1.8,
+      "radius": 80,
+      "cooldown": 14,
+      "slow": 0.3,
+      "slow_duration": 2,
+      "color": "#cfe0ff",
+      "desc": "Xoay kiếm quanh mình, làm chậm quái xung quanh."
+     }
+    ],
+    "lines": {
+     "join": "Được thôi, ta sẽ đi cùng cậu một chuyến.",
+     "leave": "Ta quay về trạm gác. Cần thì cứ gọi."
+    }
+   }
+  }
+ },
+ "sage": {
+  "name": "Pháp sư Mira",
+  "color": "#9a7bd8",
+  "sprite": {
+   "path": "npcs/sage"
+  },
+  "greeting": [
+   "Ta có thể đục lỗ trên trang bị của cậu và khảm đá quý vào đó.",
+   "Cần Đục huyền bí (Boss hay rơi), vàng và Gem. Mỗi món tối đa 5 lỗ."
+  ],
+  "services": [
+   "socket"
+  ],
+  "bond": {
+   "likes": [
+    "flower_lily",
+    "gift_perfume",
+    "gift_music_box"
+   ],
+   "dislikes": [
+    "wolf_fang"
+   ],
+   "chat": [
+    "Sách cổ nói rằng mỗi ngôi sao là một ký ức.",
+    "Pháp thuật cần tĩnh tâm. Cậu có đang tĩnh không?"
+   ],
+   "scenes": [
+    {
+     "id": "sage_book",
+     "name": "Cuốn sách cổ",
+     "at": 20,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Cuốn sách này ta tìm thấy trong tháp bỏ hoang, chữ trong đó mờ gần hết."
+      },
+      {
+       "who": "player",
+       "text": "Chị đọc được không?"
+      },
+      {
+       "who": "npc",
+       "text": "Chỉ vài dòng. Nhưng có một câu ta nhớ mãi: 'Kẻ giữ lời hứa sẽ được ánh sáng dẫn lối.'"
+      }
+     ],
+     "reward": {
+      "exp": 200
+     }
+    },
+    {
+     "id": "sage_vision",
+     "name": "Linh ảnh",
+     "at": 100,
+     "lines": [
+      {
+       "who": "npc",
+       "text": "Đêm qua ta thấy một linh ảnh: cậu đứng trước cánh cổng phát sáng."
+      },
+      {
+       "who": "npc",
+       "text": "Ta không biết đó là điềm lành hay dữ, nhưng ta muốn đi cùng cậu để tận mắt xem."
+      }
+     ],
+     "reward": {
+      "gems": 3,
+      "exp": 300
+     }
+    }
+   ],
+   "recruit": {
+    "at": 100,
+    "cost": {
+     "gold": 800
+    },
+    "role": "Pháp sư hỗ trợ",
+    "desc": "Bắn phép từ xa, chữa thương và hồi mana cho bạn khi cần.",
+    "size": 9,
+    "atk_ratio": 0.55,
+    "speed": 1.0,
+    "attack": {
+     "kind": "ranged",
+     "range": 190,
+     "cooldown": 1.3,
+     "color": "#d9b8ff"
+    },
+    "skills": [
+     {
+      "id": "sage_bolt",
+      "name": "Tia Pháp Thuật",
+      "unlock_level": 1,
+      "kind": "bolt",
+      "mult": 2.0,
+      "range": 200,
+      "cooldown": 4,
+      "color": "#d9b8ff",
+      "desc": "Bắn tia phép vào mục tiêu."
+     },
+     {
+      "id": "sage_heal",
+      "name": "Ánh Sáng Chữa Lành",
+      "unlock_level": 4,
+      "kind": "heal",
+      "heal_pct": 0.2,
+      "hp_below": 0.5,
+      "cooldown": 25,
+      "color": "#8aff9a",
+      "desc": "Hồi máu cho bạn khi máu xuống thấp."
+     },
+     {
+      "id": "sage_mana",
+      "name": "Suối Nguồn",
+      "unlock_level": 5,
+      "kind": "mana",
+      "mana_pct": 0.2,
+      "mp_below": 0.35,
+      "cooldown": 30,
+      "color": "#8ab0ff",
+      "desc": "Hồi mana cho bạn khi cạn mana."
+     }
+    ],
+    "lines": {
+     "join": "Được, ta sẽ đồng hành. Hy vọng ta không làm cậu thất vọng.",
+     "leave": "Ta về tháp nghiên cứu thêm. Cứ gọi nếu cần."
+    }
+   }
+  }
+ },
+ "captain": {
+  "name": "Đội trưởng Rex",
+  "color": "#d9a441",
+  "sprite": {
+   "path": "npcs/captain"
+  },
+  "greeting": [
+   "Một thiên thạch cổ đại vừa rơi xuống hố phía bắc. Quái đang đổ về phá nó, mỗi đợt từ một hướng, và tôi sẽ báo trước cho cậu.",
+   "Bảo vệ thiên thạch qua 15 tầng. Nếu nó nổ, chúng ta thất bại. Cậu sẵn sàng chưa?"
+  ],
+  "dungeon": "meteor"
+ },
+ "wingsmith": {
+  "name": "Thợ Cánh Aria",
+  "color": "#8fd0ff",
+  "sprite": {
+   "path": "npcs/wingsmith"
+  },
+  "greeting": [
+   "Ta chế tạo Cánh cho những chiến binh dày dạn. Mỗi chiếc cần 80 lông xanh, 60 lông vàng, 40 lông tím, 20 lông cam và 100 xương cánh.",
+   "Lông xanh rơi từ quái, lông vàng từ Tinh Anh, lông tím từ Thủ lĩnh, lông cam từ Boss và quái trong phó bản. Xương cánh thì cậu có khi cường hóa trang bị ở Thợ rèn Gor.",
+   "Có sáu loại Cánh, mỗi loại tăng một chỉ số. Cánh có thể cường hóa tới cấp 10 bằng chính những nguyên liệu đó."
+  ],
+  "services": [
+   "wings"
+  ]
+ },
+ "teleport_stone": {
+  "name": "Đá Dịch Chuyển",
+  "color": "#7fd6ff",
+  "teleport": {}
+ },
+ "storage_chest": {
+  "name": "Rương Đồ",
+  "color": "#e0b040",
+  "storage": {}
+ },
+ "duelist": {
+  "name": "Kiếm khách Orin",
+  "color": "#3a7bd5",
+  "greeting": [
+   "Kiếm của ta đã lâu không gặp đối thủ xứng tầm.",
+   "Cậu có đủ gan thử sức với ta không?"
+  ],
+  "boss_form": {
+   "monster": "duelist_orin",
+   "prompt": "Thách đấu Orin",
+   "ask": "Ta không nương tay đâu. Sẵn sàng chưa?",
+   "confirm": "Sẵn sàng!",
+   "cancel": "Để lúc khác",
+   "min_level": 5,
+   "scene": {
+    "title": "KIẾM KHÁCH ORIN",
+    "subtitle": "Lời thách đấu",
+    "color": "#4aa0ff",
+    "flash": "#ffffff",
+    "shake": 4,
+    "lines": [
+     {
+      "who": "npc",
+      "text": "Được lắm, {player}. Để ta cho cậu thấy kiếm thật là thế nào.",
+      "face": "angry"
+     }
+    ]
+   },
+   "outro": {
+    "lines": [
+     {
+      "who": "npc",
+      "text": "Hà... cậu thắng rồi. Ta phục.",
+      "face": "hurt"
+     }
+    ]
+   },
+   "after": "return",
+   "return_delay": 3,
+   "return_text": "Orin phủi bụi, cười gượng: \"Lần sau ta sẽ mạnh hơn.\""
+  }
+ },
+ "story_mentor": {
+  "name": "Kiếm sư Varen",
+  "color": "#c9a86a",
+  "sprite": {
+   "path": "npcs/story_mentor"
+  },
+  "greeting": [
+   "Ta là Varen, người canh giữ nơi này.",
+   "Ngươi còn quá yếu để đối đầu với hắn."
+  ]
+ },
+ "story_guide": {
+  "name": "Cô gái bìa rừng",
+  "color": "#8fd0a8",
+  "sprite": {
+   "path": "npcs/story_guide"
+  },
+  "greeting": [
+   "Cậu tỉnh rồi à? May quá!",
+   "Slime đang phá ruộng ở phía đông, cậu giúp tớ với!"
+  ],
+  "quests": [
+   "q_story_slime"
+  ]
+ }
+}

@@ -1,0 +1,1421 @@
+{
+ "training_dummy": {
+  "name": "Bù nhìn tập luyện",
+  "color": "#d9b96a",
+  "size": 13,
+  "dummy": true,
+  "level": 1,
+  "hp": 1000,
+  "atk": 0,
+  "def": 0,
+  "speed": 0,
+  "aggro_range": 0,
+  "leash_range": 0,
+  "attack_range": 0,
+  "attack_cooldown": 9999,
+  "exp": 0,
+  "gold": [
+   0,
+   0
+  ],
+  "respawn": 0,
+  "elite": false,
+  "chieftain": false,
+  "drops": []
+ },
+ "slime": {
+  "name": "Slime",
+  "color": "#6bd36b",
+  "size": 12,
+  "sprite": {
+   "path": "monsters/slime"
+  },
+  "level": 1,
+  "hp": 32,
+  "atk": 6,
+  "def": 0,
+  "speed": 42,
+  "aggro_range": 90,
+  "leash_range": 220,
+  "attack_range": 22,
+  "attack_cooldown": 1.3,
+  "exp": 9,
+  "gold": [
+   2,
+   6
+  ],
+  "respawn": 10,
+  "chieftain": {
+   "name": "Tộc Trưởng Slime Độc",
+   "color": "#a45cf0",
+   "tint": "#c79bff",
+   "level_bonus": 5,
+   "hp_mult": 28,
+   "atk_mult": 3.6,
+   "def_bonus": 3,
+   "size_mult": 1.9,
+   "speed_mult": 1.3,
+   "skills": [
+    "ct_slime_burst",
+    "ct_slime_ring",
+    "ct_slime_leap",
+    "ct_slime_summon"
+   ],
+   "drops": [
+    {
+     "item": "amulet_slime",
+     "chance": 0.25,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "egg_slime",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "potion_hp_small",
+     "chance": 0.8,
+     "count": [
+      2,
+      4
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "chance": 0.6,
+     "items": [
+      "sword_iron",
+      "bow_hunter",
+      "staff_oak",
+      "helm_leather",
+      "leather_armor",
+      "gloves_leather",
+      "pants_leather",
+      "boots_leather",
+      "necklace_silver",
+      "ring_silver"
+     ]
+    },
+    {
+     "chance": 0.06,
+     "items": [
+      "sword_steel",
+      "bow_elven",
+      "staff_crystal",
+      "helm_iron",
+      "gloves_iron",
+      "necklace_jade",
+      "ring_jade"
+     ]
+    }
+   ]
+  },
+  "elite": {
+   "name": "Slime Khổng Lồ",
+   "skills": [
+    "elite_smash",
+    "elite_spit"
+   ],
+   "drops": [
+    {
+     "item": "helm_leather",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "gloves_leather",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "pants_leather",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "boots_leather",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_silver",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "drops": [
+   {
+    "item": "slime_jelly",
+    "chance": 0.55,
+    "count": [
+     1,
+     2
+    ]
+   },
+   {
+    "item": "potion_hp_small",
+    "chance": 0.08,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "amulet_slime",
+    "chance": 0.015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "helm_cloth",
+    "chance": 0.01,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "gloves_cloth",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "pants_cloth",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "boots_cloth",
+    "chance": 0.01,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "wolf": {
+  "name": "Sói hoang",
+  "color": "#a0a0a8",
+  "size": 13,
+  "sprite": {
+   "path": "monsters/wolf"
+  },
+  "level": 3,
+  "hp": 70,
+  "atk": 12,
+  "def": 2,
+  "speed": 82,
+  "aggro_range": 130,
+  "leash_range": 260,
+  "attack_range": 24,
+  "attack_cooldown": 1.0,
+  "exp": 22,
+  "gold": [
+   5,
+   12
+  ],
+  "respawn": 14,
+  "chieftain": {
+   "name": "Sói Chúa Bầy Đêm",
+   "color": "#4a58d8",
+   "tint": "#8a9aff",
+   "hp_mult": 14,
+   "atk_mult": 2.0,
+   "skills": [
+    "ct_wolf_pounce",
+    "ct_wolf_claw",
+    "ct_wolf_rage",
+    "ct_wolf_howl"
+   ],
+   "drops": [
+    {
+     "item": "egg_wolf",
+     "chance": 0.06,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "reins_wolf",
+     "chance": 0.04,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "potion_hp_small",
+     "chance": 0.8,
+     "count": [
+      2,
+      4
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "chance": 0.6,
+     "items": [
+      "sword_iron",
+      "bow_hunter",
+      "staff_oak",
+      "helm_iron",
+      "gloves_iron",
+      "pants_iron",
+      "boots_iron",
+      "necklace_silver",
+      "ring_silver"
+     ]
+    },
+    {
+     "chance": 0.07,
+     "items": [
+      "sword_steel",
+      "bow_elven",
+      "staff_crystal",
+      "iron_armor",
+      "necklace_jade",
+      "ring_jade"
+     ]
+    }
+   ]
+  },
+  "elite": {
+   "name": "Sói Đầu Đàn",
+   "skills": [
+    "elite_charge",
+    "elite_frenzy"
+   ],
+   "drops": [
+    {
+     "item": "boots_iron",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "gloves_iron",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "necklace_silver",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_jade",
+     "chance": 0.015,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "drops": [
+   {
+    "item": "wolf_fang",
+    "chance": 0.5,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "potion_hp_small",
+    "chance": 0.12,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "leather_armor",
+    "chance": 0.015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "helm_leather",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "gloves_leather",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "pants_leather",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "boots_leather",
+    "chance": 0.015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_silver",
+    "chance": 0.008,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "goblin": {
+  "name": "Goblin",
+  "color": "#8ab04a",
+  "size": 13,
+  "sprite": {
+   "path": "monsters/goblin"
+  },
+  "level": 5,
+  "hp": 125,
+  "atk": 20,
+  "def": 4,
+  "speed": 66,
+  "aggro_range": 140,
+  "leash_range": 280,
+  "attack_range": 26,
+  "attack_cooldown": 1.1,
+  "exp": 48,
+  "gold": [
+   10,
+   24
+  ],
+  "respawn": 18,
+  "chieftain": {
+   "name": "Đại Tướng Goblin",
+   "color": "#d8482c",
+   "tint": "#ff8a6a",
+   "hp_mult": 14,
+   "atk_mult": 2.0,
+   "skills": [
+    "ct_gob_volley",
+    "ct_gob_bash",
+    "ct_gob_rush",
+    "ct_gob_banner",
+    "ct_gob_summon"
+   ],
+   "drops": [
+    {
+     "item": "potion_hp_medium",
+     "chance": 0.8,
+     "count": [
+      2,
+      3
+     ]
+    },
+    {
+     "item": "potion_mp_small",
+     "chance": 0.6,
+     "count": [
+      2,
+      3
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "chance": 0.6,
+     "items": [
+      "sword_steel",
+      "bow_elven",
+      "staff_crystal",
+      "helm_iron",
+      "iron_armor",
+      "gloves_iron",
+      "pants_iron",
+      "boots_iron",
+      "necklace_jade",
+      "ring_jade"
+     ]
+    },
+    {
+     "chance": 0.06,
+     "items": [
+      "sword_dragon",
+      "bow_dragon",
+      "staff_dragon",
+      "helm_dragon",
+      "armor_dragon",
+      "gloves_dragon",
+      "pants_dragon",
+      "boots_dragon",
+      "necklace_dragon",
+      "ring_dragon"
+     ]
+    }
+   ]
+  },
+  "elite": {
+   "name": "Goblin Đột Kích",
+   "skills": [
+    "elite_smash",
+    "elite_spit",
+    "elite_frenzy"
+   ],
+   "drops": [
+    {
+     "item": "helm_iron",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "iron_armor",
+     "chance": 0.04,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "necklace_jade",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_jade",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_dragon",
+     "chance": 0.004,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "drops": [
+   {
+    "item": "goblin_ear",
+    "chance": 0.5,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "potion_mp_small",
+    "chance": 0.12,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_copper",
+    "chance": 0.02,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_silver",
+    "chance": 0.015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "necklace_silver",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "helm_iron",
+    "chance": 0.005,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "gloves_iron",
+    "chance": 0.005,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "skeleton": {
+  "name": "Bộ xương",
+  "color": "#e0dcc8",
+  "size": 14,
+  "sprite": {
+   "path": "monsters/skeleton"
+  },
+  "level": 8,
+  "hp": 230,
+  "atk": 32,
+  "def": 8,
+  "speed": 60,
+  "aggro_range": 150,
+  "leash_range": 300,
+  "attack_range": 28,
+  "attack_cooldown": 1.2,
+  "exp": 95,
+  "gold": [
+   20,
+   48
+  ],
+  "respawn": 22,
+  "chieftain": {
+   "name": "Tướng Xương Hắc Ám",
+   "color": "#2fa88c",
+   "tint": "#7af0cf",
+   "hp_mult": 14,
+   "atk_mult": 2.0,
+   "skills": [
+    "ct_bone_curse",
+    "ct_bone_ring",
+    "ct_bone_cleave",
+    "ct_bone_summon"
+   ],
+   "drops": [
+    {
+     "item": "potion_hp_medium",
+     "chance": 0.9,
+     "count": [
+      2,
+      4
+     ]
+    }
+   ],
+   "pools": [
+    {
+     "chance": 0.55,
+     "items": [
+      "sword_dragon",
+      "bow_dragon",
+      "staff_dragon",
+      "helm_dragon",
+      "armor_dragon",
+      "gloves_dragon",
+      "pants_dragon",
+      "boots_dragon",
+      "necklace_dragon",
+      "ring_dragon"
+     ]
+    },
+    {
+     "chance": 0.03,
+     "items": [
+      "sword_phoenix",
+      "bow_phoenix",
+      "staff_phoenix",
+      "helm_phoenix",
+      "armor_phoenix",
+      "gloves_phoenix",
+      "pants_phoenix",
+      "boots_phoenix",
+      "necklace_phoenix",
+      "ring_phoenix"
+     ]
+    }
+   ]
+  },
+  "elite": {
+   "name": "Hiệp Sĩ Xương",
+   "skills": [
+    "elite_smash",
+    "elite_charge",
+    "elite_spit"
+   ],
+   "drops": [
+    {
+     "item": "helm_dragon",
+     "chance": 0.015,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "gloves_dragon",
+     "chance": 0.015,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "pants_dragon",
+     "chance": 0.015,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "boots_dragon",
+     "chance": 0.02,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_dragon",
+     "chance": 0.02,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "necklace_dragon",
+     "chance": 0.02,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_dragon",
+     "chance": 0.01,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_phoenix",
+     "chance": 0.003,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "drops": [
+   {
+    "item": "bone_fragment",
+    "chance": 0.5,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "potion_hp_medium",
+    "chance": 0.1,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "iron_armor",
+    "chance": 0.012,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "pants_iron",
+    "chance": 0.01,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "boots_iron",
+    "chance": 0.01,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "necklace_jade",
+    "chance": 0.008,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_jade",
+    "chance": 0.008,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "sword_steel",
+    "chance": 0.004,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "bow_elven",
+    "chance": 0.004,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "staff_crystal",
+    "chance": 0.004,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_dragon",
+    "chance": 0.0015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "necklace_dragon",
+    "chance": 0.0015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "boots_dragon",
+    "chance": 0.0015,
+    "count": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "ring_phoenix",
+    "chance": 0.0003,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "slime_king": {
+  "name": "Vua Slime",
+  "color": "#3fbf5f",
+  "size": 24,
+  "rank": "boss",
+  "sprite": {
+   "path": "monsters/slime_king"
+  },
+  "level": 6,
+  "hp": 900,
+  "atk": 24,
+  "def": 3,
+  "speed": 52,
+  "aggro_range": 150,
+  "leash_range": 380,
+  "attack_range": 34,
+  "attack_cooldown": 1.4,
+  "exp": 450,
+  "gold": [
+   150,
+   250
+  ],
+  "respawn": 300,
+  "skills": [
+   "king_slam",
+   "king_spit",
+   "king_summon"
+  ],
+  "skill_gap": [
+   2.5,
+   4.0
+  ],
+  "enrage_hp": 0.3,
+  "enrage_atk": 0.3,
+  "enrage_speed": 0.2,
+  "slow_resist": 0.5,
+  "drops": [
+   {
+    "item": "slime_jelly",
+    "chance": 1.0,
+    "count": [
+     4,
+     7
+    ]
+   },
+   {
+    "item": "potion_hp_small",
+    "chance": 1.0,
+    "count": [
+     3,
+     5
+    ]
+   },
+   {
+    "item": "potion_mp_small",
+    "chance": 0.6,
+    "count": [
+     2,
+     3
+    ]
+   }
+  ],
+  "pools": [
+   {
+    "chance": 1.0,
+    "items": [
+     "sword_iron",
+     "bow_hunter",
+     "staff_oak",
+     "helm_leather",
+     "leather_armor",
+     "gloves_leather",
+     "pants_leather",
+     "boots_leather",
+     "necklace_silver",
+     "ring_silver"
+    ]
+   },
+   {
+    "chance": 0.2,
+    "items": [
+     "sword_steel",
+     "bow_elven",
+     "staff_crystal",
+     "helm_iron",
+     "iron_armor",
+     "gloves_iron",
+     "pants_iron",
+     "boots_iron",
+     "necklace_jade",
+     "ring_jade"
+    ]
+   }
+  ]
+ },
+ "goblin_chief": {
+  "name": "Thủ Lĩnh Goblin",
+  "color": "#a8c84a",
+  "size": 22,
+  "rank": "boss",
+  "sprite": {
+   "path": "monsters/goblin_chief"
+  },
+  "level": 10,
+  "hp": 1800,
+  "atk": 40,
+  "def": 9,
+  "speed": 72,
+  "aggro_range": 170,
+  "leash_range": 420,
+  "attack_range": 34,
+  "attack_cooldown": 1.2,
+  "exp": 1300,
+  "gold": [
+   400,
+   700
+  ],
+  "respawn": 600,
+  "skills": [
+   "chief_charge",
+   "chief_stomp",
+   "chief_warcry",
+   "chief_summon"
+  ],
+  "skill_gap": [
+   2.2,
+   3.6
+  ],
+  "enrage_hp": 0.25,
+  "enrage_atk": 0.3,
+  "enrage_speed": 0.2,
+  "slow_resist": 0.5,
+  "drops": [
+   {
+    "item": "goblin_ear",
+    "chance": 1.0,
+    "count": [
+     4,
+     6
+    ]
+   },
+   {
+    "item": "potion_hp_medium",
+    "chance": 1.0,
+    "count": [
+     2,
+     4
+    ]
+   },
+   {
+    "item": "potion_mp_small",
+    "chance": 0.8,
+    "count": [
+     2,
+     4
+    ]
+   }
+  ],
+  "pools": [
+   {
+    "chance": 1.0,
+    "items": [
+     "sword_steel",
+     "bow_elven",
+     "staff_crystal",
+     "helm_iron",
+     "iron_armor",
+     "gloves_iron",
+     "pants_iron",
+     "boots_iron",
+     "necklace_jade",
+     "ring_jade"
+    ]
+   },
+   {
+    "chance": 0.15,
+    "items": [
+     "sword_dragon",
+     "bow_dragon",
+     "staff_dragon",
+     "helm_dragon",
+     "armor_dragon",
+     "gloves_dragon",
+     "pants_dragon",
+     "boots_dragon",
+     "necklace_dragon",
+     "ring_dragon"
+    ]
+   }
+  ]
+ },
+ "bone_lord": {
+  "name": "Chúa Xương",
+  "color": "#d8d4c0",
+  "size": 26,
+  "rank": "boss",
+  "sprite": {
+   "path": "monsters/bone_lord"
+  },
+  "level": 15,
+  "hp": 3600,
+  "atk": 62,
+  "def": 14,
+  "speed": 66,
+  "aggro_range": 190,
+  "leash_range": 460,
+  "attack_range": 38,
+  "attack_cooldown": 1.2,
+  "exp": 2400,
+  "gold": [
+   900,
+   1500
+  ],
+  "respawn": 900,
+  "skills": [
+   "bone_rain",
+   "bone_nova",
+   "bone_slam",
+   "bone_summon"
+  ],
+  "skill_gap": [
+   2.0,
+   3.4
+  ],
+  "enrage_hp": 0.3,
+  "enrage_atk": 0.35,
+  "enrage_speed": 0.2,
+  "slow_resist": 0.6,
+  "drops": [
+   {
+    "item": "bone_fragment",
+    "chance": 1.0,
+    "count": [
+     5,
+     8
+    ]
+   },
+   {
+    "item": "potion_hp_medium",
+    "chance": 1.0,
+    "count": [
+     3,
+     5
+    ]
+   }
+  ],
+  "pools": [
+   {
+    "chance": 1.0,
+    "items": [
+     "sword_dragon",
+     "bow_dragon",
+     "staff_dragon",
+     "helm_dragon",
+     "armor_dragon",
+     "gloves_dragon",
+     "pants_dragon",
+     "boots_dragon",
+     "necklace_dragon",
+     "ring_dragon"
+    ]
+   },
+   {
+    "chance": 0.08,
+    "items": [
+     "sword_phoenix",
+     "bow_phoenix",
+     "staff_phoenix",
+     "helm_phoenix",
+     "armor_phoenix",
+     "gloves_phoenix",
+     "pants_phoenix",
+     "boots_phoenix",
+     "necklace_phoenix",
+     "ring_phoenix"
+    ]
+   }
+  ]
+ },
+ "wandering_knight": {
+  "name": "Hiệp Sĩ Lang Thang",
+  "color": "#c0392b",
+  "size": 14,
+  "humanoid": true,
+  "rank": "boss",
+  "level": 12,
+  "hp": 2600,
+  "atk": 52,
+  "def": 11,
+  "speed": 84,
+  "aggro_range": 280,
+  "leash_range": 700,
+  "attack_range": 38,
+  "attack_cooldown": 1.0,
+  "patrol_speed": 0.7,
+  "hunt_bias": 0.4,
+  "exp": 1800,
+  "gold": [
+   500,
+   900
+  ],
+  "respawn": 600,
+  "skills": [
+   "wk_dash_slash",
+   "wk_whirl",
+   "wk_arc_volley",
+   "wk_battle_cry"
+  ],
+  "skill_gap": [
+   1.8,
+   3.0
+  ],
+  "enrage_hp": 0.3,
+  "enrage_atk": 0.3,
+  "enrage_speed": 0.2,
+  "slow_resist": 0.5,
+  "drops": [
+   {
+    "item": "potion_hp_medium",
+    "chance": 1.0,
+    "count": [
+     2,
+     4
+    ]
+   },
+   {
+    "item": "potion_mp_small",
+    "chance": 0.8,
+    "count": [
+     2,
+     4
+    ]
+   },
+   {
+    "item": "chest_purple",
+    "chance": 0.5,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ],
+  "pools": [
+   {
+    "chance": 1.0,
+    "items": [
+     "sword_steel",
+     "bow_elven",
+     "staff_crystal",
+     "helm_iron",
+     "iron_armor",
+     "gloves_iron",
+     "pants_iron",
+     "boots_iron",
+     "necklace_jade",
+     "ring_jade"
+    ]
+   },
+   {
+    "chance": 0.15,
+    "items": [
+     "sword_dragon",
+     "bow_dragon",
+     "staff_dragon",
+     "helm_dragon",
+     "armor_dragon",
+     "gloves_dragon",
+     "pants_dragon",
+     "boots_dragon",
+     "necklace_dragon",
+     "ring_dragon"
+    ]
+   }
+  ],
+  "roaming": {
+   "enabled": true,
+   "maps": [
+    "field",
+    "forest",
+    "graveyard"
+   ],
+   "weight": 1,
+   "chance": 0.6,
+   "min_level": 8,
+   "lifetime": 900,
+   "cooldown": 1500,
+   "announce": "{boss} đang lang thang ở {map}! Hãy cẩn thận.",
+   "announce_color": "#ff5a4a",
+   "intro": {
+    "title": "HIỆP SĨ LANG THANG",
+    "subtitle": "Kẻ không tên trên con đường cũ",
+    "color": "#ff6a50",
+    "flash": "#ffffff",
+    "shake": 6,
+    "lines": [
+     {
+      "who": "npc",
+      "text": "Ngươi cũng đến đây để thử kiếm với ta sao, {player}?",
+      "face": "smile"
+     },
+     {
+      "who": "player",
+      "text": "Ta chỉ đi ngang qua thôi."
+     },
+     {
+      "who": "npc",
+      "text": "Đã gặp ta thì không ai đi ngang qua được nữa. Rút kiếm ra!",
+      "face": "angry"
+     }
+    ]
+   },
+   "outro": {
+    "lines": [
+     {
+      "who": "npc",
+      "text": "Kiếm của ngươi... nhanh hơn ta nhớ.",
+      "face": "hurt"
+     },
+     {
+      "who": "narrator",
+      "text": "Hiệp sĩ gục xuống, ánh mắt dần dịu lại, rồi tan vào làn gió."
+     }
+    ]
+   }
+  }
+ },
+ "duelist_orin": {
+  "name": "Kiếm khách Orin",
+  "color": "#3a7bd5",
+  "size": 13,
+  "humanoid": true,
+  "rank": "boss",
+  "level": 8,
+  "hp": 1500,
+  "atk": 34,
+  "def": 7,
+  "speed": 78,
+  "aggro_range": 260,
+  "leash_range": 600,
+  "attack_range": 36,
+  "attack_cooldown": 1.1,
+  "exp": 900,
+  "gold": [
+   200,
+   400
+  ],
+  "respawn": 600,
+  "skills": [
+   "wk_dash_slash",
+   "wk_whirl"
+  ],
+  "skill_gap": [
+   2.2,
+   3.4
+  ],
+  "enrage_hp": 0.25,
+  "enrage_atk": 0.25,
+  "enrage_speed": 0.15,
+  "slow_resist": 0.4,
+  "drops": [
+   {
+    "item": "potion_hp_medium",
+    "chance": 1.0,
+    "count": [
+     1,
+     3
+    ]
+   },
+   {
+    "item": "potion_mp_small",
+    "chance": 0.6,
+    "count": [
+     1,
+     2
+    ]
+   }
+  ],
+  "pools": [
+   {
+    "chance": 0.6,
+    "items": [
+     "sword_steel",
+     "helm_iron",
+     "iron_armor",
+     "gloves_iron",
+     "pants_iron",
+     "boots_iron",
+     "ring_jade"
+    ]
+   }
+  ]
+ },
+ "shadow_king": {
+  "name": "Hắc Ảnh Vương",
+  "color": "#7a4fd0",
+  "size": 28,
+  "rank": "boss",
+  "sprite": {
+   "path": "monsters/shadow_king"
+  },
+  "level": 50,
+  "hp": 60000,
+  "atk": 420,
+  "def": 120,
+  "speed": 96,
+  "aggro_range": 400,
+  "leash_range": 900,
+  "attack_range": 46,
+  "attack_cooldown": 0.9,
+  "exp": 0,
+  "gold": [
+   0,
+   0
+  ],
+  "respawn": 3600,
+  "skills": [
+   "sk_shadow_cleave",
+   "sk_shadow_rain",
+   "sk_shadow_nova"
+  ],
+  "skill_gap": [
+   2.0,
+   3.0
+  ],
+  "enrage_hp": 0.0,
+  "slow_resist": 0.6,
+  "drops": [],
+  "pools": [
+   {
+    "chance": 1.0,
+    "items": [
+     "potion_hp_medium"
+    ]
+   }
+  ]
+ }
+}

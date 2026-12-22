@@ -1,0 +1,8 @@
+{
+  "white":  {"name": "Trắng", "color": "#f2f2f2", "rank": 0},
+  "blue":   {"name": "Lam",   "color": "#4da3ff", "rank": 1},
+  "yellow": {"name": "Vàng",  "color": "#ffd23f", "rank": 2},
+  "purple": {"name": "Tím",   "color": "#b76cff", "rank": 3},
+  "orange": {"name": "Cam",   "color": "#ff8a1f", "rank": 4},
+  "red":    {"name": "Đỏ",    "color": "#ff3b3b", "rank": 5}
+}

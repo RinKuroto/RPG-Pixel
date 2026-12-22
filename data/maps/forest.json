@@ -1,0 +1,240 @@
+{
+ "name": "Rừng Sâu",
+ "tile_size": 32,
+ "safe": false,
+ "recommended_level": 5,
+ "bgm": "audio/bgm_forest.ogg",
+ "tiles": {
+  ".": {
+   "name": "forest_grass",
+   "color": "#2f5a2c",
+   "solid": false
+  },
+  ",": {
+   "name": "forest_path",
+   "color": "#6a5a3a",
+   "solid": false
+  },
+  "T": {
+   "name": "forest_tree",
+   "color": "#1f4a20",
+   "solid": true
+  },
+  "~": {
+   "name": "swamp",
+   "color": "#3a5a4a",
+   "solid": true
+  },
+  "f": {
+   "name": "mushroom",
+   "color": "#7a5a8a",
+   "solid": false
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "T.....T........T.....TTT.....T.................T",
+  "T.............f.....TTTT.....TT...........TT...T",
+  "T.................Tf.TTT....T.....T.........T..T",
+  "T....f....................T..........TTT....TTTT",
+  "T....~~~............................TTTTT.T.TTTT",
+  "T....~~~..............T.f........fTTTTTTTT..TTTT",
+  "T...f~~~...........TTT.............TTTTTTT.f...T",
+  "T.................TTTT.............~TTTTTT.....T",
+  "T.................TTTT.............~~TTTT......T",
+  "T................TTTTTT............~~TTT.T.....T",
+  "T...............TTTTTTT...T..T.....~~..........T",
+  "T...............TTTTTTT.....f....~~~TTT........T",
+  "T..............TTTTTTTTT....f.....TTTTTT.......T",
+  "T................TTTTTTT..T...f....TTTTT.......T",
+  ",,........T......TTTTTTTTT..f......TTTTTT.....,,",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  ",,.........f....TTTT~~~TTTTT.......T..TTT.....,,",
+  "TT..............TTTT~~~TTTTT...f..............TT",
+  "T............T...TTTTTTTTTTT..T............TTTTT",
+  "T.......TTT.......T~~~TTTTT................TTTTT",
+  "T......TTTTT......~~~~~TTT....ffT..........TTTTT",
+  "T...TTTTTTTT..T..~.....~.T.................TTTTT",
+  "T..TTTTTTTTT.....~.....~T...............~~~TTTTT",
+  "T.TTTTTTTTT.....T~.....~...............~~~~~TTTT",
+  "T.TTTTTTT..T...T..........T............~~~~~~~.T",
+  "TfTTTTTTT..............................~~~~~~~.T",
+  "T..TTTTT.........T.........T............~~~~~f.T",
+  "T...TTT.TTT........TT....................~~~...T",
+  "TT......TTT...............T..f..........f......T",
+  "T.......TTT...............................T....T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   4,
+   16
+  ],
+  "from_field": [
+   4,
+   16
+  ],
+  "from_graveyard": [
+   43,
+   16
+  ]
+ },
+ "portals": [
+  {
+   "rect": [
+    0,
+    15,
+    2,
+    3
+   ],
+   "to": "field",
+   "spawn": "from_forest",
+   "label": "Đồng cỏ"
+  },
+  {
+   "rect": [
+    46,
+    15,
+    2,
+    3
+   ],
+   "to": "graveyard",
+   "spawn": "from_forest",
+   "label": "Nghĩa địa"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "teleport_stone",
+   "pos": [
+    6,
+    14
+   ]
+  }
+ ],
+ "spawners": [
+  {
+   "monster": "goblin",
+   "pos": [
+    14,
+    8
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "goblin",
+   "pos": [
+    20,
+    24
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "goblin",
+   "pos": [
+    32,
+    9
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "wolf",
+   "pos": [
+    36,
+    24
+   ],
+   "radius": 4,
+   "max": 3
+  },
+  {
+   "monster": "goblin",
+   "pos": [
+    40,
+    20
+   ],
+   "radius": 3,
+   "max": 3
+  },
+  {
+   "monster": "goblin_chief",
+   "pos": [
+    36,
+    3
+   ],
+   "radius": 0,
+   "max": 1
+  }
+ ],
+ "env": {
+  "preset": "day_night",
+  "fog": {
+   "density": 0.14,
+   "color": "#bcd0c0",
+   "speed": 0.2
+  },
+  "weather": {
+   "type": "fireflies",
+   "intensity": 0.6
+  },
+  "lights": [
+   {
+    "type": "ghost",
+    "pos": [
+     14,
+     2
+    ],
+    "color": "#8affc0",
+    "radius": 90,
+    "energy": 0.8,
+    "flicker": 0.15
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     5,
+     4
+    ],
+    "color": "#8affc0",
+    "radius": 90,
+    "energy": 0.8,
+    "flicker": 0.15
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     28,
+     13
+    ],
+    "color": "#8affc0",
+    "radius": 90,
+    "energy": 0.8,
+    "flicker": 0.15
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     31,
+     18
+    ],
+    "color": "#8affc0",
+    "radius": 90,
+    "energy": 0.8,
+    "flicker": 0.15
+   },
+   {
+    "type": "ghost",
+    "pos": [
+     30,
+     21
+    ],
+    "color": "#8affc0",
+    "radius": 90,
+    "energy": 0.8,
+    "flicker": 0.15
+   }
+  ]
+ }
+}

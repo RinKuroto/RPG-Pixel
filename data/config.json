@@ -1,0 +1,463 @@
+{
+ "max_level": 50,
+ "exp_base": 40,
+ "exp_power": 1.55,
+ "inventory_size": 150,
+ "start_map": "village",
+ "start_gold": 100,
+ "respawn_map": "village",
+ "respawn_spawn": "default",
+ "death_gold_penalty": 0.05,
+ "interact_range": 56,
+ "pickup_range": 40,
+ "auto": {"aggro_radius": 300, "contact_radius": 160, "pickup_radius": 260, "heal_below": 0.6, "skill_tick": 0.25, "pause_after_input": 1.5, "loot_stuck_seconds": 5.0, "potion_interval": 1.0},
+ "potion_cooldown": {"hp": 4.0, "mp": 4.0},
+ "status_fx": {"_doc": "Hiệu ứng hồi phục / hồi sinh. enabled=false để tắt hết. Mỗi loại (potion_hp, potion_mp, heal, mana, revive) khai được color (hình tạm vẽ bằng code) và anim.cast (sprite sheet assets/effects/status/<id>/cast.png: frame_w, frame_h, frames, fps, scale, offset, blend).", "enabled": true, "potion_hp": {"color": "#62e684"}, "potion_mp": {"color": "#5aa8ff"}, "heal": {"color": "#8affb0"}, "mana": {"color": "#78b4ff"}, "revive": {"color": "#ffe08a"}},
+ "hunger": {"enabled": true, "max": 100, "per_attack": 0.1, "per_skill": 0.4, "rest_regen": 0.5, "rest_delay": 3.0, "warn_below": 20},
+ "item_effects": {"luck_min_rank": 2, "revive_hp": 0.5, "revive_mp": 0.5, "revive_invincible": 3.0, "revive_prompt_seconds": 12},
+ "dialogue_avatar": true,
+ "roaming_boss": {"enabled": true, "first_roll_seconds": 120, "roll_seconds": [240, 480], "max_active": 1},
+ "autosave_seconds": 60,
+ "auto_attack_when_target": true,
+ "click_to_move": true,
+ "double_click_interact": true,
+ "force_touch_ui": false,
+ "hud_layout_mode": "auto",
+ "damage_variance": 0.15,
+ "crit_chance": 0.08,
+ "crit_multiplier": 1.6,
+ "level_diff_exp_penalty": 0.1,
+ "regen_interval": 5.0,
+ "hp_regen_pct": 2.0,
+ "mp_regen_pct": 5.0,
+ "teleport": {
+  "fee_base": 10,
+  "fee_per_level": 3
+ },
+ "storage": {
+  "slots": 50
+ },
+ "chest_anim": {
+  "enabled": true,
+  "speed": 1.0,
+  "shake_time": 1.0,
+  "reveal_gap": 0.32
+ },
+ "forge_anim": {
+  "enabled": true,
+  "speed": 1.0
+ },
+ "elite": {
+  "chance": 0.04,
+  "max_alive": 2,
+  "level_bonus": 2,
+  "hp_mult": 4.0,
+  "atk_mult": 1.5,
+  "def_mult": 1.4,
+  "speed_mult": 1.1,
+  "exp_mult": 5.0,
+  "gold_mult": 4.0,
+  "drop_mult": 3.0,
+  "size_mult": 1.35,
+  "slow_resist": 0.3,
+  "emerge_seconds": 1.2,
+  "despawn_seconds": 180,
+  "name_suffix": "Tinh Anh"
+ },
+ "bond": {
+  "_doc": "Hảo hữu (điểm thân thiết) với NPC. Mỗi NPC có khối 'bond' riêng trong npcs.json (likes, dislikes, chat, levels, gift_lines, scenes, recruit); ở đây là giá trị chung. Điểm tăng nhờ trò chuyện (1 lần mỗi ngày thật), tặng quà (tối đa gifts_per_day lần mỗi ngày) và thưởng từ cảnh riêng. Cấp hảo hữu = bậc cao nhất có at <= điểm. Cảnh riêng mở khi đủ điểm 'at' (và xong nhiệm vụ 'quest' nếu có). Đồng hành: NPC có 'recruit' sẽ có thể mời đi cùng khi đủ điểm; cấp đồng hành = cấp hảo hữu + 1, sát thương nhân thêm ally_power_per_level cho mỗi cấp trên 1.",
+  "max_points": 250,
+  "levels": [
+   {"at": 0, "title": "Người lạ"},
+   {"at": 20, "title": "Quen biết"},
+   {"at": 50, "title": "Bạn bè"},
+   {"at": 100, "title": "Thân thiết"},
+   {"at": 180, "title": "Tri kỷ"}
+  ],
+  "talk_points": 2,
+  "gifts_per_day": 3,
+  "like_mult": 2.0,
+  "dislike_mult": 1.0,
+  "default_gift": 3,
+  "ally_power_per_level": 0.15,
+  "max_active_allies": 2,
+  "chat": [
+   "Hôm nay cậu thế nào? Mong là mọi chuyện suôn sẻ.",
+   "Cảm ơn cậu đã ghé thăm, tôi vui lắm.",
+   "Có chuyện gì ngoài kia thì kể tôi nghe nhé."
+  ],
+  "gift_lines": {
+   "like": ["Ôi, đúng thứ tôi thích! Cảm ơn cậu nhiều lắm!", "Cậu chu đáo thật đấy. Tôi rất vui!", "Món quà này làm tôi vui cả ngày."],
+   "neutral": ["Cảm ơn cậu đã nghĩ tới tôi.", "Ồ, quà à? Cảm ơn nhé.", "Tôi xin nhận, cảm ơn cậu."],
+   "dislike": ["Ờ... cậu tặng tôi cái này sao?", "Cái này... không hợp với tôi lắm.", "Tôi không thích thứ này, xin lỗi."],
+   "full": ["Hôm nay cậu tặng tôi nhiều rồi, để mai nhé.", "Tôi nhận đủ quà hôm nay rồi, cảm ơn cậu."]
+  }
+ },
+ "chieftain": {
+  "_doc": "Quái Thủ lĩnh: Tinh Anh bị hạ càng nhiều (đếm theo từng map) thì khi hạ thêm một Tinh Anh sẽ có tỉ lệ nhỏ để xác nó biến thành Thủ lĩnh cùng loài. Chỉ số = chỉ số quái gốc x hệ số bên dưới (từng quái có thể ghi đè trong khối 'chieftain' riêng, hoặc 'chieftain': false để tắt). Tỉ lệ khi đủ số lượng = chance + (số Tinh Anh vượt mức) x chance_per_kill, tối đa max_chance; sinh ra Thủ lĩnh thì bộ đếm của map về 0. Khối 'chieftain' của quái có thể có thêm: name, color, tint (nhuộm màu sprite), sprite (sprite riêng, khi đó không tự phóng to), skills, drops, pools, def_bonus, chance_mult.",
+  "kills_required": 10,
+  "chance": 0.08,
+  "chance_per_kill": 0.01,
+  "max_chance": 0.3,
+  "max_alive": 1,
+  "level_bonus": 4,
+  "hp_mult": 14.0,
+  "atk_mult": 2.0,
+  "def_mult": 1.8,
+  "speed_mult": 1.15,
+  "exp_mult": 20.0,
+  "gold_mult": 14.0,
+  "drop_mult": 5.0,
+  "size_mult": 1.75,
+  "slow_resist": 0.5,
+  "emerge_seconds": 2.0,
+  "despawn_seconds": 300,
+  "skill_gap": [2.4, 4.0],
+  "enrage_hp": 0.3,
+  "enrage_atk": 0.25,
+  "enrage_speed": 0.15,
+  "tint": "#d9b8ff",
+  "name_suffix": "Thủ Lĩnh"
+ },
+ "points_per_level": {
+  "attr": 5,
+  "skill": 1
+ },
+ "gm_enabled": true,
+ "drop_quality": {
+  "_doc": "Trọng số phẩm chất khi TRANG BỊ rơi từ quái / Boss (ItemGen.roll_drop_quality). Chỉ roll trong các phẩm chất có mặt ở đây: Trắng -> Cam. Phẩm Đỏ (red) KHÔNG rơi từ quái; shop, rương, bảng GM dùng phẩm chất cố định của món trong items.json.",
+  "white": 45,
+  "blue": 30,
+  "yellow": 15,
+  "purple": 8,
+  "orange": 2
+ },
+ "max_skill_level": 10,
+ "special_level": 10,
+ "status": {
+  "boss_cc_scale": 0.3,
+  "elite_cc_scale": 0.6,
+  "boss_dot_scale": 0.25,
+  "elite_dot_scale": 0.6,
+  "chieftain_cc_scale": 0.4,
+  "chieftain_dot_scale": 0.4
+ },
+ "status_anim": {
+  "_doc": "Hiệu ứng hoạt ảnh cho TRẠNG THÁI trên quái (StatusFx, scripts/entities/status_fx.gd). Ảnh: assets/effects/status_fx/<id>/body.png (dải khung xếp ngang, khung vuông cạnh = chiều cao ảnh); riêng burst dùng burst/burst.png, phát một lần lúc bung gai. Sinh ảnh mẫu: python3 art_src/status_fx/make_status_fx.py. Mỗi id chỉnh được: fps, scale, offset [x, y], frames, sheet, blend (mix/add), tint + color, duration. Id không có ảnh thì quái vẽ hình tạm bằng code như cũ.",
+  "burn": {"fps": 10, "scale": 1.0, "offset": [0, -12]},
+  "poison": {"fps": 8, "scale": 1.0, "offset": [0, -12]},
+  "chill": {"fps": 8, "scale": 1.0, "offset": [0, -12]},
+  "freeze": {"fps": 6, "scale": 1.0, "offset": [0, -12]},
+  "stun": {"fps": 8, "scale": 1.0, "offset": [0, -20]},
+  "root": {"fps": 6, "scale": 1.0, "offset": [0, -8]},
+  "weaken": {"fps": 8, "scale": 1.0, "offset": [0, -12]},
+  "slow": {"fps": 5, "scale": 1.0, "offset": [0, -12]},
+  "dot": {"fps": 8, "scale": 1.0, "offset": [0, -12]},
+  "mark": {"fps": 6, "scale": 1.0, "offset": [0, -12]},
+  "paralyze": {"fps": 12, "scale": 1.0, "offset": [0, -20]},
+  "burst": {"fps": 16, "scale": 1.0}
+ },
+ "attributes": {
+  "str": {
+   "name": "Sức mạnh",
+   "per_point": {
+    "atk": 0.6,
+    "crit_dmg": 0.25
+   }
+  },
+  "agi": {
+   "name": "Nhanh nhẹn",
+   "per_point": {
+    "def": 0.5,
+    "dodge": 0.06
+   }
+  },
+  "vit": {
+   "name": "Thể lực",
+   "per_point": {
+    "hp": 6,
+    "dmg_reduce": 0.08
+   }
+  },
+  "int": {
+   "name": "Tinh thần",
+   "per_point": {
+    "mp": 4,
+    "dmg_pct": 0.1
+   }
+  }
+ },
+ "rank_drops": {
+  "_doc": "Rơi đồ theo HẠNG quái (cộng thêm vào 'drops' / 'pools' của từng quái). gem = tiền tệ Gem; items = vật liệu cường hóa...; stones = đá khảm ngẫu nhiên (levels: cấp đá -> trọng số). Quái triệu hồi không rơi các món này. Lông Cánh (feather_*) cũng rơi theo bảng này: lông xanh mọi hạng, lông vàng chỉ Tinh Anh, lông tím chỉ Thủ lĩnh, lông cam chỉ Boss (cực thấp), xem data/wings.json.",
+  "normal": {
+   "gem": {
+    "chance": 0.003,
+    "count": [
+     1,
+     1
+    ]
+   },
+   "items": [
+    {
+     "item": "forge_shard",
+     "chance": 0.25,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "enhance_stone",
+     "chance": 0.08,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_blue",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ],
+   "stones": {
+    "chance": 0.01,
+    "levels": {
+     "1": 100
+    }
+   }
+  },
+  "elite": {
+   "gem": {
+    "chance": 0.15,
+    "count": [
+     1,
+     3
+    ]
+   },
+   "items": [
+    {
+     "item": "forge_shard",
+     "chance": 1.0,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "enhance_stone",
+     "chance": 0.5,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "egg_fairy",
+     "chance": 0.015,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_blue",
+     "chance": 0.15,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_yellow",
+     "chance": 0.35,
+     "count": [
+      1,
+      2
+     ]
+    }
+   ],
+   "stones": {
+    "chance": 0.15,
+    "levels": {
+     "1": 50,
+     "2": 35,
+     "3": 15
+    }
+   }
+  },
+  "chieftain": {
+   "gem": {
+    "chance": 0.55,
+    "count": [
+     2,
+     4
+    ]
+   },
+   "items": [
+    {
+     "item": "forge_shard",
+     "chance": 1.0,
+     "count": [
+      3,
+      6
+     ]
+    },
+    {
+     "item": "enhance_stone",
+     "chance": 1.0,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "mystic_drill",
+     "chance": 0.12,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "egg_fairy",
+     "chance": 0.05,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_blue",
+     "chance": 0.3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_purple",
+     "chance": 0.7,
+     "count": [
+      2,
+      3
+     ]
+    }
+   ],
+   "stones": {
+    "chance": 0.4,
+    "levels": {
+     "1": 20,
+     "2": 40,
+     "3": 30,
+     "4": 10
+    }
+   }
+  },
+  "boss": {
+   "gem": {
+    "chance": 0.85,
+    "count": [
+     3,
+     6
+    ]
+   },
+   "items": [
+    {
+     "item": "forge_shard",
+     "chance": 1.0,
+     "count": [
+      5,
+      8
+     ]
+    },
+    {
+     "item": "enhance_stone",
+     "chance": 1.0,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "mystic_drill",
+     "chance": 0.3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "egg_dragon",
+     "chance": 0.04,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "reins_stag",
+     "chance": 0.03,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "feather_blue",
+     "chance": 0.5,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "feather_orange",
+     "chance": 0.005,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ],
+   "stones": {
+    "chance": 0.6,
+    "levels": {
+     "2": 35,
+     "3": 35,
+     "4": 20,
+     "5": 10
+    }
+   }
+  }
+ },
+ "dungeon_drops": {
+  "_doc": "Rơi đồ thêm cho MỌI quái chết trong phó bản phòng thủ (không tính quái triệu hồi), cộng với bảng rank_drops theo hạng. Lông cam (Cánh) rơi ở đây với tỉ lệ thấp.",
+  "items": [
+   {
+    "item": "feather_orange",
+    "chance": 0.01,
+    "count": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "pets": {
+  "max_level": 30,
+  "exp_share": 0.5,
+  "exp_base": 40,
+  "exp_power": 1.5,
+  "power_per_level": 0.06,
+  "support_per_level": 0.02,
+  "follow_distance": 46,
+  "teleport_distance": 480,
+  "engage_range": 300,
+  "crit_chance": 0.05,
+  "crit_multiplier": 1.5
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "_doc": "Cánh (ô trang bị 'wings'). Chế tạo và cường hóa ở NPC có dịch vụ 'wings' (Thợ Cánh). 6 loại cánh, mỗi loại cộng đúng 1 chỉ số chính: value = base + per_level x cấp cánh. Chỉ số str / agi / vit / int là điểm thuộc tính (như điểm cộng tự do, vô hiệu với lớp không dùng thuộc tính đó); crit / dodge là % chí mạng / né đòn (chịu giới hạn trong stat_rules.caps). Lông rơi từ quái theo config.json -> rank_drops (lông xanh: mọi quái, vàng: Tinh Anh, tím: Thủ lĩnh, cam: Boss) và config.json -> dungeon_drops (lông cam: mọi quái trong phó bản). Xương cánh: mỗi lần cường hóa trang bị ở Thợ rèn có 'bone_chance' cơ hội nhận 'bone_count' xương.",
+  "slot": "wings",
+  "feathers": {
+	"blue": "feather_blue",
+	"yellow": "feather_yellow",
+	"purple": "feather_purple",
+	"orange": "feather_orange"
+  },
+  "bone_item": "wing_bone",
+  "bone_chance": 0.5,
+  "bone_count": [1, 1],
+  "craft": {"blue": 80, "yellow": 60, "purple": 40, "orange": 20, "bone": 100, "gold": 5000},
+  "enhance": {
+	"_doc": "steps[n] = nguyên liệu để nâng từ cấp n lên n+1 (khoá: blue / yellow / purple / orange / bone / gold). rates[n] = tỉ lệ thành công (%) của bước đó, thiếu = 100; hụt thì mất nguyên liệu nhưng cánh không rớt cấp.",
+	"max_level": 10,
+	"steps": [
+	  {"blue": 10, "bone": 5, "gold": 300},
+	  {"blue": 15, "bone": 8, "gold": 500},
+	  {"blue": 20, "yellow": 5, "bone": 10, "gold": 800},
+	  {"blue": 25, "yellow": 10, "bone": 14, "gold": 1200},
+	  {"blue": 30, "yellow": 15, "purple": 3, "bone": 18, "gold": 1800},
+	  {"blue": 40, "yellow": 20, "purple": 6, "bone": 22, "gold": 2500},
+	  {"blue": 50, "yellow": 25, "purple": 10, "orange": 2, "bone": 26, "gold": 3500},
+	  {"blue": 60, "yellow": 30, "purple": 14, "orange": 4, "bone": 30, "gold": 5000},
+	  {"blue": 70, "yellow": 40, "purple": 20, "orange": 7, "bone": 35, "gold": 7000},
+	  {"blue": 80, "yellow": 50, "purple": 28, "orange": 12, "bone": 40, "gold": 10000}
+	],
+	"rates": [100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
+  },
+  "types": {
+	"str": {"name": "Cánh Sức Mạnh", "item": "wing_str", "stat": "str", "base": 8, "per_level": 5, "color": "#e0584a"},
+	"agi": {"name": "Cánh Nhanh Nhẹn", "item": "wing_agi", "stat": "agi", "base": 8, "per_level": 5, "color": "#4fd37a"},
+	"vit": {"name": "Cánh Thể Lực", "item": "wing_vit", "stat": "vit", "base": 8, "per_level": 5, "color": "#e8a23c"},
+	"int": {"name": "Cánh Tinh Thần", "item": "wing_int", "stat": "int", "base": 8, "per_level": 5, "color": "#5b8dff"},
+	"crit": {"name": "Cánh Chí Mạng", "item": "wing_crit", "stat": "crit", "base": 2, "per_level": 1.2, "color": "#ffd23f"},
+	"dodge": {"name": "Cánh Né Đòn", "item": "wing_dodge", "stat": "dodge", "base": 2, "per_level": 1.0, "color": "#d6f2ff"}
+  },
+  "tiers": [
+	{"from": 0, "feather": "blue"},
+	{"from": 3, "feather": "yellow"},
+	{"from": 6, "feather": "purple"},
+	{"from": 9, "feather": "orange"}
+  ],
+  "image_scale": 1.0
+}

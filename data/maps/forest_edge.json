@@ -1,0 +1,101 @@
+{
+ "name": "Bìa Rừng Sương Mờ",
+ "tile_size": 32,
+ "safe": false,
+ "recommended_level": 1,
+ "bgm": "audio/bgm_forest.ogg",
+ "tiles": {
+  ".": {
+   "name": "forest_grass",
+   "color": "#2f5a2c",
+   "solid": false
+  },
+  ",": {
+   "name": "forest_path",
+   "color": "#6a5a3a",
+   "solid": false
+  },
+  "T": {
+   "name": "forest_tree",
+   "color": "#1f4a20",
+   "solid": true
+  },
+  "f": {
+   "name": "mushroom",
+   "color": "#7a5a8a",
+   "solid": false
+  }
+ },
+ "grid": [
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "T............................T",
+  "T............................T",
+  "T........T..........T........T",
+  "T...T.........T..............T",
+  "T........................T...T",
+  "T......f.....................T",
+  "T............................T",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "T............................T",
+  "T.....................f......T",
+  "T...............f............T",
+  "T....T.............T.........T",
+  "T...........T...........T....T",
+  "T............................T",
+  "T............................T",
+  "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+ ],
+ "spawns": {
+  "default": [
+   5,
+   9
+  ]
+ },
+ "portals": [
+  {
+   "rect": [
+    28,
+    8,
+    2,
+    2
+   ],
+   "to": "village",
+   "spawn": "default",
+   "label": "Làng Khởi Đầu",
+   "need_quest": "q_story_slime"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "story_guide",
+   "pos": [
+    8,
+    9
+   ]
+  }
+ ],
+ "spawners": [
+  {
+   "monster": "slime",
+   "pos": [
+    18,
+    9
+   ],
+   "radius": 4,
+   "max": 4
+  },
+  {
+   "monster": "slime",
+   "pos": [
+    23,
+    5
+   ],
+   "radius": 3,
+   "max": 3
+  }
+ ],
+ "env": {
+  "preset": "day_night"
+ }
+}

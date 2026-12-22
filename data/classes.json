@@ -1,0 +1,257 @@
+{
+  "warrior": {
+	"name": "Đấu sĩ",
+	"desc": "Cận chiến, máu trâu giáp dày. Phù hợp người mới.",
+	"color": "#d9534f",
+	"sprite": {
+	  "path": "characters/warrior"
+	},
+	"gender": "male",
+	"look": {
+	  "skin": "#e8b98f",
+	  "hair": "#4a2f1a",
+	  "hair_style": "short",
+	  "default": {
+		"head": {
+		  "kind": "none"
+		},
+		"body": {
+		  "kind": "shirt",
+		  "color": "#a8523a"
+		},
+		"legs": {
+		  "kind": "pants",
+		  "color": "#4a4f66"
+		}
+	  }
+	},
+	"base": {
+	  "hp": 140,
+	  "mp": 30,
+	  "atk": 12,
+	  "def": 6,
+	  "speed": 110
+	},
+	"growth": {
+	  "hp": 22,
+	  "mp": 4,
+	  "atk": 3,
+	  "def": 1.8
+	},
+	"movement": {
+	  "kind": "dash",
+	  "name": "Lướt",
+	  "short": "LƯỚT",
+	  "desc": "Lao nhanh một đoạn ngắn về phía trước, bị tường chặn.",
+	  "distance": 105,
+	  "duration": 0.15,
+	  "cooldown": 2.5,
+	  "mp": 0,
+	  "invuln": 0.15,
+	  "color": "#ffb59a"
+	},
+	"attack": {
+	  "kind": "melee",
+	  "range": 40,
+	  "cooldown": 0.55,
+	  "color": "#ffffff"
+	},
+	"skills": [
+	  "fire_sword",
+	  "iai",
+	  "fire_storm",
+	  "chain_slash",
+	  "black_flame",
+      "iron_body"
+	],
+	"start_items": [
+	  {
+		"id": "potion_hp_small",
+		"count": 5
+	  },
+	  {
+		"id": "potion_mp_small",
+		"count": 2
+	  }
+	],
+	"start_equip": {
+	  "weapon": "sword_wood",
+	  "armor": "cloth_shirt"
+	}
+  },
+  "archer": {
+	"name": "Cung thủ",
+	"desc": "Bắn xa, di chuyển nhanh, sát thương cao nhưng mỏng máu.",
+	"color": "#5cb85c",
+	"sprite": {
+	  "path": "characters/archer"
+	},
+	"gender": "male",
+	"look": {
+	  "skin": "#f0c8a0",
+	  "hair": "#6a4a22",
+	  "hair_style": "ponytail",
+	  "default": {
+		"head": {
+		  "kind": "none"
+		},
+		"body": {
+		  "kind": "shirt",
+		  "color": "#4f8a4a"
+		},
+		"legs": {
+		  "kind": "pants",
+		  "color": "#5a4630"
+		}
+	  }
+	},
+	"base": {
+	  "hp": 100,
+	  "mp": 40,
+	  "atk": 14,
+	  "def": 3,
+	  "speed": 125
+	},
+	"growth": {
+	  "hp": 15,
+	  "mp": 5,
+	  "atk": 3.5,
+	  "def": 1.0
+	},
+	"movement": {
+	  "kind": "sprint",
+	  "name": "Phi thân",
+	  "short": "CHẠY",
+	  "desc": "Chạy cực nhanh một quãng dài về phía trước, để lại vệt tàn ảnh, bị tường chặn.",
+	  "distance": 240,
+	  "duration": 0.2,
+	  "cooldown": 4,
+	  "mp": 0,
+	  "invuln": 0.2,
+	  "color": "#9be59b"
+	},
+	"attack": {
+	  "kind": "projectile",
+	  "range": 170,
+	  "cooldown": 0.7,
+	  "speed": 320,
+	  "color": "#d8c070"
+	},
+	"skills": [
+	  "silver_arrow",
+	  "piercing_shot",
+	  "arrow_rain",
+	  "thorn_vine",
+	  "bloom",
+      "eagle_eye"
+	],
+	"start_items": [
+	  {
+		"id": "potion_hp_small",
+		"count": 5
+	  },
+	  {
+		"id": "potion_mp_small",
+		"count": 3
+	  }
+	],
+	"start_equip": {
+	  "weapon": "bow_short",
+	  "armor": "cloth_shirt"
+	}
+  },
+  "mage": {
+	"name": "Pháp sư",
+	"desc": "Phép thuật diện rộng và hồi máu, nhưng rất mỏng manh.",
+	"color": "#5b8def",
+	"sprite": {
+	  "path": "characters/mage"
+	},
+	"gender": "female",
+	"look": {
+	  "skin": "#f6d6c0",
+	  "hair": "#8a5ac8",
+	  "hair_style": "long",
+	  "kinds": {
+		"head": "wizard",
+		"body": "blouse",
+		"legs": "skirt"
+	  },
+	  "default": {
+		"head": {
+		  "kind": "wizard",
+		  "color": "#4b3a7a"
+		},
+		"body": {
+		  "kind": "blouse",
+		  "color": "#efe3ff"
+		},
+		"legs": {
+		  "kind": "skirt",
+		  "color": "#4b3a7a"
+		}
+	  }
+	},
+	"base": {
+	  "hp": 90,
+	  "mp": 70,
+	  "atk": 15,
+	  "def": 2,
+	  "speed": 105
+	},
+	"growth": {
+	  "hp": 13,
+	  "mp": 9,
+	  "atk": 3.8,
+	  "def": 0.8
+	},
+	"movement": {
+	  "kind": "teleport",
+	  "name": "Dịch chuyển",
+	  "short": "DỊCH",
+	  "desc": "Biến mất và hiện ra phía trước, dừng lại trước vật cản.",
+	  "distance": 190,
+	  "cooldown": 5,
+	  "mp": 12,
+	  "invuln": 0.3,
+	  "color": "#9ec0ff"
+	},
+	"attack": {
+	  "kind": "projectile",
+	  "range": 150,
+	  "cooldown": 0.8,
+	  "speed": 260,
+	  "color": "#9ec0ff"
+	},
+	"skills": [
+	  "ice_bolt",
+	  "ice_boulder",
+	  "frost_cannon",
+	  "hail_rain",
+	  "blizzard",
+      "mana_flow"
+	],
+	"start_items": [
+	  {
+		"id": "potion_hp_small",
+		"count": 4
+	  },
+	  {
+		"id": "potion_mp_small",
+		"count": 5
+	  }
+	],
+	"start_equip": {
+	  "weapon": "staff_apprentice",
+	  "armor": "cloth_shirt"
+	},
+	"attr_off": [
+      "str"
+	],
+	"attr_bonus": {
+	  "int": {
+		"atk": 0.6
+	  }
+	}
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "enabled": true,
+  "opening": "mo_dau",
+  "_doc": "Cảnh cốt truyện (StoryScenes / StoryRunner). Mỗi cảnh có trigger (new_game | npc | boss_kill | map_enter | quest_done), once, skippable và steps. Bước: text (màn hình đen hiện chữ), slide (ảnh trượt dài kèm chữ), map (đổi map), dialogue (hộp thoại), battle (trận đánh kịch bản), respawn (hồi sinh ở map khác + NPC + nhận nhiệm vụ). Sửa bằng map editor -> Cảnh cốt truyện.",
+  "scenes": {
+    "mo_dau": {
+      "name": "Mở đầu — Hắc Ảnh Vương",
+      "trigger": {"type": "new_game"},
+      "once": true,
+      "skippable": true,
+      "steps": [
+        {
+          "type": "text",
+          "lines": [
+            "Từ thuở xa xưa, khi thế giới còn chìm trong màn sương...",
+            "Một bóng tối cổ xưa mang tên Hắc Ảnh Vương đã thức tỉnh.",
+            "Hắn nuốt chửng ánh sáng của từng vùng đất hắn đi qua.",
+            "Các chiến binh mạnh nhất đã ngã xuống trước hắn.",
+            "Và ngươi... là hy vọng cuối cùng còn sót lại."
+          ]
+        },
+        {
+          "type": "slide",
+          "image": "story/mo_dau_1",
+          "style": "void",
+          "title": "THẾ GIỚI CHÌM TRONG BÓNG TỐI",
+          "text": "Bầu trời đỏ rực, những cánh rừng lần lượt héo tàn dưới bước chân của Hắc Ảnh Vương.",
+          "seconds": 6.0,
+          "color": "#c9a0ff"
+        },
+        {
+          "type": "slide",
+          "image": "story/mo_dau_2",
+          "style": "battle",
+          "title": "NGƯỜI ANH HÙNG CUỐI CÙNG",
+          "text": "Ngươi đã luyện tập suốt nhiều năm, mang theo thanh kiếm của người thầy quá cố, bước vào đấu trường hắc ảnh.",
+          "seconds": 6.0,
+          "color": "#ffd98a"
+        },
+        {
+          "type": "slide",
+          "image": "story/mo_dau_3",
+          "style": "dawn",
+          "title": "LỜI HỨA TRƯỚC BÌNH MINH",
+          "text": "Dù có phải ngã xuống, ngươi thề sẽ không để bóng tối nuốt chửng quê hương thêm lần nào nữa.",
+          "seconds": 5.5,
+          "color": "#ffe6a8"
+        },
+        {
+          "type": "map",
+          "map": "story_arena",
+          "spawn": "default",
+          "player_level": 50
+        },
+        {
+          "type": "dialogue",
+          "speaker_kind": "npc",
+          "speaker": "story_mentor",
+          "lines": [
+            {"who": "npc", "text": "Ngươi đến rồi. Ta là Varen, người trông giữ đấu trường này."},
+            {"who": "player", "text": "Hắc Ảnh Vương ở đâu? Ta đến để kết thúc hắn."},
+            {"who": "npc", "text": "Hắn đang chờ ngươi ở phía trước. Nhưng hãy nghe cho kỹ: hắn mạnh hơn ngươi tưởng rất nhiều."},
+            {"who": "player", "text": "Ta đã chuẩn bị cả đời cho khoảnh khắc này."},
+            {"who": "npc", "text": "Vậy thì... cầu cho ánh sáng ở bên ngươi."}
+          ]
+        },
+        {
+          "type": "battle",
+          "boss": "shadow_king",
+          "boss_pos": [16, 8],
+          "player_level": 50,
+          "boss_hp": 60000,
+          "boss_atk": 420,
+          "boss_def": 120,
+          "boss_speed": 96,
+          "fight_seconds": 30.0,
+          "min_seconds": 12.0,
+          "weak_hp": 0.35,
+          "weak_lines": [
+            {"who": "npc", "text": "Khá lắm... ngươi đã chạm được vào ta. Nhưng ngươi đã cạn sức rồi."},
+            {"who": "player", "text": "Không... ta vẫn còn đứng được..."},
+            {"who": "npc", "text": "Ngươi là kẻ đầu tiên khiến ta phải nghiêm túc. Hãy nhận lấy — TUYỆT KỸ: HẮC ẢNH DIỆT THẾ!"}
+          ],
+          "ultimate": {"name": "HẮC ẢNH DIỆT THẾ", "color": "#a05cff", "flash": "#c9a0ff", "shake": 18.0, "seconds": 2.2},
+          "defeat_lines": [
+            {"who": "narrator", "text": "Bóng tối nuốt chửng ngươi. Mọi thứ tối sầm lại..."},
+            {"who": "npc", "text": "Ngươi đã chiến đấu dũng cảm. Nhưng hôm nay, bóng tối vẫn thắng."}
+          ]
+        },
+        {
+          "type": "respawn",
+          "map": "forest_edge",
+          "spawn": "default",
+          "player_level": 1,
+          "reset_player": true,
+          "lines": [
+            "Ngươi tỉnh dậy giữa bìa rừng sương mờ, toàn thân đau nhức.",
+            "Không biết ai đã đưa ngươi ra khỏi đấu trường...",
+            "Nhưng ngươi vẫn còn sống. Và hành trình của ngươi chỉ mới bắt đầu."
+          ],
+          "npc": "story_guide",
+          "npc_walk": 200.0,
+          "npc_lines": [
+            {"who": "npc", "text": "Cậu tỉnh rồi à? May quá! Tớ thấy cậu nằm bất tỉnh ở bìa rừng nên đã kéo cậu vào chỗ an toàn."},
+            {"who": "player", "text": "Cảm ơn... tớ đang ở đâu?"},
+            {"who": "npc", "text": "Đây là Bìa Rừng Sương Mờ, ngoài rìa Làng Khởi Đầu. Thế giới này đang bị quái vật hoành hành khắp nơi."},
+            {"who": "npc", "text": "Cậu trông yếu lắm. Nếu muốn vào làng, cậu cần mạnh lên trước đã."},
+            {"who": "npc", "text": "Slime đang tràn ra ruộng ở phía đông! Cậu hạ 5 con giúp tớ, rồi tớ sẽ chỉ đường vào làng nhé."},
+            {"who": "player", "text": "Được. Tớ sẽ dọn sạch lũ slime đó."}
+          ],
+          "quest": "q_story_slime"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+res://scripts/main.gd
+res://scripts/autoload/db.gd
+res://scripts/autoload/game.gd
+res://scripts/entities/monster.gd
+res://scripts/entities/player.gd
+res://scripts/systems/player_data.gd
+res://scripts/ui/hud.gd
+res://scripts/world/world.gd

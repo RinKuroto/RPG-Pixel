@@ -1,0 +1,3238 @@
+{
+ "potion_hp_small": {
+  "name": "Bình máu nhỏ",
+  "type": "consumable",
+  "icon": "icons/potion_hp_small",
+  "color": "#e05050",
+  "desc": "Hồi 50 HP.",
+  "effect": {
+   "hp": 50
+  },
+  "price": 20,
+  "sell": 5,
+  "stack": 99
+ },
+ "potion_hp_medium": {
+  "name": "Bình máu vừa",
+  "type": "consumable",
+  "icon": "icons/potion_hp_medium",
+  "color": "#ff3030",
+  "desc": "Hồi 150 HP.",
+  "effect": {
+   "hp": 150
+  },
+  "price": 60,
+  "sell": 15,
+  "stack": 99
+ },
+ "potion_mp_small": {
+  "name": "Bình mana nhỏ",
+  "type": "consumable",
+  "icon": "icons/potion_mp_small",
+  "color": "#4f7fe0",
+  "desc": "Hồi 30 MP.",
+  "effect": {
+   "mp": 30
+  },
+  "price": 25,
+  "sell": 6,
+  "stack": 99
+ },
+ "potion_mp_medium": {
+  "name": "Bình mana vừa",
+  "type": "consumable",
+  "icon": "icons/potion_mp_medium",
+  "color": "#3060ff",
+  "desc": "Hồi 90 MP.",
+  "effect": {
+   "mp": 90
+  },
+  "price": 70,
+  "sell": 17,
+  "stack": 99
+ },
+ "sword_wood": {
+  "name": "Kiếm gỗ",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "white",
+  "icon": "icons/sword_wood",
+  "color": "#b08a5a",
+  "desc": "Thanh kiếm tập luyện.",
+  "main": {
+   "atk": [
+    3,
+    5
+   ]
+  },
+  "req_level": 1,
+  "classes": [
+   "warrior"
+  ],
+  "price": 45,
+  "sell": 11,
+  "stack": 1
+ },
+ "sword_iron": {
+  "name": "Kiếm sắt",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "blue",
+  "icon": "icons/sword_iron",
+  "color": "#c0c8d0",
+  "desc": "Kiếm rèn từ sắt, sắc bén.",
+  "main": {
+   "atk": [
+    8,
+    11
+   ]
+  },
+  "req_level": 4,
+  "classes": [
+   "warrior"
+  ],
+  "price": 225,
+  "sell": 56,
+  "stack": 1
+ },
+ "sword_steel": {
+  "name": "Kiếm thép",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "yellow",
+  "icon": "icons/sword_steel",
+  "color": "#e4e8f2",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "atk": [
+    16,
+    21
+   ]
+  },
+  "req_level": 8,
+  "classes": [
+   "warrior"
+  ],
+  "price": 750,
+  "sell": 187,
+  "stack": 1
+ },
+ "sword_dragon": {
+  "name": "Kiếm vảy rồng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "purple",
+  "icon": "icons/sword_dragon",
+  "color": "#8a5ad0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "atk": [
+    29,
+    37
+   ]
+  },
+  "req_level": 15,
+  "classes": [
+   "warrior"
+  ],
+  "price": 2700,
+  "sell": 675,
+  "stack": 1
+ },
+ "sword_phoenix": {
+  "name": "Kiếm phượng hoàng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "orange",
+  "icon": "icons/sword_phoenix",
+  "color": "#ff9a3a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "atk": [
+    47,
+    60
+   ]
+  },
+  "req_level": 25,
+  "classes": [
+   "warrior"
+  ],
+  "price": 9750,
+  "sell": 2437,
+  "stack": 1
+ },
+ "bow_short": {
+  "name": "Cung ngắn",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "white",
+  "icon": "icons/bow_short",
+  "color": "#b08a5a",
+  "desc": "Cung đơn giản cho người mới.",
+  "main": {
+   "atk": [
+    3,
+    5
+   ]
+  },
+  "req_level": 1,
+  "classes": [
+   "archer"
+  ],
+  "price": 45,
+  "sell": 11,
+  "stack": 1
+ },
+ "bow_hunter": {
+  "name": "Cung thợ săn",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "blue",
+  "icon": "icons/bow_hunter",
+  "color": "#c0c8d0",
+  "desc": "Cung dài, căng và chính xác.",
+  "main": {
+   "atk": [
+    8,
+    11
+   ]
+  },
+  "req_level": 4,
+  "classes": [
+   "archer"
+  ],
+  "price": 225,
+  "sell": 56,
+  "stack": 1
+ },
+ "bow_elven": {
+  "name": "Cung tinh linh",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "yellow",
+  "icon": "icons/bow_elven",
+  "color": "#e4e8f2",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "atk": [
+    16,
+    21
+   ]
+  },
+  "req_level": 8,
+  "classes": [
+   "archer"
+  ],
+  "price": 750,
+  "sell": 187,
+  "stack": 1
+ },
+ "bow_dragon": {
+  "name": "Cung vảy rồng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "purple",
+  "icon": "icons/bow_dragon",
+  "color": "#8a5ad0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "atk": [
+    29,
+    37
+   ]
+  },
+  "req_level": 15,
+  "classes": [
+   "archer"
+  ],
+  "price": 2700,
+  "sell": 675,
+  "stack": 1
+ },
+ "bow_phoenix": {
+  "name": "Cung phượng hoàng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "orange",
+  "icon": "icons/bow_phoenix",
+  "color": "#ff9a3a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "atk": [
+    47,
+    60
+   ]
+  },
+  "req_level": 25,
+  "classes": [
+   "archer"
+  ],
+  "price": 9750,
+  "sell": 2437,
+  "stack": 1
+ },
+ "staff_apprentice": {
+  "name": "Gậy tập sự",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "white",
+  "icon": "icons/staff_apprentice",
+  "color": "#b08a5a",
+  "desc": "Cây gậy phép của học việc.",
+  "main": {
+   "atk": [
+    3,
+    5
+   ]
+  },
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ],
+  "price": 45,
+  "sell": 11,
+  "stack": 1
+ },
+ "staff_oak": {
+  "name": "Gậy sồi",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "blue",
+  "icon": "icons/staff_oak",
+  "color": "#c0c8d0",
+  "desc": "Gậy sồi khảm đá mana.",
+  "main": {
+   "atk": [
+    8,
+    11
+   ]
+  },
+  "req_level": 4,
+  "classes": [
+   "mage"
+  ],
+  "price": 225,
+  "sell": 56,
+  "stack": 1
+ },
+ "staff_crystal": {
+  "name": "Gậy pha lê",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "yellow",
+  "icon": "icons/staff_crystal",
+  "color": "#e4e8f2",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "atk": [
+    16,
+    21
+   ]
+  },
+  "req_level": 8,
+  "classes": [
+   "mage"
+  ],
+  "price": 750,
+  "sell": 187,
+  "stack": 1
+ },
+ "staff_dragon": {
+  "name": "Gậy vảy rồng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "purple",
+  "icon": "icons/staff_dragon",
+  "color": "#8a5ad0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "atk": [
+    29,
+    37
+   ]
+  },
+  "req_level": 15,
+  "classes": [
+   "mage"
+  ],
+  "price": 2700,
+  "sell": 675,
+  "stack": 1
+ },
+ "staff_phoenix": {
+  "name": "Gậy phượng hoàng",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "orange",
+  "icon": "icons/staff_phoenix",
+  "color": "#ff9a3a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "atk": [
+    47,
+    60
+   ]
+  },
+  "req_level": 25,
+  "classes": [
+   "mage"
+  ],
+  "price": 9750,
+  "sell": 2437,
+  "stack": 1
+ },
+ "helm_cloth": {
+  "name": "Mũ vải",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "white",
+  "icon": "icons/helm_cloth",
+  "color": "#c8b89a",
+  "desc": "Trang bị cơ bản.",
+  "main": {
+   "dmg_pct": [
+    1,
+    2
+   ]
+  },
+  "req_level": 1,
+  "price": 25,
+  "sell": 6,
+  "stack": 1
+ },
+ "helm_leather": {
+  "name": "Mũ da",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "blue",
+  "icon": "icons/helm_leather",
+  "color": "#8a5a3a",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "dmg_pct": [
+    2,
+    4
+   ]
+  },
+  "req_level": 4,
+  "price": 120,
+  "sell": 30,
+  "stack": 1
+ },
+ "helm_iron": {
+  "name": "Mũ sắt",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "yellow",
+  "icon": "icons/helm_iron",
+  "color": "#9aa4b0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "dmg_pct": [
+    4,
+    6
+   ]
+  },
+  "req_level": 8,
+  "price": 400,
+  "sell": 100,
+  "stack": 1
+ },
+ "helm_dragon": {
+  "name": "Mũ vảy rồng",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "purple",
+  "icon": "icons/helm_dragon",
+  "color": "#7a4fb0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "dmg_pct": [
+    6,
+    9
+   ]
+  },
+  "req_level": 15,
+  "price": 1440,
+  "sell": 360,
+  "stack": 1
+ },
+ "helm_phoenix": {
+  "name": "Mũ phượng hoàng",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "orange",
+  "icon": "icons/helm_phoenix",
+  "color": "#e0792a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "dmg_pct": [
+    9,
+    13
+   ]
+  },
+  "req_level": 25,
+  "price": 5200,
+  "sell": 1300,
+  "stack": 1
+ },
+ "cloth_shirt": {
+  "name": "Áo vải",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "white",
+  "icon": "icons/cloth_shirt",
+  "color": "#c8b89a",
+  "desc": "Áo vải thô.",
+  "main": {
+   "def": [
+    2,
+    4
+   ]
+  },
+  "req_level": 1,
+  "price": 35,
+  "sell": 8,
+  "stack": 1
+ },
+ "leather_armor": {
+  "name": "Giáp da",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "blue",
+  "icon": "icons/leather_armor",
+  "color": "#8a5a3a",
+  "desc": "Giáp da nhẹ, bền.",
+  "main": {
+   "def": [
+    5,
+    8
+   ]
+  },
+  "req_level": 4,
+  "price": 180,
+  "sell": 45,
+  "stack": 1
+ },
+ "iron_armor": {
+  "name": "Giáp sắt",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "yellow",
+  "icon": "icons/iron_armor",
+  "color": "#9aa4b0",
+  "desc": "Giáp sắt nặng nề nhưng vững chắc.",
+  "main": {
+   "def": [
+    9,
+    13
+   ]
+  },
+  "req_level": 8,
+  "price": 600,
+  "sell": 150,
+  "stack": 1
+ },
+ "armor_dragon": {
+  "name": "Giáp vảy rồng",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "purple",
+  "icon": "icons/armor_dragon",
+  "color": "#7a4fb0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "def": [
+    15,
+    21
+   ]
+  },
+  "req_level": 15,
+  "price": 2160,
+  "sell": 540,
+  "stack": 1
+ },
+ "armor_phoenix": {
+  "name": "Giáp phượng hoàng",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "orange",
+  "icon": "icons/armor_phoenix",
+  "color": "#e0792a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "def": [
+    23,
+    32
+   ]
+  },
+  "req_level": 25,
+  "price": 7800,
+  "sell": 1950,
+  "stack": 1
+ },
+ "gloves_cloth": {
+  "name": "Găng vải",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "white",
+  "icon": "icons/gloves_cloth",
+  "color": "#c8b89a",
+  "desc": "Trang bị cơ bản.",
+  "main": {
+   "dmg_pct": [
+    1,
+    2
+   ],
+   "hpmp_pct": [
+    2,
+    3
+   ],
+   "def_pct": [
+    2,
+    3
+   ],
+   "expgold_pct": [
+    3,
+    5
+   ]
+  },
+  "req_level": 1,
+  "price": 20,
+  "sell": 5,
+  "stack": 1
+ },
+ "gloves_leather": {
+  "name": "Găng da",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "blue",
+  "icon": "icons/gloves_leather",
+  "color": "#8a5a3a",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "dmg_pct": [
+    2,
+    3
+   ],
+   "hpmp_pct": [
+    3,
+    5
+   ],
+   "def_pct": [
+    3,
+    5
+   ],
+   "expgold_pct": [
+    5,
+    8
+   ]
+  },
+  "req_level": 4,
+  "price": 105,
+  "sell": 26,
+  "stack": 1
+ },
+ "gloves_iron": {
+  "name": "Găng sắt",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "yellow",
+  "icon": "icons/gloves_iron",
+  "color": "#9aa4b0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "dmg_pct": [
+    3,
+    5
+   ],
+   "hpmp_pct": [
+    5,
+    8
+   ],
+   "def_pct": [
+    5,
+    8
+   ],
+   "expgold_pct": [
+    8,
+    12
+   ]
+  },
+  "req_level": 8,
+  "price": 350,
+  "sell": 87,
+  "stack": 1
+ },
+ "gloves_dragon": {
+  "name": "Găng vảy rồng",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "purple",
+  "icon": "icons/gloves_dragon",
+  "color": "#7a4fb0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "dmg_pct": [
+    5,
+    7
+   ],
+   "hpmp_pct": [
+    8,
+    12
+   ],
+   "def_pct": [
+    8,
+    12
+   ],
+   "expgold_pct": [
+    12,
+    17
+   ]
+  },
+  "req_level": 15,
+  "price": 1260,
+  "sell": 315,
+  "stack": 1
+ },
+ "gloves_phoenix": {
+  "name": "Găng phượng hoàng",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "orange",
+  "icon": "icons/gloves_phoenix",
+  "color": "#e0792a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "dmg_pct": [
+    7,
+    10
+   ],
+   "hpmp_pct": [
+    12,
+    17
+   ],
+   "def_pct": [
+    12,
+    17
+   ],
+   "expgold_pct": [
+    17,
+    24
+   ]
+  },
+  "req_level": 25,
+  "price": 4550,
+  "sell": 1137,
+  "stack": 1
+ },
+ "pants_cloth": {
+  "name": "Quần vải",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "white",
+  "icon": "icons/pants_cloth",
+  "color": "#c8b89a",
+  "desc": "Trang bị cơ bản.",
+  "main": {
+   "hp": [
+    20,
+    30
+   ]
+  },
+  "req_level": 1,
+  "price": 25,
+  "sell": 6,
+  "stack": 1
+ },
+ "pants_leather": {
+  "name": "Quần da",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "blue",
+  "icon": "icons/pants_leather",
+  "color": "#8a5a3a",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "hp": [
+    40,
+    60
+   ]
+  },
+  "req_level": 4,
+  "price": 135,
+  "sell": 33,
+  "stack": 1
+ },
+ "pants_iron": {
+  "name": "Quần giáp sắt",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "yellow",
+  "icon": "icons/pants_iron",
+  "color": "#9aa4b0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "hp": [
+    75,
+    105
+   ]
+  },
+  "req_level": 8,
+  "price": 450,
+  "sell": 112,
+  "stack": 1
+ },
+ "pants_dragon": {
+  "name": "Quần vảy rồng",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "purple",
+  "icon": "icons/pants_dragon",
+  "color": "#7a4fb0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "hp": [
+    130,
+    180
+   ]
+  },
+  "req_level": 15,
+  "price": 1620,
+  "sell": 405,
+  "stack": 1
+ },
+ "pants_phoenix": {
+  "name": "Quần phượng hoàng",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "orange",
+  "icon": "icons/pants_phoenix",
+  "color": "#e0792a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "hp": [
+    210,
+    290
+   ]
+  },
+  "req_level": 25,
+  "price": 5850,
+  "sell": 1462,
+  "stack": 1
+ },
+ "boots_cloth": {
+  "name": "Giày vải",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "white",
+  "icon": "icons/boots_cloth",
+  "color": "#c8b89a",
+  "desc": "Trang bị cơ bản.",
+  "main": {
+   "mp": [
+    5,
+    8
+   ]
+  },
+  "req_level": 1,
+  "price": 20,
+  "sell": 5,
+  "stack": 1
+ },
+ "boots_leather": {
+  "name": "Giày da",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "blue",
+  "icon": "icons/boots_leather",
+  "color": "#8a5a3a",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "mp": [
+    12,
+    18
+   ]
+  },
+  "req_level": 4,
+  "price": 105,
+  "sell": 26,
+  "stack": 1
+ },
+ "boots_iron": {
+  "name": "Giày sắt",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "yellow",
+  "icon": "icons/boots_iron",
+  "color": "#9aa4b0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "mp": [
+    22,
+    32
+   ]
+  },
+  "req_level": 8,
+  "price": 350,
+  "sell": 87,
+  "stack": 1
+ },
+ "boots_dragon": {
+  "name": "Giày vảy rồng",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "purple",
+  "icon": "icons/boots_dragon",
+  "color": "#7a4fb0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "mp": [
+    40,
+    55
+   ]
+  },
+  "req_level": 15,
+  "price": 1260,
+  "sell": 315,
+  "stack": 1
+ },
+ "boots_phoenix": {
+  "name": "Giày phượng hoàng",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "orange",
+  "icon": "icons/boots_phoenix",
+  "color": "#e0792a",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "mp": [
+    65,
+    90
+   ]
+  },
+  "req_level": 25,
+  "price": 4550,
+  "sell": 1137,
+  "stack": 1
+ },
+ "amulet_slime": {
+  "name": "Bùa nhầy",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "white",
+  "icon": "icons/amulet_slime",
+  "color": "#6bd36b",
+  "desc": "Bùa làm từ thạch slime, tăng sinh lực.",
+  "main": {
+   "mp_pct": [
+    2,
+    4
+   ]
+  },
+  "req_level": 1,
+  "price": 35,
+  "sell": 8,
+  "stack": 1
+ },
+ "necklace_silver": {
+  "name": "Dây chuyền bạc",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "blue",
+  "icon": "icons/necklace_silver",
+  "color": "#c8ccd4",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "mp_pct": [
+    4,
+    6
+   ]
+  },
+  "req_level": 4,
+  "price": 180,
+  "sell": 45,
+  "stack": 1
+ },
+ "necklace_jade": {
+  "name": "Dây chuyền ngọc bích",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "yellow",
+  "icon": "icons/necklace_jade",
+  "color": "#4ad0a0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "mp_pct": [
+    6,
+    9
+   ]
+  },
+  "req_level": 8,
+  "price": 600,
+  "sell": 150,
+  "stack": 1
+ },
+ "necklace_dragon": {
+  "name": "Dây chuyền răng rồng",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "purple",
+  "icon": "icons/necklace_dragon",
+  "color": "#a060e0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "mp_pct": [
+    9,
+    13
+   ]
+  },
+  "req_level": 15,
+  "price": 2160,
+  "sell": 540,
+  "stack": 1
+ },
+ "necklace_phoenix": {
+  "name": "Dây chuyền lông phượng",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "orange",
+  "icon": "icons/necklace_phoenix",
+  "color": "#ff8a1f",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "mp_pct": [
+    13,
+    18
+   ]
+  },
+  "req_level": 25,
+  "price": 7800,
+  "sell": 1950,
+  "stack": 1
+ },
+ "ring_copper": {
+  "name": "Nhẫn đồng",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "white",
+  "icon": "icons/ring_copper",
+  "color": "#d08a4a",
+  "desc": "Chiếc nhẫn đồng tăng nhẹ sức mạnh.",
+  "main": {
+   "dmg_pct": [
+    1,
+    2
+   ],
+   "hpmp_pct": [
+    2,
+    3
+   ],
+   "def_pct": [
+    2,
+    3
+   ],
+   "expgold_pct": [
+    3,
+    5
+   ]
+  },
+  "req_level": 1,
+  "price": 30,
+  "sell": 7,
+  "stack": 1
+ },
+ "ring_silver": {
+  "name": "Nhẫn bạc",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "blue",
+  "icon": "icons/ring_silver",
+  "color": "#c8ccd4",
+  "desc": "Trang bị tinh xảo.",
+  "main": {
+   "dmg_pct": [
+    2,
+    3
+   ],
+   "hpmp_pct": [
+    3,
+    5
+   ],
+   "def_pct": [
+    3,
+    5
+   ],
+   "expgold_pct": [
+    5,
+    8
+   ]
+  },
+  "req_level": 4,
+  "price": 150,
+  "sell": 37,
+  "stack": 1
+ },
+ "ring_jade": {
+  "name": "Nhẫn ngọc bích",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "yellow",
+  "icon": "icons/ring_jade",
+  "color": "#4ad0a0",
+  "desc": "Trang bị hiếm.",
+  "main": {
+   "dmg_pct": [
+    3,
+    5
+   ],
+   "hpmp_pct": [
+    5,
+    8
+   ],
+   "def_pct": [
+    5,
+    8
+   ],
+   "expgold_pct": [
+    8,
+    12
+   ]
+  },
+  "req_level": 8,
+  "price": 500,
+  "sell": 125,
+  "stack": 1
+ },
+ "ring_dragon": {
+  "name": "Nhẫn rồng",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "purple",
+  "icon": "icons/ring_dragon",
+  "color": "#a060e0",
+  "desc": "Trang bị quý, rất khó kiếm.",
+  "main": {
+   "dmg_pct": [
+    5,
+    7
+   ],
+   "hpmp_pct": [
+    8,
+    12
+   ],
+   "def_pct": [
+    8,
+    12
+   ],
+   "expgold_pct": [
+    12,
+    17
+   ]
+  },
+  "req_level": 15,
+  "price": 1800,
+  "sell": 450,
+  "stack": 1
+ },
+ "ring_phoenix": {
+  "name": "Nhẫn phượng hoàng",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "orange",
+  "icon": "icons/ring_phoenix",
+  "color": "#ff8a1f",
+  "desc": "Trang bị huyền thoại.",
+  "main": {
+   "dmg_pct": [
+    7,
+    10
+   ],
+   "hpmp_pct": [
+    12,
+    17
+   ],
+   "def_pct": [
+    12,
+    17
+   ],
+   "expgold_pct": [
+    17,
+    24
+   ]
+  },
+  "req_level": 25,
+  "price": 6500,
+  "sell": 1625,
+  "stack": 1
+ },
+ "sword_supreme": {
+  "name": "Kiếm Chí Tôn",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "red",
+  "icon": "icons/sword_supreme",
+  "color": "#ff5a4a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "atk": [
+    62,
+    78
+   ]
+  },
+  "req_level": 35,
+  "classes": [
+   "warrior"
+  ],
+  "price": 19500,
+  "sell": 4875,
+  "stack": 1
+ },
+ "bow_supreme": {
+  "name": "Cung Chí Tôn",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "red",
+  "icon": "icons/bow_supreme",
+  "color": "#ff5a4a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "atk": [
+    62,
+    78
+   ]
+  },
+  "req_level": 35,
+  "classes": [
+   "archer"
+  ],
+  "price": 19500,
+  "sell": 4875,
+  "stack": 1
+ },
+ "staff_supreme": {
+  "name": "Gậy Chí Tôn",
+  "type": "equip",
+  "slot": "weapon",
+  "quality": "red",
+  "icon": "icons/staff_supreme",
+  "color": "#ff5a4a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "atk": [
+    62,
+    78
+   ]
+  },
+  "req_level": 35,
+  "classes": [
+   "mage"
+  ],
+  "price": 19500,
+  "sell": 4875,
+  "stack": 1
+ },
+ "helm_supreme": {
+  "name": "Mũ Chí Tôn",
+  "type": "equip",
+  "slot": "helmet",
+  "quality": "red",
+  "icon": "icons/helm_supreme",
+  "color": "#e8423a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "dmg_pct": [
+    12,
+    17
+   ]
+  },
+  "req_level": 35,
+  "price": 10400,
+  "sell": 2600,
+  "stack": 1
+ },
+ "armor_supreme": {
+  "name": "Giáp Chí Tôn",
+  "type": "equip",
+  "slot": "armor",
+  "quality": "red",
+  "icon": "icons/armor_supreme",
+  "color": "#e8423a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "def": [
+    30,
+    42
+   ]
+  },
+  "req_level": 35,
+  "price": 15600,
+  "sell": 3900,
+  "stack": 1
+ },
+ "gloves_supreme": {
+  "name": "Găng Chí Tôn",
+  "type": "equip",
+  "slot": "gloves",
+  "quality": "red",
+  "icon": "icons/gloves_supreme",
+  "color": "#e8423a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "dmg_pct": [
+    9,
+    13
+   ],
+   "hpmp_pct": [
+    16,
+    22
+   ],
+   "def_pct": [
+    16,
+    22
+   ],
+   "expgold_pct": [
+    22,
+    31
+   ]
+  },
+  "req_level": 35,
+  "price": 9100,
+  "sell": 2275,
+  "stack": 1
+ },
+ "pants_supreme": {
+  "name": "Quần Chí Tôn",
+  "type": "equip",
+  "slot": "pants",
+  "quality": "red",
+  "icon": "icons/pants_supreme",
+  "color": "#e8423a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "hp": [
+    280,
+    380
+   ]
+  },
+  "req_level": 35,
+  "price": 11700,
+  "sell": 2925,
+  "stack": 1
+ },
+ "boots_supreme": {
+  "name": "Giày Chí Tôn",
+  "type": "equip",
+  "slot": "boots",
+  "quality": "red",
+  "icon": "icons/boots_supreme",
+  "color": "#e8423a",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "mp": [
+    85,
+    118
+   ]
+  },
+  "req_level": 35,
+  "price": 9100,
+  "sell": 2275,
+  "stack": 1
+ },
+ "necklace_supreme": {
+  "name": "Dây chuyền Chí Tôn",
+  "type": "equip",
+  "slot": "necklace",
+  "quality": "red",
+  "icon": "icons/necklace_supreme",
+  "color": "#ff3b3b",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "mp_pct": [
+    17,
+    24
+   ]
+  },
+  "req_level": 35,
+  "price": 15600,
+  "sell": 3900,
+  "stack": 1
+ },
+ "ring_supreme": {
+  "name": "Nhẫn Chí Tôn",
+  "type": "equip",
+  "slot": "ring",
+  "quality": "red",
+  "icon": "icons/ring_supreme",
+  "color": "#ff3b3b",
+  "desc": "Trang bị tối thượng.",
+  "main": {
+   "dmg_pct": [
+    9,
+    13
+   ],
+   "hpmp_pct": [
+    16,
+    22
+   ],
+   "def_pct": [
+    16,
+    22
+   ],
+   "expgold_pct": [
+    22,
+    31
+   ]
+  },
+  "req_level": 35,
+  "price": 13000,
+  "sell": 3250,
+  "stack": 1
+ },
+ "slime_jelly": {
+  "name": "Thạch slime",
+  "type": "material",
+  "icon": "icons/slime_jelly",
+  "color": "#6bd36b",
+  "desc": "Chất nhầy dẻo từ slime.",
+  "price": 0,
+  "sell": 3,
+  "stack": 99
+ },
+ "wolf_fang": {
+  "name": "Nanh sói",
+  "type": "material",
+  "icon": "icons/wolf_fang",
+  "color": "#e8e8d8",
+  "desc": "Chiếc nanh sắc nhọn của sói hoang.",
+  "price": 0,
+  "sell": 8,
+  "stack": 99
+ },
+ "goblin_ear": {
+  "name": "Tai goblin",
+  "type": "material",
+  "icon": "icons/goblin_ear",
+  "color": "#8ab04a",
+  "desc": "Bằng chứng đã hạ gục một con goblin.",
+  "price": 0,
+  "sell": 12,
+  "stack": 99
+ },
+ "bone_fragment": {
+  "name": "Mảnh xương",
+  "type": "material",
+  "icon": "icons/bone_fragment",
+  "color": "#e0dcc8",
+  "desc": "Mảnh xương của bộ xương di động.",
+  "price": 0,
+  "sell": 15,
+  "stack": 99
+ },
+ "forge_shard": {
+  "name": "Tinh thạch",
+  "type": "material",
+  "icon": "icons/forge_shard",
+  "color": "#7fd6ff",
+  "desc": "Tinh thể dùng để cường hóa trang bị tại Thợ rèn. Rơi từ quái.",
+  "price": 0,
+  "sell": 5,
+  "stack": 999
+ },
+ "enhance_stone": {
+  "name": "Đá cường hóa",
+  "type": "material",
+  "icon": "icons/enhance_stone",
+  "color": "#ffb060",
+  "desc": "Đá dùng để cường hóa trang bị tại Thợ rèn. Rơi từ quái.",
+  "price": 0,
+  "sell": 8,
+  "stack": 999
+ },
+ "clover_3": {
+  "name": "Cỏ 3 lá",
+  "type": "material",
+  "icon": "icons/clover_3",
+  "color": "#58c85a",
+  "desc": "Dùng khi cường hóa: tăng 10% may mắn (tỉ lệ thành công).",
+  "price": 0,
+  "gem_price": 3,
+  "sell": 0,
+  "stack": 99
+ },
+ "clover_4": {
+  "name": "Cỏ 4 lá",
+  "type": "material",
+  "icon": "icons/clover_4",
+  "color": "#2fae5a",
+  "desc": "Dùng khi cường hóa: tăng 15% may mắn và không bị rớt cấp khi hụt.",
+  "price": 0,
+  "gem_price": 8,
+  "sell": 0,
+  "stack": 99
+ },
+ "mystic_drill": {
+  "name": "Đục huyền bí",
+  "type": "material",
+  "icon": "icons/mystic_drill",
+  "color": "#b07aff",
+  "desc": "Dụng cụ đục lỗ khảm đá, dùng tại Pháp sư. Rơi từ Boss.",
+  "price": 0,
+  "sell": 50,
+  "stack": 99
+ },
+ "stone_emerald_1": {
+  "name": "Lục bảo cấp 1",
+  "type": "material",
+  "icon": "icons/stone_emerald",
+  "color": "#3ddc84",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "emerald",
+   "level": 1
+  }
+ },
+ "stone_emerald_2": {
+  "name": "Lục bảo cấp 2",
+  "type": "material",
+  "icon": "icons/stone_emerald",
+  "color": "#3ddc84",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "emerald",
+   "level": 2
+  }
+ },
+ "stone_emerald_3": {
+  "name": "Lục bảo cấp 3",
+  "type": "material",
+  "icon": "icons/stone_emerald",
+  "color": "#3ddc84",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "emerald",
+   "level": 3
+  }
+ },
+ "stone_emerald_4": {
+  "name": "Lục bảo cấp 4",
+  "type": "material",
+  "icon": "icons/stone_emerald",
+  "color": "#3ddc84",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "emerald",
+   "level": 4
+  }
+ },
+ "stone_emerald_5": {
+  "name": "Lục bảo cấp 5",
+  "type": "material",
+  "icon": "icons/stone_emerald",
+  "color": "#3ddc84",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "emerald",
+   "level": 5
+  }
+ },
+ "stone_amethyst_1": {
+  "name": "Thạch anh tím cấp 1",
+  "type": "material",
+  "icon": "icons/stone_amethyst",
+  "color": "#b46bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "amethyst",
+   "level": 1
+  }
+ },
+ "stone_amethyst_2": {
+  "name": "Thạch anh tím cấp 2",
+  "type": "material",
+  "icon": "icons/stone_amethyst",
+  "color": "#b46bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "amethyst",
+   "level": 2
+  }
+ },
+ "stone_amethyst_3": {
+  "name": "Thạch anh tím cấp 3",
+  "type": "material",
+  "icon": "icons/stone_amethyst",
+  "color": "#b46bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "amethyst",
+   "level": 3
+  }
+ },
+ "stone_amethyst_4": {
+  "name": "Thạch anh tím cấp 4",
+  "type": "material",
+  "icon": "icons/stone_amethyst",
+  "color": "#b46bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "amethyst",
+   "level": 4
+  }
+ },
+ "stone_amethyst_5": {
+  "name": "Thạch anh tím cấp 5",
+  "type": "material",
+  "icon": "icons/stone_amethyst",
+  "color": "#b46bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "amethyst",
+   "level": 5
+  }
+ },
+ "stone_lapis_1": {
+  "name": "Lưu ly cấp 1",
+  "type": "material",
+  "icon": "icons/stone_lapis",
+  "color": "#4f7bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "lapis",
+   "level": 1
+  }
+ },
+ "stone_lapis_2": {
+  "name": "Lưu ly cấp 2",
+  "type": "material",
+  "icon": "icons/stone_lapis",
+  "color": "#4f7bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "lapis",
+   "level": 2
+  }
+ },
+ "stone_lapis_3": {
+  "name": "Lưu ly cấp 3",
+  "type": "material",
+  "icon": "icons/stone_lapis",
+  "color": "#4f7bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "lapis",
+   "level": 3
+  }
+ },
+ "stone_lapis_4": {
+  "name": "Lưu ly cấp 4",
+  "type": "material",
+  "icon": "icons/stone_lapis",
+  "color": "#4f7bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "lapis",
+   "level": 4
+  }
+ },
+ "stone_lapis_5": {
+  "name": "Lưu ly cấp 5",
+  "type": "material",
+  "icon": "icons/stone_lapis",
+  "color": "#4f7bff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "lapis",
+   "level": 5
+  }
+ },
+ "stone_diamond_1": {
+  "name": "Kim cương cấp 1",
+  "type": "material",
+  "icon": "icons/stone_diamond",
+  "color": "#9fe8ff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "diamond",
+   "level": 1
+  }
+ },
+ "stone_diamond_2": {
+  "name": "Kim cương cấp 2",
+  "type": "material",
+  "icon": "icons/stone_diamond",
+  "color": "#9fe8ff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "diamond",
+   "level": 2
+  }
+ },
+ "stone_diamond_3": {
+  "name": "Kim cương cấp 3",
+  "type": "material",
+  "icon": "icons/stone_diamond",
+  "color": "#9fe8ff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "diamond",
+   "level": 3
+  }
+ },
+ "stone_diamond_4": {
+  "name": "Kim cương cấp 4",
+  "type": "material",
+  "icon": "icons/stone_diamond",
+  "color": "#9fe8ff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "diamond",
+   "level": 4
+  }
+ },
+ "stone_diamond_5": {
+  "name": "Kim cương cấp 5",
+  "type": "material",
+  "icon": "icons/stone_diamond",
+  "color": "#9fe8ff",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "diamond",
+   "level": 5
+  }
+ },
+ "stone_light_1": {
+  "name": "Ngọc ánh sáng cấp 1",
+  "type": "material",
+  "icon": "icons/stone_light",
+  "color": "#ffe680",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "light",
+   "level": 1
+  }
+ },
+ "stone_light_2": {
+  "name": "Ngọc ánh sáng cấp 2",
+  "type": "material",
+  "icon": "icons/stone_light",
+  "color": "#ffe680",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "light",
+   "level": 2
+  }
+ },
+ "stone_light_3": {
+  "name": "Ngọc ánh sáng cấp 3",
+  "type": "material",
+  "icon": "icons/stone_light",
+  "color": "#ffe680",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "light",
+   "level": 3
+  }
+ },
+ "stone_light_4": {
+  "name": "Ngọc ánh sáng cấp 4",
+  "type": "material",
+  "icon": "icons/stone_light",
+  "color": "#ffe680",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "light",
+   "level": 4
+  }
+ },
+ "stone_light_5": {
+  "name": "Ngọc ánh sáng cấp 5",
+  "type": "material",
+  "icon": "icons/stone_light",
+  "color": "#ffe680",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "light",
+   "level": 5
+  }
+ },
+ "stone_dark_1": {
+  "name": "Ngọc bóng tối cấp 1",
+  "type": "material",
+  "icon": "icons/stone_dark",
+  "color": "#8a5fc8",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 10,
+  "stack": 99,
+  "stone": {
+   "kind": "dark",
+   "level": 1
+  }
+ },
+ "stone_dark_2": {
+  "name": "Ngọc bóng tối cấp 2",
+  "type": "material",
+  "icon": "icons/stone_dark",
+  "color": "#8a5fc8",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 40,
+  "stack": 99,
+  "stone": {
+   "kind": "dark",
+   "level": 2
+  }
+ },
+ "stone_dark_3": {
+  "name": "Ngọc bóng tối cấp 3",
+  "type": "material",
+  "icon": "icons/stone_dark",
+  "color": "#8a5fc8",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 120,
+  "stack": 99,
+  "stone": {
+   "kind": "dark",
+   "level": 3
+  }
+ },
+ "stone_dark_4": {
+  "name": "Ngọc bóng tối cấp 4",
+  "type": "material",
+  "icon": "icons/stone_dark",
+  "color": "#8a5fc8",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 400,
+  "stack": 99,
+  "stone": {
+   "kind": "dark",
+   "level": 4
+  }
+ },
+ "stone_dark_5": {
+  "name": "Ngọc bóng tối cấp 5",
+  "type": "material",
+  "icon": "icons/stone_dark",
+  "color": "#8a5fc8",
+  "desc": "Đá khảm. Mang tới Pháp sư để khảm vào lỗ trên trang bị.",
+  "price": 0,
+  "sell": 1200,
+  "stack": 99,
+  "stone": {
+   "kind": "dark",
+   "level": 5
+  }
+ },
+ "egg_wolf": {
+  "name": "Trứng Sói Con",
+  "type": "companion",
+  "icon": "icons/egg_wolf",
+  "color": "#c9b79c",
+  "desc": "Dùng để nhận thú cưng Sói Con (mặt đất, cận chiến).",
+  "companion": {
+   "kind": "pet",
+   "id": "pet_wolf"
+  },
+  "price": 600,
+  "sell": 100,
+  "stack": 1
+ },
+ "egg_slime": {
+  "name": "Trứng Slime",
+  "type": "companion",
+  "icon": "icons/egg_slime",
+  "color": "#6fd89a",
+  "desc": "Dùng để nhận thú cưng Slime Hồi Phục (mặt đất, hỗ trợ).",
+  "companion": {
+   "kind": "pet",
+   "id": "pet_slime"
+  },
+  "price": 450,
+  "sell": 80,
+  "stack": 1
+ },
+ "egg_bird": {
+  "name": "Trứng Chim Lửa",
+  "type": "companion",
+  "icon": "icons/egg_bird",
+  "color": "#ff7a3d",
+  "desc": "Dùng để nhận thú cưng Chim Lửa (bay, tầm xa).",
+  "companion": {
+   "kind": "pet",
+   "id": "pet_bird"
+  },
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "gem_price": 25
+ },
+ "egg_fairy": {
+  "name": "Trứng Tiên Nhỏ",
+  "type": "companion",
+  "icon": "icons/egg_fairy",
+  "color": "#e9b8ff",
+  "desc": "Dùng để nhận thú cưng Tiên Nhỏ (bay, hỗ trợ). Hiếm khi rơi từ quái Tinh Anh.",
+  "companion": {
+   "kind": "pet",
+   "id": "pet_fairy"
+  },
+  "price": 0,
+  "sell": 500,
+  "stack": 1
+ },
+ "egg_dragon": {
+  "name": "Trứng Rồng Con",
+  "type": "companion",
+  "icon": "icons/egg_dragon",
+  "color": "#6ad0b8",
+  "desc": "Dùng để nhận thú cưng Rồng Con (bay, tấn công và cường hóa). Rất hiếm khi rơi từ Boss.",
+  "companion": {
+   "kind": "pet",
+   "id": "pet_dragon"
+  },
+  "price": 0,
+  "sell": 3000,
+  "stack": 1
+ },
+ "reins_horse": {
+  "name": "Dây Cương Ngựa Gỗ",
+  "type": "companion",
+  "icon": "icons/reins_horse",
+  "color": "#a9733f",
+  "desc": "Dùng để nhận thú cưỡi Ngựa Gỗ (+30% tốc độ, cần cấp 5).",
+  "companion": {
+   "kind": "mount",
+   "id": "mount_horse"
+  },
+  "price": 1500,
+  "sell": 250,
+  "stack": 1
+ },
+ "reins_wolf": {
+  "name": "Dây Cương Sói Gió",
+  "type": "companion",
+  "icon": "icons/reins_wolf",
+  "color": "#8fa3b8",
+  "desc": "Dùng để nhận thú cưỡi Sói Gió (+45% tốc độ, cần cấp 15).",
+  "companion": {
+   "kind": "mount",
+   "id": "mount_wolf"
+  },
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "gem_price": 40
+ },
+ "reins_stag": {
+  "name": "Dây Cương Linh Lộc",
+  "type": "companion",
+  "icon": "icons/reins_stag",
+  "color": "#e8d98a",
+  "desc": "Dùng để nhận thú cưỡi Linh Lộc (+60% tốc độ, cần cấp 25). Rất hiếm khi rơi từ Boss.",
+  "companion": {
+   "kind": "mount",
+   "id": "mount_stag"
+  },
+  "price": 0,
+  "sell": 4000,
+  "stack": 1
+ },
+ "flower_daisy": {
+  "name": "Hoa cúc dại",
+  "type": "gift",
+  "icon": "icons/flower_daisy",
+  "color": "#f4f0e0",
+  "desc": "Bông hoa dại mọc ngoài đồng. Món quà nhỏ nhưng chân thành.",
+  "gift": 2,
+  "price": 10,
+  "sell": 2,
+  "stack": 99
+ },
+ "flower_rose": {
+  "name": "Hoa hồng",
+  "type": "gift",
+  "icon": "icons/flower_rose",
+  "color": "#e0405a",
+  "desc": "Đóa hồng đỏ thắm. Hợp để tặng người mình quý mến.",
+  "gift": 5,
+  "price": 30,
+  "sell": 6,
+  "stack": 99
+ },
+ "flower_lily": {
+  "name": "Hoa huệ",
+  "type": "gift",
+  "icon": "icons/flower_lily",
+  "color": "#f0f0ff",
+  "desc": "Hoa huệ trắng thơm dịu.",
+  "gift": 5,
+  "price": 30,
+  "sell": 6,
+  "stack": 99
+ },
+ "flower_bouquet": {
+  "name": "Bó hoa",
+  "type": "gift",
+  "icon": "icons/flower_bouquet",
+  "color": "#ff8ac0",
+  "desc": "Bó hoa đủ màu được gói cẩn thận.",
+  "gift": 15,
+  "price": 0,
+  "gem_price": 1,
+  "sell": 10,
+  "stack": 99
+ },
+ "gift_honey_cake": {
+  "name": "Bánh mật ong",
+  "type": "gift",
+  "icon": "icons/gift_honey_cake",
+  "color": "#e0a84a",
+  "desc": "Chiếc bánh ngọt thơm mùi mật ong.",
+  "gift": 6,
+  "price": 40,
+  "sell": 8,
+  "stack": 99
+ },
+ "gift_wine": {
+  "name": "Rượu vang",
+  "type": "gift",
+  "icon": "icons/gift_wine",
+  "color": "#9a2a4a",
+  "desc": "Chai rượu vang lâu năm.",
+  "gift": 8,
+  "price": 80,
+  "sell": 16,
+  "stack": 99
+ },
+ "gift_ribbon": {
+  "name": "Dải ruy băng",
+  "type": "gift",
+  "icon": "icons/gift_ribbon",
+  "color": "#e87adf",
+  "desc": "Dải ruy băng lụa óng ánh.",
+  "gift": 8,
+  "price": 70,
+  "sell": 14,
+  "stack": 99
+ },
+ "gift_perfume": {
+  "name": "Lọ nước hoa",
+  "type": "gift",
+  "icon": "icons/gift_perfume",
+  "color": "#c9a0ff",
+  "desc": "Lọ nước hoa hương hoa tử đinh hương.",
+  "gift": 12,
+  "price": 150,
+  "sell": 30,
+  "stack": 99
+ },
+ "gift_music_box": {
+  "name": "Hộp nhạc",
+  "type": "gift",
+  "icon": "icons/gift_music_box",
+  "color": "#e8c46a",
+  "desc": "Hộp nhạc nhỏ chơi một giai điệu êm dịu.",
+  "gift": 20,
+  "price": 0,
+  "gem_price": 2,
+  "sell": 20,
+  "stack": 99
+ },
+ "disguise_slime": {
+  "name": "Ngụy trang Slime",
+  "type": "equip",
+  "slot": "disguise",
+  "quality": "blue",
+  "icon": "icons/disguise_slime",
+  "color": "#6bd36b",
+  "desc": "Hóa thành một chú Slime tròn vo. Chỉ đổi ngoại hình, thay toàn bộ mũ / áo / quần.",
+  "look": {
+   "placeholder": {
+    "kind": "blob",
+    "color": "#6bd36b"
+   },
+   "height": 24
+  },
+  "req_level": 1,
+  "price": 400,
+  "sell": 100,
+  "stack": 1
+ },
+ "disguise_knight": {
+  "name": "Ngụy trang Hiệp sĩ bạc",
+  "type": "equip",
+  "slot": "disguise",
+  "quality": "purple",
+  "icon": "icons/disguise_knight",
+  "color": "#b8c2d0",
+  "desc": "Bộ giáp bạc lộng lẫy từ đầu đến chân. Chỉ đổi ngoại hình, thay toàn bộ mũ / áo / quần.",
+  "look": {
+   "placeholder": {
+    "kind": "parts",
+    "color": "#b8c2d0",
+    "hair_style": "none",
+    "parts": {
+     "head": {
+      "kind": "helm",
+      "color": "#c4cdd9",
+      "tier": 3
+     },
+     "body": {
+      "kind": "plate",
+      "color": "#b8c2d0",
+      "tier": 3
+     },
+     "legs": {
+      "kind": "greaves",
+      "color": "#9aa4b2",
+      "tier": 3
+     }
+    }
+   }
+  },
+  "req_level": 1,
+  "price": 1500,
+  "sell": 375,
+  "stack": 1
+ },
+ "disguise_wolf": {
+  "name": "Ngụy trang Sói con",
+  "type": "equip",
+  "slot": "disguise",
+  "quality": "blue",
+  "icon": "icons/disguise_wolf",
+  "color": "#8f949c",
+  "desc": "Bộ lông sói con mềm mại. Chỉ đổi ngoại hình, thay toàn bộ mũ / áo / quần.",
+  "look": {
+   "placeholder": {
+    "kind": "parts",
+    "color": "#8f949c",
+    "skin": "#8f949c",
+    "hair_style": "none",
+    "parts": {
+     "head": {
+      "kind": "beast",
+      "color": "#8f949c"
+     },
+     "body": {
+      "kind": "shirt",
+      "color": "#7d838c"
+     },
+     "legs": {
+      "kind": "pants",
+      "color": "#6b7078"
+     }
+    }
+   }
+  },
+  "req_level": 1,
+  "price": 600,
+  "sell": 150,
+  "stack": 1
+ },
+ "feather_blue": {
+  "name": "Lông xanh",
+  "type": "material",
+  "icon": "icons/feather_blue",
+  "color": "#4aa3ff",
+  "desc": "Nguyên liệu chế tạo và cường hóa Cánh. Rơi từ mọi loại quái với tỉ lệ thấp. Mang đến Thợ Cánh.",
+  "price": 0,
+  "sell": 0,
+  "stack": 999,
+  "no_sell": true
+ },
+ "feather_yellow": {
+  "name": "Lông vàng",
+  "type": "material",
+  "icon": "icons/feather_yellow",
+  "color": "#ffd34a",
+  "desc": "Nguyên liệu chế tạo và cường hóa Cánh. Quái Tinh Anh rơi với tỉ lệ thấp. Mang đến Thợ Cánh.",
+  "price": 0,
+  "sell": 0,
+  "stack": 999,
+  "no_sell": true
+ },
+ "feather_purple": {
+  "name": "Lông tím",
+  "type": "material",
+  "icon": "icons/feather_purple",
+  "color": "#b36bff",
+  "desc": "Nguyên liệu chế tạo và cường hóa Cánh. Quái Thủ lĩnh rơi với tỉ lệ thấp. Mang đến Thợ Cánh.",
+  "price": 0,
+  "sell": 0,
+  "stack": 999,
+  "no_sell": true
+ },
+ "feather_orange": {
+  "name": "Lông cam",
+  "type": "material",
+  "icon": "icons/feather_orange",
+  "color": "#ff8a3d",
+  "desc": "Nguyên liệu chế tạo và cường hóa Cánh. Boss rơi với tỉ lệ cực thấp, quái trong phó bản rơi với tỉ lệ thấp. Mang đến Thợ Cánh.",
+  "price": 0,
+  "sell": 0,
+  "stack": 999,
+  "no_sell": true
+ },
+ "wing_bone": {
+  "name": "Xương cánh",
+  "type": "material",
+  "icon": "icons/wing_bone",
+  "color": "#e8e2cf",
+  "desc": "Nguyên liệu chế tạo và cường hóa Cánh. Mỗi lần cường hóa trang bị ở Thợ rèn có 50% nhận được 1 xương. Mang đến Thợ Cánh.",
+  "price": 0,
+  "sell": 0,
+  "stack": 999,
+  "no_sell": true
+ },
+ "wing_str": {
+  "name": "Cánh Sức Mạnh",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_str",
+  "color": "#e0584a",
+  "desc": "Cộng Sức Mạnh. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "str",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "wing_agi": {
+  "name": "Cánh Nhanh Nhẹn",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_agi",
+  "color": "#4fd37a",
+  "desc": "Cộng Nhanh nhẹn. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "agi",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "wing_vit": {
+  "name": "Cánh Thể Lực",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_vit",
+  "color": "#e8a23c",
+  "desc": "Cộng Thể lực. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "vit",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "wing_int": {
+  "name": "Cánh Tinh Thần",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_int",
+  "color": "#5b8dff",
+  "desc": "Cộng Tinh thần. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "int",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "wing_crit": {
+  "name": "Cánh Chí Mạng",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_crit",
+  "color": "#ffd23f",
+  "desc": "Cộng tỉ lệ Chí mạng. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "crit",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "wing_dodge": {
+  "name": "Cánh Né Đòn",
+  "type": "equip",
+  "slot": "wings",
+  "quality": "purple",
+  "icon": "icons/wing_dodge",
+  "color": "#d6f2ff",
+  "desc": "Cộng tỉ lệ Né đòn. Mặc ở ô Cánh. Chỉ số tăng theo cấp cánh: cường hóa bằng lông và xương cánh tại Thợ Cánh.",
+  "wing": "dodge",
+  "req_level": 1,
+  "price": 0,
+  "sell": 0,
+  "stack": 1,
+  "no_sell": true
+ },
+ "junk_rusty_scrap": {
+  "name": "Sắt vụn gỉ",
+  "type": "material",
+  "icon": "icons/junk_rusty_scrap",
+  "color": "#8a6a50",
+  "desc": "Mẩu sắt gỉ sét, chẳng dùng được vào việc gì. Bán cho thương nhân lấy vài đồng.",
+  "price": 0,
+  "sell": 1,
+  "stack": 99
+ },
+ "junk_old_rag": {
+  "name": "Giẻ rách",
+  "type": "material",
+  "icon": "icons/junk_old_rag",
+  "color": "#9a9486",
+  "desc": "Mảnh vải cũ nát, ám mùi ẩm mốc.",
+  "price": 0,
+  "sell": 1,
+  "stack": 99
+ },
+ "junk_broken_pot": {
+  "name": "Mảnh gốm vỡ",
+  "type": "material",
+  "icon": "icons/junk_broken_pot",
+  "color": "#b07a55",
+  "desc": "Mảnh vỡ của một chiếc bình cổ, sắc cạnh và vô dụng.",
+  "price": 0,
+  "sell": 2,
+  "stack": 99
+ },
+ "chest_gold": {
+  "name": "Rương Báu Vàng",
+  "type": "chest",
+  "quality": "yellow",
+  "icon": "icons/chest_gold",
+  "color": "#ffd23f",
+  "desc": "Chiếc rương khóa chặt, vỏ mạ vàng. Mở ra nhận ngẫu nhiên vật phẩm: phần lớn là đồ vụn, đôi khi có báu vật.",
+  "chest": {
+   "rolls": [
+    1,
+    1
+   ],
+   "loot": [
+    {
+     "item": "junk_rusty_scrap",
+     "weight": 30,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_old_rag",
+     "weight": 25,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_broken_pot",
+     "weight": 20,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "slime_jelly",
+     "weight": 15,
+     "count": [
+      2,
+      5
+     ]
+    },
+    {
+     "item": "goblin_ear",
+     "weight": 8,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "wolf_fang",
+     "weight": 8,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "potion_hp_small",
+     "weight": 15,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "potion_mp_small",
+     "weight": 12,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "gold": [
+      30,
+      120
+     ],
+     "weight": 14
+    },
+    {
+     "item": "enhance_stone",
+     "weight": 6,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "forge_shard",
+     "weight": 6,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "gem": [
+      1,
+      1
+     ],
+     "weight": 3
+    },
+    {
+     "item": "sword_iron",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "helm_leather",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "leather_armor",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "boots_leather",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_steel",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "iron_armor",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_jade",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "price": 0,
+  "sell": 60,
+  "stack": 99
+ },
+ "chest_purple": {
+  "name": "Rương Báu Tím",
+  "type": "chest",
+  "quality": "purple",
+  "icon": "icons/chest_purple",
+  "color": "#b76cff",
+  "desc": "Chiếc rương phủ ánh tím huyền bí. Mở ra nhận 1 - 2 phần thưởng ngẫu nhiên, có cơ hội ra trang bị quý.",
+  "chest": {
+   "rolls": [
+    1,
+    2
+   ],
+   "loot": [
+    {
+     "item": "junk_rusty_scrap",
+     "weight": 5,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_old_rag",
+     "weight": 5,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_broken_pot",
+     "weight": 5,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "bone_fragment",
+     "weight": 10,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "goblin_ear",
+     "weight": 8,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "potion_hp_medium",
+     "weight": 10,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "potion_mp_medium",
+     "weight": 10,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "gold": [
+      150,
+      500
+     ],
+     "weight": 14
+    },
+    {
+     "item": "enhance_stone",
+     "weight": 10,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "forge_shard",
+     "weight": 8,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "mystic_drill",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "gem": [
+      1,
+      3
+     ],
+     "weight": 6
+    },
+    {
+     "item": "stone_emerald_2",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "stone_diamond_2",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "helm_leather",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "leather_armor",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "necklace_silver",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_silver",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_steel",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "bow_elven",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "staff_crystal",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "iron_armor",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "bow_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "staff_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_phoenix",
+     "weight": 0.5,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_phoenix",
+     "weight": 0.5,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "egg_slime",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "price": 0,
+  "sell": 200,
+  "stack": 99
+ },
+ "chest_orange": {
+  "name": "Rương Báu Cam",
+  "type": "chest",
+  "quality": "orange",
+  "icon": "icons/chest_orange",
+  "color": "#ff8a1f",
+  "desc": "Chiếc rương rực lửa cam. Mở ra nhận 2 - 3 phần thưởng ngẫu nhiên, nhiều vật phẩm giá trị và trang bị hiếm.",
+  "chest": {
+   "rolls": [
+    2,
+    3
+   ],
+   "loot": [
+    {
+     "item": "junk_rusty_scrap",
+     "weight": 2,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_old_rag",
+     "weight": 2,
+     "count": [
+      1,
+      3
+     ]
+    },
+    {
+     "item": "junk_broken_pot",
+     "weight": 2,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "item": "bone_fragment",
+     "weight": 8,
+     "count": [
+      3,
+      6
+     ]
+    },
+    {
+     "item": "potion_hp_medium",
+     "weight": 8,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "item": "potion_mp_medium",
+     "weight": 8,
+     "count": [
+      2,
+      4
+     ]
+    },
+    {
+     "gold": [
+      500,
+      1500
+     ],
+     "weight": 14
+    },
+    {
+     "item": "enhance_stone",
+     "weight": 10,
+     "count": [
+      3,
+      6
+     ]
+    },
+    {
+     "item": "mystic_drill",
+     "weight": 4,
+     "count": [
+      1,
+      2
+     ]
+    },
+    {
+     "gem": [
+      2,
+      5
+     ],
+     "weight": 8
+    },
+    {
+     "item": "stone_emerald_3",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "stone_amethyst_3",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "stone_lapis_3",
+     "weight": 3,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_steel",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "bow_elven",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "staff_crystal",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "bow_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "staff_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "helm_dragon",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "wing_str",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "wing_agi",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_phoenix",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "bow_phoenix",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "staff_phoenix",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_phoenix",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_phoenix",
+     "weight": 2,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "sword_supreme",
+     "weight": 0.4,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "armor_supreme",
+     "weight": 0.4,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "ring_supreme",
+     "weight": 0.4,
+     "count": [
+      1,
+      1
+     ]
+    },
+    {
+     "item": "egg_fairy",
+     "weight": 1,
+     "count": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "price": 0,
+  "sell": 600,
+  "stack": 99
+ },
+ "book_ice_lance": {
+  "name": "Sách Băng Thương",
+  "type": "skillbook",
+  "quality": "purple",
+  "icon": "icons/book_ice_lance",
+  "color": "#a8e6ff",
+  "desc": "Cuốn sách ghi chép thuật ngưng băng thành ngọn thương.",
+  "skillbook": {
+   "skill": "ice_lance"
+  },
+  "price": 0,
+  "sell": 150,
+  "stack": 5
+ },
+ "book_iron_will": {
+  "name": "Sách Ý Chí Thép",
+  "type": "skillbook",
+  "quality": "yellow",
+  "icon": "icons/book_iron_will",
+  "color": "#9fb4d8",
+  "desc": "Cuốn sách rèn luyện ý chí, mọi lớp đều học được.",
+  "skillbook": {
+   "skill": "iron_will"
+  },
+  "price": 600,
+  "sell": 120,
+  "stack": 5
+ },
+ "bread": {
+  "name": "Bánh mì",
+  "type": "consumable",
+  "icon": "icons/bread",
+  "color": "#d9a066",
+  "desc": "Bánh mì nóng. Hồi 20 điểm đói.",
+  "effect": {
+   "hunger": 20
+  },
+  "price": 15,
+  "sell": 4,
+  "stack": 99
+ },
+ "meat_roast": {
+  "name": "Thịt nướng",
+  "type": "consumable",
+  "icon": "icons/meat_roast",
+  "color": "#c0623a",
+  "desc": "Thịt nướng thơm lừng. Hồi 50 điểm đói và 40 HP.",
+  "effect": {
+   "hunger": 50,
+   "hp": 40
+  },
+  "price": 45,
+  "sell": 11,
+  "stack": 99
+ },
+ "feast": {
+  "name": "Tiệc lớn",
+  "type": "consumable",
+  "icon": "icons/feast",
+  "color": "#e8b04a",
+  "desc": "Một bữa no nê. Hồi đầy điểm đói.",
+  "effect": {
+   "hunger": 100
+  },
+  "price": 110,
+  "sell": 27,
+  "stack": 99
+ },
+ "elixir_exp": {
+  "name": "Thuốc Thông Tuệ",
+  "type": "consumable",
+  "icon": "icons/elixir_exp",
+  "color": "#ffd24d",
+  "desc": "Kinh nghiệm hạ quái nhân đôi.",
+  "effect": {
+   "buff": {
+    "kind": "exp",
+    "amount": 1.0,
+    "duration": 1800
+   }
+  },
+  "price": 400,
+  "sell": 100,
+  "stack": 99
+ },
+ "elixir_power": {
+  "name": "Thuốc Cuồng Nộ",
+  "type": "consumable",
+  "icon": "icons/elixir_power",
+  "color": "#ff7a5c",
+  "desc": "Tăng sát thương gây ra.",
+  "effect": {
+   "buff": {
+    "kind": "damage",
+    "amount": 0.3,
+    "duration": 300
+   }
+  },
+  "price": 180,
+  "sell": 45,
+  "stack": 99
+ },
+ "elixir_guard": {
+  "name": "Thuốc Thiết Bì",
+  "type": "consumable",
+  "icon": "icons/elixir_guard",
+  "color": "#6fb4ff",
+  "desc": "Giảm sát thương nhận vào.",
+  "effect": {
+   "buff": {
+    "kind": "guard",
+    "amount": 0.3,
+    "duration": 300
+   }
+  },
+  "price": 180,
+  "sell": 45,
+  "stack": 99
+ },
+ "elixir_luck": {
+  "name": "Thuốc May Mắn",
+  "type": "consumable",
+  "icon": "icons/elixir_luck",
+  "color": "#7dff9a",
+  "desc": "Tăng tỉ lệ rơi đồ phẩm cao (từ Vàng trở lên).",
+  "effect": {
+   "buff": {
+    "kind": "luck",
+    "amount": 0.5,
+    "duration": 600
+   }
+  },
+  "price": 320,
+  "sell": 80,
+  "stack": 99
+ },
+ "revive_charm": {
+  "name": "Bùa Hồi Sinh",
+  "type": "consumable",
+  "icon": "icons/revive_charm",
+  "color": "#ffe9a0",
+  "desc": "Mang theo trong túi. Khi gục ngã, dùng bùa để hồi sinh ngay tại chỗ, không mất vàng.",
+  "effect": {
+   "revive": {
+    "hp": 0.5,
+    "mp": 0.5,
+    "invincible": 3
+   }
+  },
+  "price": 600,
+  "sell": 150,
+  "stack": 20
+ }
+}

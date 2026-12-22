@@ -1,0 +1,180 @@
+{
+  "enabled": true,
+  "scenes": {
+    "default": {
+      "name": "Mặc định (mọi quái thường)",
+      "anim": "collapse",
+      "anim_seconds": 1.5,
+      "slowmo": { "scale": 0.35, "seconds": 0.8 },
+      "shake": 6,
+      "zoom": 1.35,
+      "flash": "#ff3a30",
+      "bars": true,
+      "title": "GỤC NGÃ",
+      "title_color": "#ff5a4d",
+      "subtitle": "{monster} đã hạ gục bạn",
+      "first_only": true,
+      "beats": [
+        { "who": "narrator", "text": "Mọi thứ nhòe đi. Tiếng chân quái vật xa dần, xa dần..." },
+        { "who": "player", "text": "Chưa... mình chưa thể kết thúc ở đây..." },
+        { "who": "narrator", "text": "Khi mở mắt ra, bạn đã nằm trong làng. Ai đó đã kéo bạn về, vết thương được băng bó cẩn thận." }
+      ]
+    },
+    "elite": {
+      "name": "Bị quái Tinh Anh hạ",
+      "match": { "rank": ["elite"] },
+      "anim": "knockback",
+      "anim_seconds": 1.6,
+      "slowmo": { "scale": 0.3, "seconds": 1.0 },
+      "shake": 8,
+      "zoom": 1.4,
+      "flash": "#9fd4ff",
+      "bars": true,
+      "title": "BỊ TINH ANH HẠ GỤC",
+      "title_color": "#9fd4ff",
+      "subtitle": "{monster} (cấp {level}) mạnh hơn bạn tưởng",
+      "first_only": true,
+      "beats": [
+        { "who": "narrator", "text": "Nhát đánh hất bạn văng ra xa. {monster} không giống những con quái bình thường." },
+        { "who": "player", "text": "Tinh Anh... mình đã quá chủ quan." },
+        { "who": "narrator", "text": "Bạn tỉnh lại ở làng, tự hứa sẽ chuẩn bị kỹ hơn trước khi quay lại." }
+      ]
+    },
+    "chieftain": {
+      "name": "Bị Thủ lĩnh hạ",
+      "match": { "rank": ["chieftain"] },
+      "anim": "spin",
+      "anim_seconds": 1.8,
+      "slowmo": { "scale": 0.25, "seconds": 1.2 },
+      "shake": 10,
+      "zoom": 1.5,
+      "flash": "#ffd24a",
+      "bars": true,
+      "dim": { "color": "#1a0a00", "alpha": 0.8 },
+      "title": "THỦ LĨNH QUÉT SẠCH",
+      "title_color": "#ffd24a",
+      "subtitle": "{monster} thống trị vùng đất này",
+      "first_only": true,
+      "beats": [
+        { "who": "killer", "text": "Ngươi dám đặt chân vào lãnh địa của ta sao?", "shake": 6 },
+        { "who": "narrator", "text": "Sức mạnh áp đảo của {monster} nghiền nát mọi chiêu thức của bạn." },
+        { "who": "player", "text": "Phải mạnh lên... rồi quay lại đòi món nợ này." }
+      ]
+    },
+    "boss": {
+      "name": "Bị Boss hạ",
+      "match": { "rank": ["boss"] },
+      "anim": "knockback",
+      "anim_seconds": 2.0,
+      "slowmo": { "scale": 0.2, "seconds": 1.4 },
+      "shake": 14,
+      "zoom": 1.6,
+      "flash": "#ff2a2a",
+      "bars": true,
+      "dim": { "color": "#120000", "alpha": 0.85 },
+      "title": "THẤT BẠI",
+      "title_color": "#ff3a30",
+      "subtitle": "{monster} quá mạnh",
+      "first_only": true,
+      "beats": [
+        { "who": "killer", "text": "Chỉ có thế thôi sao, kẻ phàm trần?", "shake": 8 },
+        { "who": "narrator", "text": "Đòn kết liễu giáng xuống. Bóng tối nuốt chửng tầm nhìn của bạn." },
+        { "who": "player", "text": "Mình... sẽ quay lại..." },
+        { "who": "narrator", "text": "Có lẽ bạn cần trang bị tốt hơn, và một chiến thuật khác." }
+      ]
+    },
+    "slime_king": {
+      "name": "Bị Vua Slime hạ",
+      "match": { "monster": ["slime_king"] },
+      "anim": "collapse",
+      "anim_seconds": 1.8,
+      "slowmo": { "scale": 0.3, "seconds": 1.0 },
+      "shake": 10,
+      "zoom": 1.5,
+      "flash": "#6bd36b",
+      "bars": true,
+      "title": "BỊ NUỐT CHỬNG",
+      "title_color": "#8fe28f",
+      "subtitle": "Vua Slime nuốt bạn vào thân hình nhầy nhụa",
+      "first_only": true,
+      "beats": [
+        { "who": "narrator", "text": "Thân hình khổng lồ của {monster} trùm xuống. Mọi thứ chìm trong màu xanh đặc quánh." },
+        { "who": "player", "text": "Ọc... khó thở quá... Lần sau... phải dùng lửa..." },
+        { "who": "narrator", "text": "Bạn tỉnh dậy ở làng, cả người dính đầy chất nhầy." }
+      ]
+    },
+    "goblin_chief": {
+      "name": "Bị Thủ lĩnh Goblin hạ",
+      "match": { "monster": ["goblin_chief"] },
+      "anim": "knockback",
+      "anim_seconds": 1.8,
+      "slowmo": { "scale": 0.3, "seconds": 1.0 },
+      "shake": 12,
+      "zoom": 1.5,
+      "flash": "#ffb04a",
+      "bars": true,
+      "title": "BỊ GOBLIN CƯỚP SẠCH",
+      "title_color": "#ffb04a",
+      "subtitle": "{monster} cười lớn khi lục túi bạn",
+      "first_only": true,
+      "beats": [
+        { "who": "killer", "text": "Hê hê! Cả đàn, lột sạch nó cho ta!" },
+        { "who": "narrator", "text": "Lũ goblin reo hò vây quanh trong khi bạn tối sầm mắt." },
+        { "who": "player", "text": "Chờ đấy... ta sẽ lấy lại tất cả." }
+      ]
+    },
+    "bone_lord": {
+      "name": "Bị Chúa Xương hạ",
+      "match": { "monster": ["bone_lord"] },
+      "anim": "fade",
+      "anim_seconds": 2.2,
+      "slowmo": { "scale": 0.25, "seconds": 1.4 },
+      "shake": 8,
+      "zoom": 1.5,
+      "flash": "#b9a8ff",
+      "bars": true,
+      "dim": { "color": "#0a0614", "alpha": 0.9 },
+      "title": "LINH HỒN BỊ HÚT CẠN",
+      "title_color": "#b9a8ff",
+      "subtitle": "{monster} thêm một linh hồn vào bộ sưu tập",
+      "first_only": true,
+      "beats": [
+        { "who": "killer", "text": "Thêm một linh hồn nữa cho đội quân của ta..." },
+        { "who": "narrator", "text": "Hơi lạnh buốt thấm vào tận xương tủy. Bạn thấy chính mình đang tan ra thành làn khói." },
+        { "who": "player", "text": "Không... chưa được... ta còn nhiệm vụ..." },
+        { "who": "narrator", "text": "Một luồng sáng ấm kéo bạn trở lại. Khi tỉnh dậy, bạn đã ở nơi an toàn." }
+      ]
+    },
+    "graveyard": {
+      "name": "Gục ở Nghĩa địa",
+      "match": { "map": ["graveyard"] },
+      "anim": "fade",
+      "anim_seconds": 1.8,
+      "slowmo": { "scale": 0.35, "seconds": 0.9 },
+      "shake": 5,
+      "zoom": 1.35,
+      "flash": "#b9a8ff",
+      "bars": true,
+      "title": "GỤC NGÃ",
+      "title_color": "#b9a8ff",
+      "subtitle": "Sương nghĩa địa nuốt lấy bạn",
+      "first_only": true,
+      "beats": [
+        { "who": "narrator", "text": "Làn sương lạnh buốt quấn quanh người bạn, và tiếng thì thầm của người đã khuất vang lên bên tai." },
+        { "who": "narrator", "text": "Rồi mọi thứ tối đen." }
+      ]
+    },
+    "dungeon": {
+      "name": "Gục trong phó bản",
+      "match": { "dungeon": true },
+      "anim": "collapse",
+      "anim_seconds": 1.2,
+      "shake": 4,
+      "flash": "#ff3a30",
+      "bars": false,
+      "title": "GỤC NGÃ",
+      "title_color": "#ff5a4d",
+      "subtitle": "Đồng đội kéo bạn dậy ít giây nữa..."
+    }
+  }
+}

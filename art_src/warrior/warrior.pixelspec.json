@@ -1,0 +1,742 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "warrior",
+ "canvas": [
+  32,
+  48
+ ],
+ "anchor_px": [
+  16,
+  47
+ ],
+ "palette": {
+  "s": "#e8b98f",
+  "S": "#c4906a",
+  "h": "#f6d6b4",
+  "r": "#5a3a20",
+  "R": "#80583a",
+  "q": "#33200f",
+  "t": "#b0563c",
+  "T": "#85402c",
+  "y": "#d07a58",
+  "m": "#b4bece",
+  "M": "#818ca2",
+  "n": "#566075",
+  "w": "#eef3fa",
+  "p": "#4d5470",
+  "P": "#373d54",
+  "o": "#6a7190",
+  "b": "#6a4527",
+  "B": "#43291a",
+  "l": "#8f6339",
+  "c": "#9a2f3e",
+  "C": "#661c2a",
+  "g": "#ecbc3c",
+  "G": "#b8892a",
+  "e": "#1c1620",
+  "u": "#a85c48",
+  "Z": "#6e3d2e",
+  "Q": "#1f1209",
+  "N": "#46190f",
+  "Y": "#262c3e",
+  "X": "#1d2030",
+  "V": "#21140b"
+ },
+ "outline": {
+  "mode": "selout",
+  "color": "Q",
+  "map": {
+   "s": "Z",
+   "S": "Z",
+   "h": "Z",
+   "r": "Q",
+   "R": "Q",
+   "q": "Q",
+   "t": "N",
+   "T": "N",
+   "y": "N",
+   "m": "Y",
+   "M": "Y",
+   "n": "Y",
+   "w": "Y",
+   "p": "X",
+   "P": "X",
+   "o": "X",
+   "b": "V",
+   "B": "V",
+   "l": "V",
+   "g": "V",
+   "G": "V",
+   "c": "N",
+   "C": "N",
+   "e": "Q",
+   "u": "Z"
+  }
+ },
+ "poses": {
+  "down_stand": [
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrssrr..........",
+   "..........rrrrrsssssrr..........",
+   "..........rrqqqssqqqrr..........",
+   ".......gg.SssessssesSS..........",
+   ".......gg.SssessssesSS..........",
+   ".......bB..shsssSsshS...........",
+   ".......BB..ssssuusssS...........",
+   ".......bB..sssssssssS...........",
+   ".......BB...SSSSSSSS............",
+   "......gggg....SSSS..............",
+   "........wwmMttsssstTnMmm........",
+   ".......wwmmMBttssttTnMMMn.......",
+   ".......mmmmMtBwmmmMMnMMMn.......",
+   "........nnnywwBmmmMMTnnn........",
+   "........tttywwmggmMMTTTT........",
+   "........tttymmmgGmMMTTTT........",
+   "........tttymmmmmBMMTTTT........",
+   "........tttymmmmmmBMTTTT........",
+   "........mmmttnnnnnnBTMMM........",
+   "........mmmbbbbggbbbbMMM........",
+   "........mmmBBBBgGBBBBMMM........",
+   "........nnnttttttttTTnnn........",
+   "........sssttttttttTTSSS........",
+   "........sssTTTTTTTTTTSSS........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "..........lllll.lllll...........",
+   "..........blbbB.blbbB...........",
+   "..........blbbB.blbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "down_1": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrssrr..........",
+   "..........rrrrrsssssrr..........",
+   "..........rrqqqssqqqrr..........",
+   ".......gg.SssessssesSS..........",
+   ".......gg.SssessssesSS..........",
+   ".......bB..shsssSsshS...........",
+   ".......BB..ssssuusssS...........",
+   ".......bB..sssssssssS...........",
+   ".......BB...SSSSSSSS............",
+   "......gggg....SSSS..............",
+   "........wwmMttsssstTnMmm........",
+   ".......wwmmMBttssttTnMMMn.......",
+   ".......mmmmMtBwmmmMMnMMMn.......",
+   "........nnnywwBmmmMMTnnn........",
+   "...........ywwmggmMMTTTT........",
+   "........tttymmmgGmMMTTTT........",
+   "........tttymmmmmBMMTTTT........",
+   "........tttymmmmmmBMTMMM........",
+   "........tttttnnnnnnBTMMM........",
+   "........mmmbbbbggbbbbMMM........",
+   "........mmmBBBBgGBBBBnnn........",
+   "........mmmttttttttTTSSS........",
+   "........nnnttttttttTTSSS........",
+   "........sssTTTTTTTTTT...........",
+   "........sssopppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "..........lllll..oppP...........",
+   "..........blbbB..oppP...........",
+   "..........blbbB.lllll...........",
+   "..........bbbbB.blbbB...........",
+   "..........bbbbB.blbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "down_3": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrssrr..........",
+   "..........rrrrrsssssrr..........",
+   "..........rrqqqssqqqrr..........",
+   ".......gg.SssessssesSS..........",
+   ".......gg.SssessssesSS..........",
+   ".......bB..shsssSsshS...........",
+   ".......BB..ssssuusssS...........",
+   ".......bB..sssssssssS...........",
+   ".......BB...SSSSSSSS............",
+   "......gggg....SSSS..............",
+   "........wwmMttsssstTnMmm........",
+   ".......wwmmMBttssttTnMMMn.......",
+   ".......mmmmMtBwmmmMMnMMMn.......",
+   "........nnnywwBmmmMMTnnn........",
+   "........tttywwmggmMMT...........",
+   "........tttymmmgGmMMTTTT........",
+   "........tttymmmmmBMMTTTT........",
+   "........mmmymmmmmmBMTTTT........",
+   "........mmmttnnnnnnBTTTT........",
+   "........mmmbbbbggbbbbMMM........",
+   "........nnnBBBBgGBBBBMMM........",
+   "........sssttttttttTTMMM........",
+   "........sssttttttttTTnnn........",
+   "...........TTTTTTTTTTSSS........",
+   "...........opppppppPPSSS........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP.lllll...........",
+   "...........oppP.blbbB...........",
+   "..........lllll.blbbB...........",
+   "..........blbbB.bbbbB...........",
+   "..........blbbB.bbbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "up_stand": [
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRRrrr............",
+   "...........rrRRrrrrrr...........",
+   "..........rrRRRrrRRrrr..........",
+   "..........rrRrrqqrrrrr..........",
+   "..........rrrrrqqrrrrr..........",
+   "..........rrqrrqqrrqrr..........",
+   "..........rrqrrqqrrqrrgg........",
+   "..........rrrqrqqrqrrrgg........",
+   "..........qrrqrqrrqrrqBB........",
+   "..........qrrrrrrrrrrqbB........",
+   "...........qqqqqqqqqq.BB........",
+   "............qqqqqqqq..bB........",
+   "..............SSSS...gggg.......",
+   "..............SSSS..Cgg.........",
+   "........wwmMtttttttTnMmm........",
+   ".......wwmmMtttttttCnMMMn.......",
+   ".......mmmmMtwmmmmCcnMMMn.......",
+   "........nnnywwmMMCggTnnn........",
+   "........tttymwmMMgcMTTTT........",
+   "........tttymmmMCcMMTTTT........",
+   "........tttymmmCcmMMTTTT........",
+   "........tttymmmggmMMTTTT........",
+   "........mmmttngcMnnTTMMM........",
+   "........mmmbbbbbbbbbbMMM........",
+   "........mmmBBBBBBBBBBMMM........",
+   "........nnnttttttttTTnnn........",
+   "........sssttttttttTTSSS........",
+   "........sssTTTTTTTTTTSSS........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "..........lllll.lllll...........",
+   "..........blbbB.blbbB...........",
+   "..........blbbB.blbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "up_1": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRRrrr............",
+   "...........rrRRrrrrrr...........",
+   "..........rrRRRrrRRrrr..........",
+   "..........rrRrrqqrrrrr..........",
+   "..........rrrrrqqrrrrr..........",
+   "..........rrqrrqqrrqrr..........",
+   "..........rrqrrqqrrqrrgg........",
+   "..........rrrqrqqrqrrrgg........",
+   "..........qrrqrqrrqrrqBB........",
+   "..........qrrrrrrrrrrqbB........",
+   "...........qqqqqqqqqq.BB........",
+   "............qqqqqqqq..bB........",
+   "..............SSSS...gggg.......",
+   "..............SSSS..Ccg.........",
+   "........wwmMtttttttTnMmm........",
+   ".......wwmmMtttttttCnMMMn.......",
+   ".......mmmmMtwmmmmCcnMMMn.......",
+   "........nnnywwmMMCcgTnnn........",
+   "...........ymwmMMggMTTTT........",
+   "........tttymmmMCcMMTTTT........",
+   "........tttymmmCcmMMTTTT........",
+   "........tttymmmCgmMMTMMM........",
+   "........tttttnggMnnTTMMM........",
+   "........mmmbbbbbbbbbbMMM........",
+   "........mmmBBBBBBBBBBnnn........",
+   "........mmmttttttttTTSSS........",
+   "........nnnttttttttTTSSS........",
+   "........sssTTTTTTTTTT...........",
+   "........sssopppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "..........lllll..oppP...........",
+   "..........blbbB..oppP...........",
+   "..........blbbB.lllll...........",
+   "..........bbbbB.blbbB...........",
+   "..........bbbbB.blbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "up_3": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRRrrr............",
+   "...........rrRRrrrrrr...........",
+   "..........rrRRRrrRRrrr..........",
+   "..........rrRrrqqrrrrr..........",
+   "..........rrrrrqqrrrrr..........",
+   "..........rrqrrqqrrqrr..........",
+   "..........rrqrrqqrrqrrgg........",
+   "..........rrrqrqqrqrrrgg........",
+   "..........qrrqrqrrqrrqBB........",
+   "..........qrrrrrrrrrrqbB........",
+   "...........qqqqqqqqqq.BB........",
+   "............qqqqqqqq..bB........",
+   "..............SSSS...gggg.......",
+   "..............SSSS..Ccg.........",
+   "........wwmMtttttttTnMmm........",
+   ".......wwmmMtttttttCnMMMn.......",
+   ".......mmmmMtwmmmmCcnMMMn.......",
+   "........nnnywwmMMCcgTnnn........",
+   "........tttymwmMMggMT...........",
+   "........tttymmmMCcMMTTTT........",
+   "........tttymmmCcmMMTTTT........",
+   "........mmmymmmCgmMMTTTT........",
+   "........mmmttnggMnnTTTTT........",
+   "........mmmbbbbbbbbbbMMM........",
+   "........nnnBBBBBBBBBBMMM........",
+   "........sssttttttttTTMMM........",
+   "........sssttttttttTTnnn........",
+   "...........TTTTTTTTTTSSS........",
+   "...........opppppppPPSSS........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........opppppppPP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP..oppP...........",
+   "...........oppP.lllll...........",
+   "...........oppP.blbbB...........",
+   "..........lllll.blbbB...........",
+   "..........blbbB.bbbbB...........",
+   "..........blbbB.bbbbB...........",
+   "..........bbbbB.bbbbB...........",
+   "..........BBBBB.BBBBB...........",
+   "................................"
+  ],
+  "right_stand": [
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrrrr...........",
+   "..........rrrrrrsssss...........",
+   "..........qqrrrssqqqs...........",
+   "..........qqrrSSssess...........",
+   "...........qqqsSssesss..........",
+   "...........bB.SSssshss..........",
+   "...........BB.sssssuu...........",
+   "...........bB.ssssssS...........",
+   "..........gggg.SSSSS............",
+   "............CcSSSS..............",
+   "............Twwmmmmt............",
+   "...........CwmmmmmMt............",
+   "...........gmmmmmmMm............",
+   "...........CTnnnnnww............",
+   "...........CTMtttggm............",
+   "..........CcTMtttGgm............",
+   "..........CcTMtttmmm............",
+   "..........ggTMtttmmm............",
+   ".........Cc.TTmmmnnn............",
+   ".........Cc.bbmmmbgg............",
+   ".........Cc.BBmmmBgg............",
+   "........Cc..TTnnnttt............",
+   "........ggg.TTssspPt............",
+   "........Cc..TTssspPT............",
+   "........Cc....opppP.............",
+   ".......Cc.....opppP.............",
+   ".......gg.....opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "..............opppP.............",
+   "............lllll...............",
+   "............blbbB...............",
+   "............bbbbBbl.............",
+   "............bbbbBbb.............",
+   "............BBBBBBB.............",
+   "................................"
+  ],
+  "right_1": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrrrr...........",
+   "..........rrrrrrsssss...........",
+   "..........qqrrrssqqqs...........",
+   "..........qqrrSSssess...........",
+   "...........qqqsSssesss..........",
+   "...........bB.SSssshss..........",
+   "...........BB.sssssuu...........",
+   "...........bB.ssssssS...........",
+   "..........gggg.SSSSS............",
+   "............CcSSSS..............",
+   "............Twwmmmmt............",
+   "...........CwmmmmmMt............",
+   "...........gmmmmmmMm............",
+   "...........CTnnnnnww............",
+   "...........CTMtttggm............",
+   "..........CcTtttmGgm............",
+   "..........Cctttmmmmm............",
+   "..........gtttMmmmmm............",
+   ".........Ccmmmnnnnnn............",
+   ".........Ccmmmbbbbgg............",
+   ".........CcmmmBBBBgg............",
+   "........Cc.nnntttttt............",
+   "........gggsssopppPt............",
+   "........Cc.sssopppPT............",
+   "........Cc...PPopppP............",
+   ".......Cc....PPopppP............",
+   ".......gg....PPopppP............",
+   "............PPPPopppP...........",
+   "............PPPPopppP...........",
+   "...........PPPPP.opppP..........",
+   "...........PPPPP.opppP..........",
+   "...........PPPPP.opppP..........",
+   "..........PPPPP...opppP.........",
+   "..........PPPPP...opppP.........",
+   "........bbbbb...lllll...........",
+   "........BbBBB...blbbB...........",
+   "........BBBBBBb.bbbbBbl.........",
+   "........BBBBBBB.bbbbBbb.........",
+   "........BBBBBBB.BBBBBBB.........",
+   "................................"
+  ],
+  "right_3": [
+   "................................",
+   "................................",
+   "................................",
+   "................................",
+   "............rrrRrrrr............",
+   "...........rrRRrRrrrr...........",
+   "..........rrRRrrrrrrrr..........",
+   "..........rrrrrrrrrrrr..........",
+   "..........rrrrrrrrrrr...........",
+   "..........rrrrrrsssss...........",
+   "..........qqrrrssqqqs...........",
+   "..........qqrrSSssess...........",
+   "...........qqqsSssesss..........",
+   "...........bB.SSssshss..........",
+   "...........BB.sssssuu...........",
+   "...........bB.ssssssS...........",
+   "..........gggg.SSSSS............",
+   "............CcSSSS..............",
+   "............Twwmmmmt............",
+   "...........CwmmmmmMt............",
+   "...........gmmmmmmMm............",
+   "...........CTnnnnnww............",
+   "...........CTMtttggm............",
+   "..........CcTMMtttgm............",
+   "..........CcTMMmtttm............",
+   "..........gTTMMmmttt............",
+   ".........CcMTTnnnmmm............",
+   ".........CcMbbbbbmmm............",
+   ".........CcMBBBBBmmm............",
+   "........Cc.nTTtttnnn............",
+   "........gggSTToppsss............",
+   "........Cc.STToppsss............",
+   "........Cc...opppPPP............",
+   ".......Cc....opppPPP............",
+   ".......gg....opppPPP............",
+   "............opppPPPPP...........",
+   "............opppPPPPP...........",
+   "...........opppP.PPPPP..........",
+   "...........opppP.PPPPP..........",
+   "...........opppP.PPPPP..........",
+   "..........opppP...PPPPP.........",
+   "..........opppP...PPPPP.........",
+   "........lllll...bbbbb...........",
+   "........blbbB...BbBBB...........",
+   "........bbbbBbl.BBBBBBb.........",
+   "........bbbbBbb.BBBBBBB.........",
+   "........BBBBBBB.BBBBBBB.........",
+   "................................"
+  ]
+ },
+ "layers": [
+  {
+   "name": "sprite",
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "down_stand"
+  }
+ ],
+ "frames": [
+  {
+   "name": "down_0",
+   "layers": {
+    "sprite": {
+     "rows": "down_stand"
+    }
+   }
+  },
+  {
+   "name": "down_1",
+   "layers": {
+    "sprite": {
+     "rows": "down_1"
+    }
+   }
+  },
+  {
+   "name": "down_2",
+   "layers": {
+    "sprite": {
+     "rows": "down_stand"
+    }
+   }
+  },
+  {
+   "name": "down_3",
+   "layers": {
+    "sprite": {
+     "rows": "down_3"
+    }
+   }
+  },
+  {
+   "name": "left_0",
+   "layers": {
+    "sprite": {
+     "rows": "right_stand"
+    }
+   },
+   "flip_x": true
+  },
+  {
+   "name": "left_1",
+   "layers": {
+    "sprite": {
+     "rows": "right_1"
+    }
+   },
+   "flip_x": true
+  },
+  {
+   "name": "left_2",
+   "layers": {
+    "sprite": {
+     "rows": "right_stand"
+    }
+   },
+   "flip_x": true
+  },
+  {
+   "name": "left_3",
+   "layers": {
+    "sprite": {
+     "rows": "right_3"
+    }
+   },
+   "flip_x": true
+  },
+  {
+   "name": "right_0",
+   "layers": {
+    "sprite": {
+     "rows": "right_stand"
+    }
+   }
+  },
+  {
+   "name": "right_1",
+   "layers": {
+    "sprite": {
+     "rows": "right_1"
+    }
+   }
+  },
+  {
+   "name": "right_2",
+   "layers": {
+    "sprite": {
+     "rows": "right_stand"
+    }
+   }
+  },
+  {
+   "name": "right_3",
+   "layers": {
+    "sprite": {
+     "rows": "right_3"
+    }
+   }
+  },
+  {
+   "name": "up_0",
+   "layers": {
+    "sprite": {
+     "rows": "up_stand"
+    }
+   }
+  },
+  {
+   "name": "up_1",
+   "layers": {
+    "sprite": {
+     "rows": "up_1"
+    }
+   }
+  },
+  {
+   "name": "up_2",
+   "layers": {
+    "sprite": {
+     "rows": "up_stand"
+    }
+   }
+  },
+  {
+   "name": "up_3",
+   "layers": {
+    "sprite": {
+     "rows": "up_3"
+    }
+   }
+  }
+ ],
+ "clips": {
+  "walk_down": {
+   "frames": [
+    "down_0",
+    "down_1",
+    "down_2",
+    "down_3"
+   ],
+   "duration_ms": 125,
+   "loop": true
+  },
+  "idle_down": {
+   "frames": [
+    "down_0"
+   ],
+   "duration_ms": 250,
+   "loop": true
+  },
+  "walk_left": {
+   "frames": [
+    "left_0",
+    "left_1",
+    "left_2",
+    "left_3"
+   ],
+   "duration_ms": 125,
+   "loop": true
+  },
+  "idle_left": {
+   "frames": [
+    "left_0"
+   ],
+   "duration_ms": 250,
+   "loop": true
+  },
+  "walk_right": {
+   "frames": [
+    "right_0",
+    "right_1",
+    "right_2",
+    "right_3"
+   ],
+   "duration_ms": 125,
+   "loop": true
+  },
+  "idle_right": {
+   "frames": [
+    "right_0"
+   ],
+   "duration_ms": 250,
+   "loop": true
+  },
+  "walk_up": {
+   "frames": [
+    "up_0",
+    "up_1",
+    "up_2",
+    "up_3"
+   ],
+   "duration_ms": 125,
+   "loop": true
+  },
+  "idle_up": {
+   "frames": [
+    "up_0"
+   ],
+   "duration_ms": 250,
+   "loop": true
+  }
+ }
+}

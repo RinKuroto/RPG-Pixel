@@ -1,0 +1,414 @@
+{
+  "status": "pass",
+  "method": "pixel_qa.py: every input PNG is loaded as 8-bit RGBA and measured with codeart_core.qa_pixels (alpha census, exact palette lookup, 4-neighbour outline gaps and L-corners against codeart_core.QA_PIXEL_GATES); optional codeart_core.detect_grid, an anchor bounds check and forge_core.seam_report on the frame loop; each check is valued at the worst frame",
+  "notProven": [
+    "Readability, silhouette and appeal at game scale; look at the review sheet.",
+    "Motion quality, timing and spacing; the onion row and loop seam only flag symptoms.",
+    "That the frames share a registered root; the anchor is only checked to lie inside each canvas.",
+    "Outline continuity and L-corners: no --outline colour was given."
+  ],
+  "checks": [
+    {
+      "id": "partial_alpha",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "off_palette",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "outline_gaps",
+      "status": "skipped",
+      "value": null,
+      "threshold": 0
+    },
+    {
+      "id": "l_corners",
+      "status": "skipped",
+      "value": null,
+      "threshold": 10
+    },
+    {
+      "id": "anchor",
+      "status": "pass",
+      "value": [
+        16.0,
+        47.0
+      ],
+      "threshold": "inside [0, width] x [0, height]"
+    },
+    {
+      "id": "same_size",
+      "status": "pass",
+      "value": [
+        [
+          32,
+          48
+        ]
+      ],
+      "threshold": "one canvas size"
+    },
+    {
+      "id": "loop_seam",
+      "status": "pass",
+      "value": 1.45,
+      "threshold": 2.0,
+      "detail": {
+        "seam": 15.6966,
+        "adjacent_median": 10.827
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "path": "out/base/frames/down_0.png",
+      "sha256": "9cf5463debe785b35eca36d732d344c9082c739f77a88a92e6798a64ba17f127",
+      "bytes": 929
+    },
+    {
+      "path": "out/base/frames/down_1.png",
+      "sha256": "6df90b355584f1285a02743e6b3a6ec04b3ac3762a77db097757ca54f4e3bc8d",
+      "bytes": 1009
+    },
+    {
+      "path": "out/base/frames/down_3.png",
+      "sha256": "fa1016bb0fffd9a3b796498d31bcc41841ea3cde4cfe0cc2e39fb7fc0b3e8661",
+      "bytes": 994
+    },
+    {
+      "path": "out/base/frames/left_0.png",
+      "sha256": "c5d52f4a13b59eceb194a5e0ab72151b2b2301c0af65f33d31089abe750d31e5",
+      "bytes": 918
+    },
+    {
+      "path": "out/base/frames/left_1.png",
+      "sha256": "f6da5024825b1e07c7e181825b0b1958067b01ab5399b67065b90ae75f4cbcd0",
+      "bytes": 997
+    },
+    {
+      "path": "out/base/frames/left_3.png",
+      "sha256": "55a70b3db40900cc7f31649c8fd1b43ab5c44fab1054ff48f8832f3e360e992e",
+      "bytes": 997
+    },
+    {
+      "path": "out/base/frames/right_0.png",
+      "sha256": "730af2f7a3740f8a4e650696937e44326e917f59426ba4a245cdd009c244b892",
+      "bytes": 870
+    },
+    {
+      "path": "out/base/frames/right_1.png",
+      "sha256": "ff30a6ce02403618950932f594b3dad1b403fa24de60fa6b9b90e81cdc45b686",
+      "bytes": 958
+    },
+    {
+      "path": "out/base/frames/right_3.png",
+      "sha256": "8b05469a8703c0e3ed5ae08059595cbfa6185ecc8dc5eebfef9e28a0fa8d90b3",
+      "bytes": 948
+    },
+    {
+      "path": "out/base/frames/up_0.png",
+      "sha256": "fcd376f13d9eca99ed6848db0788689279f6cec8491d22a61966739f71c8cee4",
+      "bytes": 867
+    },
+    {
+      "path": "out/base/frames/up_1.png",
+      "sha256": "49a72021091546811b01791c2e5c638d9ba7b32d4b28875ba7a3bc71ee854c71",
+      "bytes": 916
+    },
+    {
+      "path": "out/base/frames/up_3.png",
+      "sha256": "2ee1f6935e38927fbe12a64028aef95b91e11922fb46891ac54ba35aab61e67a",
+      "bytes": 907
+    },
+    {
+      "path": "out/codeart-meta.json",
+      "sha256": "3459606b38d1cba9ebaaace75038cc60cd02c4c78ad815d2bab57c30ba711786",
+      "bytes": 15021
+    }
+  ],
+  "outputs": [
+    {
+      "path": "qa_review.png",
+      "sha256": "614faab27ab8c6665ffb41eb352ec8ef6abf018cef905426d5ffcafc11d74f5c",
+      "bytes": 109911
+    }
+  ],
+  "tool": {
+    "name": "pixel_qa.py",
+    "version": "0.6.0"
+  },
+  "frames": [
+    {
+      "file": "out/base/frames/down_0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 685,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 29,
+      "orphans": 31,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        5,
+        2,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/down_1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 674,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 29,
+      "orphans": 31,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        5,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/down_3.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 672,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 29,
+      "orphans": 32,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        5,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/left_0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 496,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 30,
+      "orphans": 53,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        9,
+        2,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/left_1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 583,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 30,
+      "orphans": 55,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        8,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/left_3.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 583,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 29,
+      "orphans": 53,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        8,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/right_0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 496,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 30,
+      "orphans": 53,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        2,
+        23,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/right_1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 583,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 30,
+      "orphans": 55,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        3,
+        24,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/right_3.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 583,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 29,
+      "orphans": 53,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        3,
+        24,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/up_0.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 678,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 27,
+      "orphans": 36,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        2,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/up_1.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 667,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 27,
+      "orphans": 35,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    },
+    {
+      "file": "out/base/frames/up_3.png",
+      "size": [
+        32,
+        48
+      ],
+      "source_mode": "RGBA",
+      "visible": 665,
+      "partial_alpha": 0,
+      "off_palette": 0,
+      "colors": 27,
+      "orphans": 36,
+      "l_corners": null,
+      "outline_gaps": null,
+      "bbox": [
+        6,
+        3,
+        26,
+        48
+      ],
+      "ground_gap_px": -1.0
+    }
+  ],
+  "palette": {
+    "file": "out/codeart-meta.json",
+    "variant": null
+  }
+}

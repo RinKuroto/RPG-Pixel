@@ -1,0 +1,35 @@
+{
+ "mount_horse": {
+  "name": "Ngựa Gỗ",
+  "color": "#a9733f",
+  "size": 12,
+  "speed_pct": 30,
+  "req_level": 5,
+  "rider_lift": 6,
+  "icon": "icons/mount_horse",
+  "desc": "Chú ngựa chắc khỏe, giúp di chuyển nhanh hơn.",
+  "source": "Mua Dây Cương Ngựa Gỗ ở Thương nhân Bo."
+ },
+ "mount_wolf": {
+  "name": "Sói Gió",
+  "color": "#8fa3b8",
+  "size": 12,
+  "speed_pct": 45,
+  "req_level": 15,
+  "rider_lift": 6,
+  "icon": "icons/mount_wolf",
+  "desc": "Sói to lớn lướt đi như gió.",
+  "source": "Mua Dây Cương Sói Gió ở Thương nhân Bo bằng Gem."
+ },
+ "mount_stag": {
+  "name": "Linh Lộc",
+  "color": "#e8d98a",
+  "size": 13,
+  "speed_pct": 60,
+  "req_level": 25,
+  "rider_lift": 8,
+  "icon": "icons/mount_stag",
+  "desc": "Con nai linh thiêng, nhanh nhất trong các loài thú cưỡi.",
+  "source": "Rất hiếm khi rơi từ Boss."
+ }
+}

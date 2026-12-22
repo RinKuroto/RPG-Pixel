@@ -1,0 +1,289 @@
+{
+ "pet_wolf": {
+  "name": "Sói Con",
+  "move": "ground",
+  "role": "Chiến đấu cận chiến",
+  "color": "#c9b79c",
+  "size": 9,
+  "icon": "icons/pet_wolf",
+  "desc": "Chú sói con trung thành, lao vào cắn kẻ địch và gầm lên tiếp sức cho chủ.",
+  "source": "Mua Trứng Sói Con ở Thương nhân Bo.",
+  "atk_ratio": 0.45,
+  "speed": 1.15,
+  "attack": {
+   "kind": "melee",
+   "range": 34,
+   "cooldown": 0.9,
+   "color": "#ffe9c4"
+  },
+  "skills": [
+   {
+    "id": "bite",
+    "name": "Cắn Xé",
+    "unlock_level": 1,
+    "kind": "strike",
+    "mult": 2.2,
+    "range": 80,
+    "cooldown": 5,
+    "color": "#ffd08a",
+    "desc": "Lao tới cắn mục tiêu."
+   },
+   {
+    "id": "howl",
+    "name": "Tiếng Hú",
+    "unlock_level": 8,
+    "kind": "buff",
+    "stat": "atk",
+    "amount": 0.12,
+    "duration": 12,
+    "cooldown": 30,
+    "when": "combat",
+    "color": "#ffb060",
+    "desc": "Hú vang, tăng tấn công cho chủ khi giao chiến."
+   },
+   {
+    "id": "rend",
+    "name": "Xé Toạc",
+    "unlock_level": 18,
+    "kind": "nova",
+    "at": "self",
+    "mult": 1.7,
+    "radius": 75,
+    "cooldown": 14,
+    "slow": 0.3,
+    "slow_duration": 2.0,
+    "color": "#ff9a6a",
+    "desc": "Vồ xoay quanh mình, gây sát thương và làm chậm quái xung quanh."
+   }
+  ]
+ },
+ "pet_slime": {
+  "name": "Slime Hồi Phục",
+  "move": "ground",
+  "role": "Hỗ trợ hồi phục",
+  "color": "#6fd89a",
+  "size": 8,
+  "icon": "icons/pet_slime",
+  "desc": "Chú slime mềm mại, nhả keo phục hồi cho chủ nhân.",
+  "source": "Mua Trứng Slime ở Thương nhân Bo.",
+  "atk_ratio": 0.2,
+  "speed": 1.05,
+  "attack": {
+   "kind": "ranged",
+   "range": 120,
+   "cooldown": 1.4,
+   "color": "#9dffc0"
+  },
+  "skills": [
+   {
+    "id": "mend",
+    "name": "Keo Hồi Phục",
+    "unlock_level": 1,
+    "kind": "heal",
+    "heal_pct": 0.12,
+    "hp_below": 0.7,
+    "cooldown": 16,
+    "color": "#7dffa8",
+    "desc": "Hồi máu cho chủ khi máu xuống thấp."
+   },
+   {
+    "id": "gel_armor",
+    "name": "Giáp Gel",
+    "unlock_level": 8,
+    "kind": "buff",
+    "stat": "def",
+    "amount": 0.15,
+    "duration": 12,
+    "cooldown": 28,
+    "when": "combat",
+    "color": "#6fd8ff",
+    "desc": "Phủ lớp gel, tăng phòng thủ cho chủ khi giao chiến."
+   },
+   {
+    "id": "purify",
+    "name": "Tinh Lọc",
+    "unlock_level": 18,
+    "kind": "mana",
+    "mana_pct": 0.1,
+    "mp_below": 0.4,
+    "cooldown": 25,
+    "color": "#7da8ff",
+    "desc": "Hồi mana cho chủ khi mana xuống thấp."
+   }
+  ]
+ },
+ "pet_bird": {
+  "name": "Chim Lửa",
+  "move": "fly",
+  "role": "Bay - tấn công tầm xa",
+  "color": "#ff7a3d",
+  "size": 8,
+  "hover": 26,
+  "icon": "icons/pet_bird",
+  "desc": "Chim lửa bay lượn trên cao, phun lửa từ xa và triệu mưa lửa.",
+  "source": "Mua Trứng Chim Lửa ở Thương nhân Bo bằng Gem.",
+  "atk_ratio": 0.5,
+  "speed": 1.3,
+  "attack": {
+   "kind": "ranged",
+   "range": 170,
+   "cooldown": 1.0,
+   "color": "#ffb36b"
+  },
+  "skills": [
+   {
+    "id": "fireball",
+    "name": "Cầu Lửa",
+    "unlock_level": 1,
+    "kind": "bolt",
+    "mult": 2.0,
+    "range": 200,
+    "cooldown": 4,
+    "color": "#ff8a3d",
+    "desc": "Phóng cầu lửa vào mục tiêu."
+   },
+   {
+    "id": "flame_rain",
+    "name": "Mưa Lửa",
+    "unlock_level": 8,
+    "kind": "nova",
+    "at": "target",
+    "range": 210,
+    "mult": 1.8,
+    "radius": 85,
+    "cooldown": 12,
+    "color": "#ff6a2d",
+    "desc": "Trút mưa lửa xuống chỗ mục tiêu."
+   },
+   {
+    "id": "fire_spirit",
+    "name": "Hỏa Ý",
+    "unlock_level": 18,
+    "kind": "buff",
+    "stat": "atk",
+    "amount": 0.15,
+    "duration": 12,
+    "cooldown": 28,
+    "when": "combat",
+    "color": "#ffa040",
+    "desc": "Truyền lửa vào vũ khí của chủ, tăng tấn công."
+   }
+  ]
+ },
+ "pet_fairy": {
+  "name": "Tiên Nhỏ",
+  "move": "fly",
+  "role": "Bay - hỗ trợ",
+  "color": "#e9b8ff",
+  "size": 7,
+  "hover": 30,
+  "icon": "icons/pet_fairy",
+  "desc": "Tiên nhỏ bay quanh chủ nhân, ban phước và tiếp thêm sức lực.",
+  "source": "Hiếm khi rơi từ quái Tinh Anh.",
+  "atk_ratio": 0.25,
+  "speed": 1.3,
+  "attack": {
+   "kind": "ranged",
+   "range": 150,
+   "cooldown": 1.3,
+   "color": "#f3d6ff"
+  },
+  "skills": [
+   {
+    "id": "blessing",
+    "name": "Ban Phước",
+    "unlock_level": 1,
+    "kind": "heal",
+    "heal_pct": 0.15,
+    "hp_below": 0.65,
+    "cooldown": 14,
+    "color": "#fff0a0",
+    "desc": "Hồi máu cho chủ khi máu xuống thấp."
+   },
+   {
+    "id": "breeze",
+    "name": "Gió Nhẹ",
+    "unlock_level": 8,
+    "kind": "buff",
+    "stat": "speed",
+    "amount": 0.2,
+    "duration": 10,
+    "cooldown": 25,
+    "when": "any",
+    "color": "#b8f0ff",
+    "desc": "Thổi gió, tăng tốc độ chạy cho chủ."
+   },
+   {
+    "id": "moon_light",
+    "name": "Linh Quang",
+    "unlock_level": 18,
+    "kind": "mana",
+    "mana_pct": 0.15,
+    "mp_below": 0.5,
+    "cooldown": 24,
+    "color": "#a8c8ff",
+    "desc": "Hồi mana cho chủ khi mana xuống thấp."
+   }
+  ]
+ },
+ "pet_dragon": {
+  "name": "Rồng Con",
+  "move": "fly",
+  "role": "Bay - tấn công và cường hóa",
+  "color": "#6ad0b8",
+  "size": 10,
+  "hover": 28,
+  "icon": "icons/pet_dragon",
+  "desc": "Rồng con quý hiếm: phun hơi thở lửa, gầm vang cường hóa chủ và giáng hỏa ngục.",
+  "source": "Rất hiếm khi rơi từ Boss.",
+  "atk_ratio": 0.65,
+  "speed": 1.35,
+  "attack": {
+   "kind": "ranged",
+   "range": 160,
+   "cooldown": 0.9,
+   "color": "#9ff5d6"
+  },
+  "skills": [
+   {
+    "id": "dragon_breath",
+    "name": "Hơi Thở Rồng",
+    "unlock_level": 1,
+    "kind": "bolt",
+    "mult": 2.6,
+    "range": 190,
+    "cooldown": 5,
+    "slow": 0.25,
+    "slow_duration": 2.0,
+    "color": "#7affd0",
+    "desc": "Phun hơi thở, gây sát thương và làm chậm mục tiêu."
+   },
+   {
+    "id": "roar",
+    "name": "Tiếng Gầm",
+    "unlock_level": 8,
+    "kind": "buff",
+    "stat": "atk",
+    "amount": 0.2,
+    "duration": 14,
+    "cooldown": 30,
+    "when": "combat",
+    "color": "#ffd070",
+    "desc": "Gầm vang, tăng mạnh tấn công cho chủ."
+   },
+   {
+    "id": "inferno",
+    "name": "Hỏa Ngục",
+    "unlock_level": 18,
+    "kind": "nova",
+    "at": "target",
+    "range": 220,
+    "mult": 2.4,
+    "radius": 105,
+    "cooldown": 14,
+    "color": "#ff5a3a",
+    "desc": "Giáng hỏa ngục xuống vùng quanh mục tiêu."
+   }
+  ]
+ }
+}
